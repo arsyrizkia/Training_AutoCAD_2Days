@@ -1,0 +1,148 @@
+<!DOCTYPE html><html><head><style>
+html { background: #ffffff; }
+body { width: 720pt; height: 405pt; margin: 0; padding: 0; font-family: Arial, sans-serif; display: flex; flex-direction: column; }
+.title-bar { background: linear-gradient(135deg, #27ae60, #2ecc71); padding: 12pt 30pt; position: relative; }
+h1 { color: #ffffff; font-size: 24pt; margin: 0; }
+.workshop-badge { position: absolute; top: 50%; right: 30pt; transform: translateY(-50%); background: #f39c12; color: white; padding: 5pt 15pt; border-radius: 15pt; font-size: 11pt; font-weight: bold; }
+.content { padding: 15pt 25pt; flex: 1; display: flex; gap: 20pt; }
+.exercises { flex: 1.2; }
+.visual { flex: 0.8; }
+h2 { color: #27ae60; font-size: 16pt; margin: 0 0 12pt 0; }
+.exercise { margin-bottom: 10pt; padding: 10pt; background: #f8f9fa; border-radius: 6pt; border-left: 3pt solid #16a085; }
+.ex-title { color: #1a5276; font-size: 12pt; font-weight: bold; margin-bottom: 5pt; }
+.ex-steps { font-size: 11pt; color: #1c2833; line-height: 1.5; }
+.coord { background: #2c3e50; color: #2ecc71; font-family: monospace; padding: 2pt 6pt; border-radius: 3pt; font-size: 10pt; }
+h3 { color: #1a5276; font-size: 13pt; margin: 0 0 10pt 0; }
+.preview-box { background: #f8f9fa; border-radius: 8pt; padding: 12pt; margin-bottom: 10pt; }
+.preview-image { background: white; border: 2px solid #16a085; height: 120pt; display: flex; justify-content: center; align-items: center; margin-bottom: 6pt; }
+.preview-caption { text-align: center; font-size: 10pt; color: #7f8c8d; }
+.tip-box { background: #d5f4e6; border-radius: 6pt; padding: 10pt; }
+.tip-box h3 { color: #27ae60; margin-bottom: 6pt; }
+.tip-text { font-size: 10pt; color: #1e8449; line-height: 1.5; }
+.slide-num { position: absolute; bottom: 10pt; right: 20pt; color: #7f8c8d; font-size: 10pt; }
+.time-badge { position: absolute; bottom: 10pt; left: 20pt; background: rgba(0,0,0,0.7); color: white; padding: 3pt 10pt; border-radius: 10pt; font-size: 10pt; }
+@media print { .presenter-notes { display: block !important; page-break-before: always; padding: 20pt; border: 1px solid #ccc; margin-top: 20pt; font-size: 11pt; } }
+</style></head><body>
+<div class="title-bar">
+    <h1>Latihan: MOVE & COPY</h1>
+    <span class="workshop-badge">WORKSHOP</span>
+</div>
+<div class="content">
+<div class="exercises">
+    <h2>Latihan Praktis:</h2>
+
+    <div class="exercise">
+        <div class="ex-title">Latihan 1: MOVE dengan Koordinat Relatif</div>
+        <div class="ex-steps">
+            Gambar circle Ø50 → M → pilih → Enter → klik center<br>
+            → ketik <span class="coord">@150,0</span> → Enter<br>
+            <em>Circle berpindah 150 unit ke kanan</em>
+        </div>
+    </div>
+
+    <div class="exercise">
+        <div class="ex-title">Latihan 2: COPY Bolt Hole Pattern</div>
+        <div class="ex-steps">
+            Gambar circle Ø10 (bolt hole) → CO → pilih → Enter<br>
+            → klik center → <span class="coord">@60,0</span> → <span class="coord">@0,60</span> → <span class="coord">@-60,0</span> → Enter<br>
+            <em>4 bolt holes dengan spacing 60mm</em>
+        </div>
+    </div>
+
+    <div class="exercise">
+        <div class="ex-title">Latihan 3: Arrange Furniture</div>
+        <div class="ex-steps">
+            Gambar rectangle 50x30 (meja) → CO → pilih → Enter<br>
+            → klik corner → klik 3 posisi berbeda untuk ruangan<br>
+            <em>3 meja di ruangan</em>
+        </div>
+    </div>
+
+    <div class="exercise">
+        <div class="ex-title">Latihan 4: MOVE Multiple Objects</div>
+        <div class="ex-steps">
+            Pilih beberapa objek sekaligus (window selection)<br>
+            → M → Enter → klik base point → klik destination<br>
+            <em>Semua objek terpilih pindah bersama</em>
+        </div>
+    </div>
+</div>
+<div class="visual">
+    <div class="preview-box">
+        <h3>Bolt Pattern (4 holes):</h3>
+        <div class="preview-image">
+            <svg width="120" height="120" style="fill: none; stroke: #16a085; stroke-width: 2;">
+                <rect x="10" y="10" width="100" height="100" stroke="#bdc3c7"/>
+                <circle cx="25" cy="25" r="8"/>
+                <circle cx="95" cy="25" r="8"/>
+                <circle cx="95" cy="95" r="8"/>
+                <circle cx="25" cy="95" r="8"/>
+            </svg>
+        </div>
+        <div class="preview-caption">Copy circle ke 4 posisi</div>
+    </div>
+
+    <div class="tip-box">
+        <h3>Tips Selection:</h3>
+        <div class="tip-text">
+            • Klik kiri-ke-kanan = Window (objek harus 100% di dalam)<br>
+            • Klik kanan-ke-kiri = Crossing (objek sebagian tersentuh)<br>
+            • Shift+klik = Deselect objek
+        </div>
+    </div>
+</div>
+</div>
+<div class="time-badge">7 menit</div>
+<div class="slide-num">47 / 62</div>
+
+<div class="presenter-notes" style="display:none;">
+<h3>CATATAN PRESENTER - Slide 47: Workshop MOVE & COPY</h3>
+
+<p><strong>Durasi:</strong> 7 menit</p>
+
+<p><strong>Script (Baca Langsung):</strong></p>
+<div class="script">
+"Praktik MOVE dan COPY!
+
+[LATIHAN 1 - MOVE]
+Latihan 1: MOVE dengan jarak presisi.
+Gambar circle diameter 50. Sekarang kita pindahkan 150 unit ke kanan.
+M Enter, pilih circle, Enter, klik center circle sebagai base point, ketik @150,0 Enter.
+
+[Demo]
+
+Circle sudah pindah tepat 150 unit ke kanan!
+
+[LATIHAN 2 - COPY BOLT PATTERN]
+Latihan 2: Ini sangat penting untuk mechanical! Membuat bolt hole pattern.
+
+Gambar circle kecil diameter 10 - ini adalah bolt hole.
+CO Enter, pilih, Enter, klik center...
+@60,0 (copy ke kanan)
+@0,60 (copy ke atas dari posisi baru)
+@-60,0 (copy ke kiri)
+Enter untuk selesai.
+
+[Demo]
+
+Lihat! 4 bolt holes dengan spacing tepat 60mm. Ini pattern yang sering dipakai di flange, bracket, dan base plate!
+
+[LATIHAN 3]
+Latihan 3 untuk architecture: arrange furniture. Copy meja ke beberapa posisi di ruangan.
+
+[LATIHAN 4]
+Latihan 4: Move multiple objects sekaligus.
+Trik selection: tarik dari kiri ke kanan = Window selection, objek harus 100% di dalam kotak.
+Tarik dari kanan ke kiri = Crossing selection, objek yang tersentuh ikut terpilih.
+
+[Berikan waktu 5 menit untuk eksplorasi]
+
+Siapa yang sudah berhasil membuat bolt pattern?"
+</div>
+
+<p><strong>Transisi:</strong></p>
+<div class="script">
+"Sekarang ROTATE dan MIRROR - untuk memutar dan mencerminkan objek..."
+</div>
+</div>
+</body></html>

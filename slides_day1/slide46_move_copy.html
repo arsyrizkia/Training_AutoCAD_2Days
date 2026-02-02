@@ -1,0 +1,130 @@
+<!DOCTYPE html><html><head><style>
+html { background: #ffffff; }
+body { width: 720pt; height: 405pt; margin: 0; padding: 0; font-family: Arial, sans-serif; display: flex; flex-direction: column; }
+.title-bar { background: linear-gradient(135deg, #1a5276, #2980b9); padding: 12pt 30pt; }
+h1 { color: #ffffff; font-size: 26pt; margin: 0; }
+.content { padding: 15pt 25pt; flex: 1; display: flex; gap: 20pt; }
+.left-panel { flex: 1; }
+.right-panel { flex: 1; }
+h2 { color: #16a085; font-size: 16pt; margin: 0 0 10pt 0; }
+.command-box { background: #1c2833; border-radius: 8pt; padding: 12pt; margin-bottom: 12pt; }
+.cmd-name { color: #2ecc71; font-family: monospace; font-size: 20pt; font-weight: bold; }
+.cmd-alias { color: #f39c12; font-size: 12pt; margin-top: 5pt; }
+.steps-box { background: #f8f9fa; border-radius: 6pt; padding: 10pt; margin-bottom: 10pt; }
+.step { font-size: 11pt; color: #1c2833; margin-bottom: 5pt; line-height: 1.4; }
+.step-num { display: inline-block; width: 18pt; height: 18pt; background: #16a085; color: white; border-radius: 50%; text-align: center; font-size: 10pt; line-height: 18pt; margin-right: 5pt; }
+.diff-box { background: #d5f4e6; border-radius: 6pt; padding: 10pt; margin-top: 10pt; }
+.diff-title { color: #27ae60; font-size: 12pt; font-weight: bold; margin-bottom: 8pt; }
+.diff-item { font-size: 10pt; color: #1e8449; margin-bottom: 4pt; }
+.use-case { background: #fff3cd; border-radius: 6pt; padding: 10pt; margin-top: 10pt; }
+.use-title { color: #d35400; font-size: 12pt; font-weight: bold; margin-bottom: 8pt; }
+.use-item { font-size: 10pt; color: #856404; margin-bottom: 4pt; }
+.slide-num { position: absolute; bottom: 10pt; right: 20pt; color: #7f8c8d; font-size: 10pt; }
+.time-badge { position: absolute; bottom: 10pt; left: 20pt; background: rgba(0,0,0,0.7); color: white; padding: 3pt 10pt; border-radius: 10pt; font-size: 10pt; }
+@media print { .presenter-notes { display: block !important; page-break-before: always; padding: 20pt; border: 1px solid #ccc; margin-top: 20pt; font-size: 11pt; } }
+</style></head><body>
+<div class="title-bar"><h1>MOVE & COPY - Memindahkan & Menduplikasi</h1></div>
+<div class="content">
+<div class="left-panel">
+    <h2>Perintah MOVE</h2>
+    <div class="command-box">
+        <div class="cmd-name">MOVE</div>
+        <div class="cmd-alias">Shortcut: M</div>
+    </div>
+    <div class="steps-box">
+        <div class="step"><span class="step-num">1</span>Ketik M → Enter</div>
+        <div class="step"><span class="step-num">2</span>Pilih objek → Enter</div>
+        <div class="step"><span class="step-num">3</span>Klik base point (titik referensi)</div>
+        <div class="step"><span class="step-num">4</span>Klik destination atau ketik jarak</div>
+    </div>
+
+    <div class="use-case">
+        <div class="use-title">Contoh Penggunaan:</div>
+        <div class="use-item">• Mechanical: Reposisi komponen assembly</div>
+        <div class="use-item">• Architecture: Pindahkan furniture di layout</div>
+        <div class="use-item">• Geser objek @100,0 (relatif)</div>
+    </div>
+</div>
+<div class="right-panel">
+    <h2>Perintah COPY</h2>
+    <div class="command-box">
+        <div class="cmd-name">COPY</div>
+        <div class="cmd-alias">Shortcut: CO atau CP</div>
+    </div>
+    <div class="steps-box">
+        <div class="step"><span class="step-num">1</span>Ketik CO → Enter</div>
+        <div class="step"><span class="step-num">2</span>Pilih objek → Enter</div>
+        <div class="step"><span class="step-num">3</span>Klik base point</div>
+        <div class="step"><span class="step-num">4</span>Klik destination (bisa berkali-kali!)</div>
+        <div class="step"><span class="step-num">5</span>Enter untuk selesai</div>
+    </div>
+
+    <div class="diff-box">
+        <div class="diff-title">Perbedaan MOVE vs COPY:</div>
+        <div class="diff-item">• MOVE: Objek asli PINDAH</div>
+        <div class="diff-item">• COPY: Objek asli TETAP, dibuat duplikat</div>
+        <div class="diff-item">• COPY bisa multiple (klik berkali-kali)</div>
+    </div>
+</div>
+</div>
+<div class="time-badge">8 menit</div>
+<div class="slide-num">46 / 62</div>
+
+<div class="presenter-notes" style="display:none;">
+<h3>CATATAN PRESENTER - Slide 46: MOVE & COPY</h3>
+
+<p><strong>Durasi:</strong> 8 menit</p>
+
+<p><strong>DEMO LANGSUNG:</strong></p>
+<ol>
+    <li>Gambar rectangle sederhana</li>
+    <li>Demo MOVE: M Enter, pilih, Enter, klik base point, klik destination</li>
+    <li>Demo COPY: CO Enter, pilih, Enter, klik base point, klik multiple destinations</li>
+</ol>
+
+<p><strong>Script (Baca Langsung):</strong></p>
+<div class="script">
+"Dua perintah pertama yang sangat sering dipakai: MOVE dan COPY.
+
+MOVE - shortcut M.
+Fungsi: memindahkan objek dari satu tempat ke tempat lain. Objek asli HILANG dari posisi lama.
+
+Caranya:
+1. Ketik M, Enter
+2. Pilih objek yang mau dipindahkan, bisa pilih banyak, lalu Enter
+3. Klik BASE POINT - ini titik referensi untuk memindahkan
+4. Klik DESTINATION - posisi baru
+
+[Demo MOVE]
+
+Saya gambar rectangle dulu... Sekarang M Enter, pilih rectangle, Enter, klik pojok kiri bawah sebagai base point, klik posisi baru...
+
+Lihat! Rectangle sudah pindah.
+
+COPY - shortcut CO atau CP.
+Hampir sama dengan MOVE, tapi objek asli TETAP di tempatnya. Yang pindah adalah SALINAN.
+
+[Demo COPY]
+
+CO Enter, pilih rectangle, Enter, klik base point, sekarang klik beberapa posisi berbeda... lihat, setiap klik membuat salinan baru! Enter untuk selesai.
+
+Ini sangat berguna untuk:
+- Mechanical: menduplikasi bolt hole patterns
+- Architecture: menyalin furniture, pintu, jendela
+
+Tips: Kalian bisa pakai koordinat relatif untuk jarak presisi.
+Contoh: setelah klik base point, ketik @100,0 untuk copy 100 unit ke kanan."
+</div>
+
+<p><strong>Pertanyaan yang Mungkin Muncul:</strong></p>
+<ul>
+    <li>Q: "Bagaimana kalau salah pilih objek?" A: "Tekan Shift dan klik objek untuk deselect, atau Escape untuk cancel dan mulai ulang"</li>
+    <li>Q: "Bisa copy dengan jarak presisi?" A: "Ya! Setelah base point, ketik @X,Y atau @jarak<sudut"</li>
+</ul>
+
+<p><strong>Transisi:</strong></p>
+<div class="script">
+"Sekarang praktik MOVE dan COPY..."
+</div>
+</div>
+</body></html>

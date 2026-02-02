@@ -1,0 +1,88 @@
+<!DOCTYPE html><html><head><style>
+html { background: #ffffff; }
+body {  width: 720pt; height: 405pt;   font-family: Arial, sans-serif; display: flex; flex-direction: column;  padding: 36pt; margin: 0; box-sizing: border-box; }
+.title-bar { background: #27AE60; padding: 8pt 20pt; position: relative; }
+h1 { color: #ffffff; font-size: 22pt; margin: 0; }
+.review-badge {  top: 50%;  transform: translateY(-50%); background: #f39c12; color: white; padding: 5pt 15pt; border-radius: 15pt; font-size: 10pt; font-weight: bold; }
+.content { padding: 10pt 20pt; flex: 1; display: flex; gap: 10pt; }
+.checklist { flex: 1; }
+.summary { flex: 1; }
+h2 { color: #27ae60; font-size: 10pt; margin: 0 0 6pt 0; }
+.check-item { display: flex; align-items: flex-start; margin- padding: 8pt; background: #f8f9fa; border-radius: 6pt; }
+.check-box { width: 20pt; height: 20pt; border: 2px solid #27ae60; border-radius: 4pt; margin- display: flex; justify-content: center; align-items: center; color: #27ae60; font-weight: bold; }
+.check-text { font-size: 10pt; color: #1c2833; flex: 1; }
+.commands-used { background: #d5f4e6; border-radius: 8pt; padding: 8pt; margin- }
+.cmd-title { color: #27ae60; font-size: 10pt; font-weight: bold; margin- }
+.cmd-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6pt; }
+.cmd-item { background: #1c2833; color: #2ecc71; font-family: monospace; padding: 6pt 8pt; border-radius: 4pt; text-align: center; font-size: 10pt; }
+.troubleshoot { background: #fff3cd; border-radius: 8pt; padding: 8pt; }
+.troubleshoot-title { color: #d68910; font-size: 10pt; font-weight: bold; margin- }
+.troubleshoot-item { font-size: 10pt; color: #856404; margin- line-height: 1.2; }
+.slide-num {    color: #7f8c8d; font-size: 10pt; }
+.time-badge {    background: rgba(0,0,0,0.7); color: white; padding: 3pt 10pt; border-radius: 10pt; font-size: 10pt; }
+@media print { .presenter-notes { display: block !important; page-break-before: always; padding: 20pt; border: 1px solid #ccc; margin- font-size: 10pt; } }
+</style></head><body style="; overflow: hidden;">
+<div class="title-bar">
+    <h1>Final Project: Review &amp; Diskusi</h1>
+    <span class="review-badge">REVIEW</span>
+</div>
+<div class="content">
+<div class="checklist">
+    <h2>Checklist Hasil Akhir:</h2>
+
+    <div class="check-item">
+        <div class="check-box"><p>✓</p></div>
+        <div class="check-text"><p>Outline ruangan 4m x 5m dengan ketebalan dinding 150mm</p></div>
+    </div>
+
+    <div class="check-item">
+        <div class="check-box"><p>✓</p></div>
+        <div class="check-text"><p>Lubang pintu 80cm dengan simbol pintu (daun + arc)</p></div>
+    </div>
+
+    <div class="check-item">
+        <div class="check-box"><p>✓</p></div>
+        <div class="check-text"><p>Lubang jendela 120cm dengan simbol jendela</p></div>
+    </div>
+
+    <div class="check-item">
+        <div class="check-box"><p>✓</p></div>
+        <div class="check-text"><p>Semua sudut rapi (tidak ada garis overlap)</p></div>
+    </div>
+
+    
+
+    
+</div>
+<div class="summary">
+    <div class="commands-used">
+        <div class="cmd-title"><p>Perintah yang Digunakan:</p></div>
+        <div class="cmd-grid">
+            <div class="cmd-item"><p>LINE (L)</p></div>
+            <div class="cmd-item"><p>REC</p></div>
+            <div class="cmd-item"><p>ARC (A)</p></div>
+            <div class="cmd-item"><p>OFFSET (O)</p></div>
+            <div class="cmd-item"><p>TRIM (TR)</p></div>
+            <div class="cmd-item"><p>COPY (CO)</p></div>
+            <div class="cmd-item"><p>MOVE (M)</p></div>
+            <div class="cmd-item"><p>ERASE (E)</p></div>
+            <div class="cmd-item"><p>OSNAP</p></div>
+        </div>
+    </div>
+
+    <div class="troubleshoot">
+        <div class="troubleshoot-title"><p>Troubleshooting Umum:</p></div>
+        <div class="troubleshoot-item"><p></p><strong>Garis tidak nyambung:</strong><p>Cek OSNAP aktif (F3)</p></div>
+        <div class="troubleshoot-item"><p></p><strong>TRIM tidak jalan:</strong><p>Pastikan ada cutting edge</p></div>
+        <div class="troubleshoot-item"><p></p><strong>OFFSET salah arah:</strong><p>Klik sisi yang benar</p></div>
+        <div class="troubleshoot-item"><p></p><strong>ARC salah bentuk:</strong><p>Coba metode 3-Point</p></div>
+        <div class="troubleshoot-item"><p></p><strong>Ukuran salah:</strong><p>Gunakan koordinat relatif @X,Y</p></div>
+    </div>
+</div>
+</div>
+
+
+
+
+
+</body></html>

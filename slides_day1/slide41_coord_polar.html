@@ -1,0 +1,147 @@
+<!DOCTYPE html><html><head><style>
+html { background: #ffffff; }
+body { width: 720pt; height: 405pt; margin: 0; padding: 0; font-family: Arial, sans-serif; display: flex; flex-direction: column; }
+.title-bar { background: linear-gradient(135deg, #1a5276, #2980b9); padding: 12pt 30pt; }
+h1 { color: #ffffff; font-size: 26pt; margin: 0; }
+.content { padding: 15pt 25pt; flex: 1; display: flex; gap: 20pt; }
+.main { flex: 1.2; }
+.sidebar { flex: 0.8; }
+h2 { color: #1a5276; font-size: 15pt; margin: 0 0 10pt 0; }
+.format-box { background: #1c2833; border-radius: 6pt; padding: 15pt; text-align: center; margin-bottom: 12pt; }
+.format-text { color: #2ecc71; font-family: monospace; font-size: 26pt; font-weight: bold; }
+.format-desc { color: #f39c12; font-size: 12pt; margin-top: 8pt; }
+.angle-diagram { background: #f8f9fa; border-radius: 6pt; padding: 12pt; text-align: center; margin-bottom: 12pt; }
+.example-table { width: 100%; border-collapse: collapse; font-size: 11pt; }
+.example-table th { background: #16a085; color: white; padding: 8pt; text-align: left; }
+.example-table td { padding: 8pt; border-bottom: 1px solid #ecf0f1; }
+.example-table td:first-child { font-family: monospace; color: #16a085; font-weight: bold; }
+.use-case-box { background: #f8f9fa; border-radius: 6pt; padding: 12pt; margin-bottom: 10pt; }
+.use-title { color: #16a085; font-size: 13pt; font-weight: bold; margin-bottom: 8pt; }
+.use-item { font-size: 10pt; color: #1c2833; margin-bottom: 5pt; }
+.angle-ref { background: #fff3cd; border-radius: 6pt; padding: 10pt; }
+.angle-ref h3 { color: #d35400; font-size: 12pt; margin: 0 0 8pt 0; }
+.slide-num { position: absolute; bottom: 10pt; right: 20pt; color: #7f8c8d; font-size: 10pt; }
+.time-badge { position: absolute; bottom: 10pt; left: 20pt; background: rgba(0,0,0,0.7); color: white; padding: 3pt 10pt; border-radius: 10pt; font-size: 10pt; }
+@media print { .presenter-notes { display: block !important; page-break-before: always; padding: 20pt; border: 1px solid #ccc; margin-top: 20pt; font-size: 11pt; } }
+</style></head><body>
+<div class="title-bar"><h1>Koordinat Polar (@jarak&lt;sudut)</h1></div>
+<div class="content">
+<div class="main">
+    <div class="format-box">
+        <div class="format-text">@jarak&lt;sudut</div>
+        <div class="format-desc">Jarak dan sudut dari titik sebelumnya</div>
+    </div>
+
+    <div class="angle-diagram">
+        <svg width="200" height="120" style="font-family: Arial;">
+            <defs><marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="#e74c3c"/></marker></defs>
+            <circle cx="40" cy="80" r="3" fill="#1a5276"/>
+            <line x1="40" y1="80" x2="180" y2="80" stroke="#bdc3c7" stroke-width="1"/>
+            <line x1="40" y1="80" x2="140" y2="30" stroke="#16a085" stroke-width="2" marker-end="url(#arr)"/>
+            <path d="M 70,80 A 30,30 0 0 0 58,60" fill="none" stroke="#e74c3c" stroke-width="1.5"/>
+            <text x="75" y="68" fill="#e74c3c" font-size="10pt">45°</text>
+            <text x="85" y="45" fill="#16a085" font-size="10pt">@100&lt;45</text>
+            <text x="35" y="100" fill="#1a5276" font-size="9pt">Start</text>
+        </svg>
+    </div>
+
+    <h2>Contoh Penggunaan:</h2>
+    <table class="example-table">
+        <tr><th>Input</th><th>Artinya</th></tr>
+        <tr><td>@100&lt;0</td><td>100 unit ke kanan (horizontal)</td></tr>
+        <tr><td>@100&lt;90</td><td>100 unit ke atas (vertikal)</td></tr>
+        <tr><td>@100&lt;45</td><td>100 unit diagonal 45°</td></tr>
+        <tr><td>@100&lt;180</td><td>100 unit ke kiri</td></tr>
+        <tr><td>@100&lt;-45</td><td>100 unit diagonal bawah kanan</td></tr>
+    </table>
+</div>
+<div class="sidebar">
+    <div class="use-case-box">
+        <div class="use-title">Kapan Pakai Polar?</div>
+        <div class="use-item">• Garis dengan sudut tertentu (bukan 0°/90°)</div>
+        <div class="use-item">• Atap miring dengan kemiringan tertentu</div>
+        <div class="use-item">• Chamfer dengan sudut 45°</div>
+        <div class="use-item">• Struktur dengan sudut khusus</div>
+        <div class="use-item">• Mechanical: cam profile, gear tooth</div>
+    </div>
+
+    <div class="angle-ref">
+        <h3>Referensi Sudut:</h3>
+        <div style="font-size: 10pt; color: #856404; line-height: 1.6;">
+            0° = kanan (→)<br>
+            90° = atas (↑)<br>
+            180° = kiri (←)<br>
+            270° atau -90° = bawah (↓)<br>
+            45° = diagonal kanan atas (↗)<br>
+            <strong>Sudut positif = counter-clockwise</strong>
+        </div>
+    </div>
+</div>
+</div>
+<div class="time-badge">8 menit</div>
+<div class="slide-num">41 / 62</div>
+
+<div class="presenter-notes" style="display:none;">
+<h3>CATATAN PRESENTER - Slide 41: Koordinat Polar</h3>
+
+<p><strong>Durasi:</strong> 8 menit</p>
+
+<p><strong>DEMO LANGSUNG:</strong></p>
+<ol>
+    <li>L Enter, klik, @100<0 (horizontal), @100<90 (vertikal), @100<180 (kiri), C</li>
+    <li>Demo @100<45 untuk diagonal</li>
+</ol>
+
+<p><strong>Script (Baca Langsung):</strong></p>
+<div class="script">
+"Koordinat Polar - untuk garis dengan jarak dan SUDUT tertentu.
+
+Format: @jarak<sudut
+
+Simbol < adalah sudut (angle bracket). Contoh @100<45 artinya 100 unit dengan sudut 45 derajat dari horizontal.
+
+[Tunjuk diagram]
+
+Lihat diagram. Dari titik start, @100<45 akan membuat garis sepanjang 100 unit dengan sudut 45 derajat ke atas.
+
+[Jelaskan referensi sudut]
+
+Penting untuk ingat:
+- 0 derajat = horizontal ke KANAN
+- 90 derajat = ke ATAS
+- 180 derajat = ke KIRI
+- 270 derajat atau -90 = ke BAWAH
+- Sudut positif berputar COUNTER-CLOCKWISE (berlawanan jarum jam)
+
+[Demo di layar]
+
+Saya tunjukkan. L Enter, klik...
+@100<0 Enter (horizontal ke kanan)
+@100<90 Enter (ke atas)
+@100<180 Enter (ke kiri)
+C.
+
+[Demo]
+
+Ini sama dengan rectangle, tapi ditulis dengan sudut.
+
+Sekarang yang lebih menarik - diagonal:
+
+L Enter, klik...
+@100<45 Enter...
+
+[Demo]
+
+Lihat! Garis diagonal 45 derajat, panjang 100.
+
+Kapan pakai polar? Saat kalian butuh garis dengan sudut tertentu yang bukan 0 atau 90. Contoh: atap miring, chamfer 45 derajat, atau struktur dengan sudut khusus.
+
+Untuk mechanical engineering, ini berguna untuk cam profile, gear tooth angle, dan geometri dengan sudut spesifik."
+</div>
+
+<p><strong>Transisi:</strong></p>
+<div class="script">
+"Sekarang praktik polar..."
+</div>
+</div>
+</body></html>

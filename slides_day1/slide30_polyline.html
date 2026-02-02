@@ -1,0 +1,152 @@
+<!DOCTYPE html><html><head><style>
+html { background: #ffffff; }
+body { width: 720pt; height: 405pt; margin: 0; padding: 0; font-family: Arial, sans-serif; display: flex; flex-direction: column; }
+.title-bar { background: linear-gradient(135deg, #1a5276, #2980b9); padding: 12pt 30pt; }
+h1 { color: #ffffff; font-size: 26pt; margin: 0; }
+.content { padding: 15pt 25pt; flex: 1; display: flex; gap: 20pt; }
+.main { flex: 1.2; }
+.sidebar { flex: 0.8; }
+h2 { color: #1a5276; font-size: 15pt; margin: 0 0 10pt 0; }
+.cmd-box { background: #1c2833; border-radius: 6pt; padding: 12pt; margin-bottom: 10pt; }
+.cmd-main { color: #2ecc71; font-family: monospace; font-size: 18pt; font-weight: bold; }
+.cmd-alias { color: #f39c12; font-size: 12pt; margin-top: 5pt; }
+.compare-box { background: #f8f9fa; border-radius: 6pt; padding: 12pt; margin-bottom: 10pt; }
+.compare-row { display: flex; gap: 15pt; margin-bottom: 8pt; }
+.compare-item { flex: 1; padding: 8pt; border-radius: 4pt; }
+.compare-item.line { background: #fadbd8; }
+.compare-item.pline { background: #d5f4e6; }
+.compare-title { font-size: 11pt; font-weight: bold; margin-bottom: 4pt; }
+.compare-desc { font-size: 10pt; color: #1c2833; }
+.option-card { background: #ecf0f1; border-radius: 5pt; padding: 8pt; margin-bottom: 6pt; }
+.option-title { color: #8e44ad; font-size: 11pt; font-weight: bold; }
+.option-desc { font-size: 10pt; color: #7f8c8d; }
+.advantage-box { background: #d5f4e6; border-radius: 6pt; padding: 10pt; }
+.advantage-box h3 { color: #27ae60; font-size: 12pt; margin: 0 0 8pt 0; }
+.adv-item { font-size: 10pt; color: #1e8449; margin-bottom: 5pt; }
+.slide-num { position: absolute; bottom: 10pt; right: 20pt; color: #7f8c8d; font-size: 10pt; }
+.time-badge { position: absolute; bottom: 10pt; left: 20pt; background: rgba(0,0,0,0.7); color: white; padding: 3pt 10pt; border-radius: 10pt; font-size: 10pt; }
+@media print { .presenter-notes { display: block !important; page-break-before: always; padding: 20pt; border: 1px solid #ccc; margin-top: 20pt; font-size: 11pt; } }
+</style></head><body>
+<div class="title-bar"><h1>POLYLINE - Garis Terhubung</h1></div>
+<div class="content">
+<div class="main">
+    <div class="cmd-box">
+        <div class="cmd-main">POLYLINE</div>
+        <div class="cmd-alias">Shortcut: PL</div>
+    </div>
+
+    <h2>LINE vs POLYLINE:</h2>
+    <div class="compare-box">
+        <div class="compare-row">
+            <div class="compare-item line">
+                <div class="compare-title" style="color: #c0392b;">LINE (L)</div>
+                <div class="compare-desc">Setiap segmen adalah objek TERPISAH. Select 1 = dapat 1 garis.</div>
+            </div>
+            <div class="compare-item pline">
+                <div class="compare-title" style="color: #27ae60;">POLYLINE (PL)</div>
+                <div class="compare-desc">Semua segmen adalah SATU objek. Select 1 = dapat semua.</div>
+            </div>
+        </div>
+    </div>
+
+    <h2>Cara Menggunakan:</h2>
+    <div class="compare-box">
+        <div class="adv-item"><strong>1.</strong> Ketik <strong>PL</strong> + Enter</div>
+        <div class="adv-item"><strong>2.</strong> Klik titik-titik seperti LINE</div>
+        <div class="adv-item"><strong>3.</strong> Ketik <strong>C</strong> untuk Close (menutup)</div>
+        <div class="adv-item"><strong>4.</strong> Enter untuk selesai</div>
+    </div>
+
+    <div class="advantage-box">
+        <h3>Keuntungan POLYLINE:</h3>
+        <div class="adv-item">✓ Mudah di-select (1 klik = semua)</div>
+        <div class="adv-item">✓ Bisa dihitung panjang total dengan PROPERTIES</div>
+        <div class="adv-item">✓ Bisa di-OFFSET sekaligus</div>
+        <div class="adv-item">✓ Bisa campur garis lurus dan arc dalam 1 objek</div>
+    </div>
+</div>
+<div class="sidebar">
+    <h2>Opsi dalam POLYLINE:</h2>
+
+    <div class="option-card">
+        <div class="option-title">Arc (A)</div>
+        <div class="option-desc">Beralih ke mode arc. Ketik L untuk kembali ke Line.</div>
+    </div>
+
+    <div class="option-card">
+        <div class="option-title">Width (W)</div>
+        <div class="option-desc">Mengatur ketebalan polyline. W → start width → end width</div>
+    </div>
+
+    <div class="option-card">
+        <div class="option-title">Halfwidth (H)</div>
+        <div class="option-desc">Setengah ketebalan dari center.</div>
+    </div>
+
+    <div class="option-card">
+        <div class="option-title">Close (C)</div>
+        <div class="option-desc">Menutup polyline ke titik awal.</div>
+    </div>
+
+    <div class="option-card" style="background: #fff3cd;">
+        <div class="option-title" style="color: #d35400;">Pro Tip:</div>
+        <div class="option-desc">Untuk outline/kontur komponen, SELALU gunakan POLYLINE bukan LINE. Lebih mudah dikelola!</div>
+    </div>
+</div>
+</div>
+<div class="time-badge">8 menit</div>
+<div class="slide-num">30 / 62</div>
+
+<div class="presenter-notes" style="display:none;">
+<h3>CATATAN PRESENTER - Slide 30: POLYLINE</h3>
+
+<p><strong>Durasi:</strong> 8 menit</p>
+
+<p><strong>DEMO LANGSUNG:</strong></p>
+<ol>
+    <li>Demo LINE - gambar 4 garis, lalu klik masing-masing (terpisah)</li>
+    <li>Demo POLYLINE - gambar 4 segmen, lalu klik (semua terpilih)</li>
+    <li>Demo Properties - tunjukkan total length polyline</li>
+    <li>Demo Arc dalam polyline: PL, klik, klik, A (arc), klik, L (line), klik</li>
+</ol>
+
+<p><strong>Script (Baca Langsung):</strong></p>
+<div class="script">
+"POLYLINE - ini mirip LINE tapi semua segmen jadi SATU OBJEK. Shortcut PL.
+
+Saya tunjukkan bedanya.
+
+[Demo LINE]
+Saya gambar dengan LINE - L Enter, klik, klik, klik, klik, Enter.
+Sekarang saya select satu segmen... lihat, hanya SATU yang terpilih.
+
+[Demo POLYLINE]
+Sekarang dengan POLYLINE - PL Enter, klik, klik, klik, klik, Enter.
+Saya select satu segmen... lihat, SEMUA TERPILIH sekaligus!
+
+Ini sangat berguna untuk:
+- Outline komponen - select sekaligus
+- Menghitung total panjang - lihat di Properties (Ctrl+1)
+- OFFSET - semua ikut ter-offset
+
+[Demo Properties]
+
+Lihat di Properties Panel - ada 'Length' yang menunjukkan total panjang polyline. Dengan LINE, kalian harus hitung manual.
+
+[Demo Arc dalam polyline]
+
+Polyline juga bisa campur garis dan arc. PL Enter, klik, klik (garis), ketik A (Arc), klik (arc jadi), ketik L (Line), klik (garis lagi).
+
+[Demo]
+
+Lihat! Kombinasi garis dan lengkung dalam SATU objek. Sangat powerful untuk outline komponen yang kompleks.
+
+PRO TIP: Untuk menggambar outline/kontur komponen mesin, SELALU gunakan POLYLINE, bukan LINE."
+</div>
+
+<p><strong>Transisi:</strong></p>
+<div class="script">
+"Sekarang praktik POLYLINE..."
+</div>
+</div>
+</body></html>

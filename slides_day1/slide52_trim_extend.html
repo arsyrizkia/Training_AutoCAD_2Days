@@ -1,0 +1,161 @@
+<!DOCTYPE html><html><head><style>
+html { background: #ffffff; }
+body { width: 720pt; height: 405pt; margin: 0; padding: 0; font-family: Arial, sans-serif; display: flex; flex-direction: column; }
+.title-bar { background: linear-gradient(135deg, #1a5276, #2980b9); padding: 12pt 30pt; }
+h1 { color: #ffffff; font-size: 26pt; margin: 0; }
+.content { padding: 15pt 25pt; flex: 1; display: flex; gap: 20pt; }
+.left-panel { flex: 1; }
+.right-panel { flex: 1; }
+h2 { color: #2980b9; font-size: 16pt; margin: 0 0 10pt 0; }
+.command-box { background: #1c2833; border-radius: 8pt; padding: 12pt; margin-bottom: 12pt; }
+.cmd-name { color: #3498db; font-family: monospace; font-size: 20pt; font-weight: bold; }
+.cmd-alias { color: #f39c12; font-size: 12pt; margin-top: 5pt; }
+.steps-box { background: #d6eaf8; border-radius: 6pt; padding: 10pt; margin-bottom: 10pt; }
+.step { font-size: 11pt; color: #1c2833; margin-bottom: 5pt; line-height: 1.4; }
+.step-num { display: inline-block; width: 18pt; height: 18pt; background: #2980b9; color: white; border-radius: 50%; text-align: center; font-size: 10pt; line-height: 18pt; margin-right: 5pt; }
+.diagram-box { background: #f8f9fa; border-radius: 6pt; padding: 10pt; text-align: center; margin-bottom: 10pt; }
+.tip-box { background: #fef9e7; border-radius: 6pt; padding: 10pt; }
+.tip-title { color: #d68910; font-size: 12pt; font-weight: bold; margin-bottom: 6pt; }
+.tip-text { font-size: 10pt; color: #9a7d0a; line-height: 1.5; }
+.slide-num { position: absolute; bottom: 10pt; right: 20pt; color: #7f8c8d; font-size: 10pt; }
+.time-badge { position: absolute; bottom: 10pt; left: 20pt; background: rgba(0,0,0,0.7); color: white; padding: 3pt 10pt; border-radius: 10pt; font-size: 10pt; }
+@media print { .presenter-notes { display: block !important; page-break-before: always; padding: 20pt; border: 1px solid #ccc; margin-top: 20pt; font-size: 11pt; } }
+</style></head><body>
+<div class="title-bar"><h1>TRIM & EXTEND - Memotong & Memperpanjang</h1></div>
+<div class="content">
+<div class="left-panel">
+    <h2>Perintah TRIM</h2>
+    <div class="command-box">
+        <div class="cmd-name">TRIM</div>
+        <div class="cmd-alias">Shortcut: TR</div>
+    </div>
+    <div class="steps-box">
+        <div class="step"><span class="step-num">1</span>Ketik TR → Enter</div>
+        <div class="step"><span class="step-num">2</span>Enter langsung (pilih semua sebagai cutting edge)</div>
+        <div class="step"><span class="step-num">3</span>Klik bagian garis yang mau dipotong</div>
+        <div class="step"><span class="step-num">4</span>Ulangi atau Enter selesai</div>
+    </div>
+    <div class="diagram-box">
+        <svg width="150" height="70" style="font-family: Arial;">
+            <line x1="20" y1="35" x2="130" y2="35" stroke="#3498db" stroke-width="2"/>
+            <line x1="75" y1="10" x2="75" y2="60" stroke="#e74c3c" stroke-width="2"/>
+            <text x="35" y="28" fill="#7f8c8d" font-size="9pt">potong ini</text>
+            <line x1="55" y1="20" x2="40" y2="32" stroke="#7f8c8d" stroke-width="1" marker-end="url(#arr)"/>
+        </svg>
+    </div>
+
+    <div class="tip-box">
+        <div class="tip-title">Penggunaan:</div>
+        <div class="tip-text">
+            • Buat lubang pintu/jendela di dinding<br>
+            • Potong intersection berlebih<br>
+            • Bersihkan overlap
+        </div>
+    </div>
+</div>
+<div class="right-panel">
+    <h2>Perintah EXTEND</h2>
+    <div class="command-box">
+        <div class="cmd-name">EXTEND</div>
+        <div class="cmd-alias">Shortcut: EX</div>
+    </div>
+    <div class="steps-box">
+        <div class="step"><span class="step-num">1</span>Ketik EX → Enter</div>
+        <div class="step"><span class="step-num">2</span>Enter langsung (pilih semua sebagai boundary)</div>
+        <div class="step"><span class="step-num">3</span>Klik ujung garis yang mau diperpanjang</div>
+        <div class="step"><span class="step-num">4</span>Garis akan extend ke boundary terdekat</div>
+    </div>
+    <div class="diagram-box">
+        <svg width="150" height="70" style="font-family: Arial;">
+            <line x1="20" y1="35" x2="60" y2="35" stroke="#3498db" stroke-width="2"/>
+            <line x1="60" y1="35" x2="100" y2="35" stroke="#3498db" stroke-width="2" stroke-dasharray="4,4"/>
+            <line x1="100" y1="10" x2="100" y2="60" stroke="#27ae60" stroke-width="2"/>
+            <text x="65" y="55" fill="#7f8c8d" font-size="9pt">extend ke sini</text>
+        </svg>
+    </div>
+
+    <div class="tip-box">
+        <div class="tip-title">Tips Cepat:</div>
+        <div class="tip-text">
+            • Di TRIM, tahan Shift = EXTEND<br>
+            • Di EXTEND, tahan Shift = TRIM<br>
+            • Bisa switch cepat tanpa keluar command!
+        </div>
+    </div>
+</div>
+</div>
+<div class="time-badge">8 menit</div>
+<div class="slide-num">52 / 62</div>
+
+<div class="presenter-notes" style="display:none;">
+<h3>CATATAN PRESENTER - Slide 52: TRIM & EXTEND</h3>
+
+<p><strong>Durasi:</strong> 8 menit</p>
+
+<p><strong>DEMO LANGSUNG:</strong></p>
+<ol>
+    <li>Gambar dua garis berpotongan, demo TRIM</li>
+    <li>Gambar garis pendek dan garis boundary, demo EXTEND</li>
+    <li>Demo Shift-switch antara TRIM dan EXTEND</li>
+</ol>
+
+<p><strong>Script (Baca Langsung):</strong></p>
+<div class="script">
+"TRIM dan EXTEND - dua perintah yang saling melengkapi.
+
+TRIM - shortcut TR - untuk MEMOTONG bagian garis.
+
+Caranya sangat mudah di versi AutoCAD terbaru:
+1. TR Enter
+2. Enter langsung (ini memilih SEMUA objek sebagai cutting edge)
+3. Klik bagian garis yang mau DIHAPUS
+
+[Demo TRIM]
+
+Saya gambar dua garis berpotongan membentuk tanda plus...
+TR Enter, Enter (pilih semua)...
+Sekarang klik bagian garis yang mau dipotong...
+
+[Klik salah satu segmen]
+
+Lihat! Bagian itu terpotong sampai ke intersection!
+
+Ini SANGAT berguna untuk:
+- Membuat bukaan pintu di dinding
+- Memotong overlap garis
+- Membersihkan intersection
+
+EXTEND - shortcut EX - kebalikannya, MEMPERPANJANG garis ke boundary.
+
+Caranya:
+1. EX Enter
+2. Enter (pilih semua sebagai boundary)
+3. Klik UJUNG garis yang mau diperpanjang
+
+[Demo EXTEND]
+
+Saya gambar garis pendek dan garis vertikal sebagai boundary...
+EX Enter, Enter...
+Klik ujung garis pendek...
+
+Lihat! Garis extend sampai ke boundary!
+
+[TIPS PENTING!]
+Sekarang tips yang sangat berguna - di dalam TRIM command, tahan SHIFT lalu klik = EXTEND!
+Dan sebaliknya, di EXTEND command, tahan SHIFT = TRIM!
+
+Jadi kalian bisa switch cepat tanpa keluar command!"
+</div>
+
+<p><strong>Pertanyaan yang Mungkin Muncul:</strong></p>
+<ul>
+    <li>Q: "Kalau tidak ada intersection, TRIM tetap jalan?" A: "Tidak, harus ada objek lain sebagai cutting edge"</li>
+    <li>Q: "EXTEND ke arah mana?" A: "Ke boundary terdekat dari ujung yang diklik"</li>
+</ul>
+
+<p><strong>Transisi:</strong></p>
+<div class="script">
+"Sekarang praktik TRIM dan EXTEND..."
+</div>
+</div>
+</body></html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html><html><head><style>
+html { background: #ffffff; }
+body { width: 720pt; height: 405pt; margin: 0; padding: 0; font-family: Arial, sans-serif; display: flex; flex-direction: column; }
+.header { background: linear-gradient(135deg, #1a5276, #2980b9); height: 280pt; display: flex; flex-direction: column; justify-content: center; align-items: center; position: relative; }
+.footer { background: #ffffff; height: 125pt; display: flex; flex-direction: column; justify-content: center; align-items: center; }
+h1 { color: #ffffff; font-size: 42pt; margin: 0; text-align: center; text-shadow: 2px 2px 4px rgba(0,0,0,0.3); }
+h2 { color: #3498db; font-size: 24pt; margin: 15pt 0 0 0; text-align: center; }
+p { color: #1c2833; font-size: 16pt; margin: 5pt 0; }
+.day-badge { position: absolute; top: 15pt; right: 20pt; background: #f39c12; color: white; padding: 8pt 20pt; border-radius: 20pt; font-size: 14pt; font-weight: bold; }
+.slide-num { position: absolute; bottom: 10pt; right: 20pt; color: #7f8c8d; font-size: 10pt; }
+.time-badge { position: absolute; bottom: 10pt; left: 20pt; background: rgba(0,0,0,0.7); color: white; padding: 3pt 10pt; border-radius: 10pt; font-size: 10pt; }
+
+/* Print styles for presenter notes */
+@media print {
+  .presenter-notes { display: block !important; page-break-before: always; padding: 20pt; border: 1px solid #ccc; margin-top: 20pt; font-size: 11pt; }
+  .presenter-notes h3 { color: #1a5276; border-bottom: 2px solid #1a5276; padding-bottom: 5pt; }
+  .presenter-notes ul, .presenter-notes ol { margin: 10pt 0; padding-left: 20pt; }
+  .presenter-notes li { margin-bottom: 5pt; }
+  .presenter-notes .script { background: #f8f9fa; padding: 10pt; border-left: 3px solid #27ae60; margin: 10pt 0; font-style: italic; }
+}
+</style></head><body>
+<div class="header">
+    <div class="day-badge">HARI 1</div>
+    <h1>PENGENALAN AutoCAD</h1>
+    <h2>Workshop Dasar untuk Pemula</h2>
+</div>
+<div class="footer">
+    <p>Pelatihan AutoCAD 2 Hari</p>
+    <p style="font-size: 12pt; color: #7f8c8d;">Durasi: 6 Jam per Hari | Teori & Praktik</p>
+    <div class="time-badge">5 menit</div>
+    <div class="slide-num">1 / 62</div>
+</div>
+
+<!-- PRESENTER NOTES - Hidden on screen, visible when printed -->
+<div class="presenter-notes" style="display:none;">
+<h3>CATATAN PRESENTER - Slide 01: Judul & Sambutan</h3>
+
+<p><strong>Durasi:</strong> 5 menit</p>
+
+<p><strong>Persiapan Sebelum Mulai:</strong></p>
+<ul>
+    <li>Pastikan proyektor sudah terhubung dan tampilan slide terlihat jelas</li>
+    <li>Buka AutoCAD di komputer presenter untuk demo nanti</li>
+    <li>Siapkan daftar hadir peserta</li>
+    <li>Pastikan semua peserta sudah memiliki akses ke komputer dengan AutoCAD terinstal</li>
+</ul>
+
+<p><strong>Script (Baca Langsung):</strong></p>
+<div class="script">
+"Selamat pagi semuanya, dan selamat datang di Pelatihan AutoCAD Hari Pertama!
+
+Perkenalkan, nama saya [NAMA TRAINER], saya memiliki latar belakang di bidang arsitektur dan desain interior. Saya sudah menggunakan AutoCAD selama [X] tahun untuk berbagai proyek desain.
+
+Saya tahu bahwa peserta di sini sebagian besar dari jurusan Teknik Mesin. Ini sangat menarik karena AutoCAD sebenarnya adalah software yang SANGAT penting untuk mechanical engineering - hampir semua gambar teknik mesin, dari komponen sederhana sampai assembly kompleks, dibuat dengan AutoCAD atau software CAD sejenis.
+
+Hari ini kita akan belajar dasar-dasar AutoCAD selama 6 jam, dengan perbandingan 50:50 antara teori dan praktik langsung. Jadi setelah saya jelaskan suatu konsep, kalian akan langsung mencobanya di komputer masing-masing.
+
+Sebelum kita mulai, ada pertanyaan atau ada yang ingin disampaikan?"
+</div>
+
+<p><strong>Tips untuk Trainer:</strong></p>
+<ul>
+    <li>Buat kontak mata dengan peserta, jangan hanya membaca slide</li>
+    <li>Sebutkan bahwa materi akan relevan dengan mechanical engineering</li>
+    <li>Perhatikan apakah ada peserta yang terlihat tegang - buat suasana rileks</li>
+    <li>Jika ada peserta yang terlambat, persilakan masuk tanpa interupsi</li>
+</ul>
+
+<p><strong>Pertanyaan yang Mungkin Muncul:</strong></p>
+<ul>
+    <li>Q: "Apakah kita belajar AutoCAD 2D atau 3D?" → A: "Hari 1 fokus ke 2D, karena ini dasar yang HARUS dikuasai. 3D adalah topik lanjutan."</li>
+    <li>Q: "Versi AutoCAD apa yang dipakai?" → A: "Konsep dasarnya sama untuk semua versi. Kita pakai versi [sebutkan versi]."</li>
+</ul>
+
+<p><strong>Transisi ke Slide Berikutnya:</strong></p>
+<div class="script">
+"Baik, sekarang mari kita lihat agenda hari ini secara lengkap, supaya kalian tahu apa saja yang akan kita pelajari..."
+</div>
+</div>
+</body></html>

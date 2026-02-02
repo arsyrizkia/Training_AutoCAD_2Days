@@ -1,0 +1,128 @@
+<!DOCTYPE html><html><head><style>
+html { background: #ffffff; }
+body { width: 720pt; height: 405pt; margin: 0; padding: 0; font-family: Arial, sans-serif; display: flex; flex-direction: column; }
+.title-bar { background: linear-gradient(135deg, #27ae60, #2ecc71); padding: 12pt 30pt; position: relative; }
+h1 { color: #ffffff; font-size: 24pt; margin: 0; }
+.workshop-badge { position: absolute; top: 50%; right: 30pt; transform: translateY(-50%); background: #f39c12; color: white; padding: 5pt 15pt; border-radius: 15pt; font-size: 11pt; font-weight: bold; }
+.content { padding: 15pt 25pt; flex: 1; display: flex; gap: 20pt; }
+.exercises { flex: 1.2; }
+.visual { flex: 0.8; }
+h2 { color: #27ae60; font-size: 16pt; margin: 0 0 12pt 0; }
+.exercise { margin-bottom: 10pt; padding: 10pt; background: #f8f9fa; border-radius: 6pt; border-left: 3pt solid #3498db; }
+.ex-title { color: #1a5276; font-size: 12pt; font-weight: bold; margin-bottom: 5pt; }
+.ex-steps { font-size: 11pt; color: #1c2833; line-height: 1.5; }
+.cmd { background: #2c3e50; color: #2ecc71; font-family: monospace; padding: 2pt 6pt; border-radius: 3pt; font-size: 10pt; }
+h3 { color: #1a5276; font-size: 13pt; margin: 0 0 10pt 0; }
+.shape-preview { background: #f8f9fa; border-radius: 8pt; padding: 12pt; margin-bottom: 10pt; }
+.shape-box { background: white; border: 2px solid #3498db; height: 80pt; display: flex; justify-content: center; align-items: center; margin-bottom: 6pt; }
+.shape-caption { text-align: center; font-size: 10pt; color: #7f8c8d; }
+.coffee-break { background: #ffeaa7; border-radius: 8pt; padding: 12pt; text-align: center; }
+.coffee-break h3 { color: #d35400; margin: 0 0 5pt 0; }
+.coffee-break p { color: #d35400; font-size: 11pt; margin: 0; }
+.slide-num { position: absolute; bottom: 10pt; right: 20pt; color: #7f8c8d; font-size: 10pt; }
+.time-badge { position: absolute; bottom: 10pt; left: 20pt; background: rgba(0,0,0,0.7); color: white; padding: 3pt 10pt; border-radius: 10pt; font-size: 10pt; }
+@media print { .presenter-notes { display: block !important; page-break-before: always; padding: 20pt; border: 1px solid #ccc; margin-top: 20pt; font-size: 11pt; } }
+</style></head><body>
+<div class="title-bar">
+    <h1>Latihan: Polyline Exercise</h1>
+    <span class="workshop-badge">WORKSHOP</span>
+</div>
+<div class="content">
+<div class="exercises">
+    <h2>Latihan POLYLINE:</h2>
+
+    <div class="exercise">
+        <div class="ex-title">Latihan 1: Polyline Dasar</div>
+        <div class="ex-steps">
+            <span class="cmd">PL</span> + Enter → Klik 5 titik → Enter<br>
+            Select polyline → Perhatikan SEMUA segmen terpilih
+        </div>
+    </div>
+
+    <div class="exercise">
+        <div class="ex-title">Latihan 2: Polyline Tertutup</div>
+        <div class="ex-steps">
+            <span class="cmd">PL</span> + Enter → Klik 4 titik membentuk persegi → <span class="cmd">C</span> (Close)<br>
+            Hasil: Polyline tertutup seperti rectangle
+        </div>
+    </div>
+
+    <div class="exercise">
+        <div class="ex-title">Latihan 3: Polyline dengan Arc</div>
+        <div class="ex-steps">
+            <span class="cmd">PL</span> + Enter → Klik → Klik (garis) → <span class="cmd">A</span> (Arc) → Klik → <span class="cmd">L</span> (Line) → Klik → Enter<br>
+            Hasil: Kombinasi garis dan arc dalam 1 objek
+        </div>
+    </div>
+
+    <div class="exercise">
+        <div class="ex-title">Latihan 4: Cek Panjang Total</div>
+        <div class="ex-steps">
+            Select polyline dari latihan sebelumnya<br>
+            Tekan <span class="cmd">Ctrl+1</span> (Properties)<br>
+            Cari nilai "Length" - ini total panjang polyline!
+        </div>
+    </div>
+</div>
+<div class="visual">
+    <div class="shape-preview">
+        <h3>Polyline dengan Arc:</h3>
+        <div class="shape-box">
+            <svg width="160" height="70" style="stroke: #3498db; stroke-width: 2; fill: none;">
+                <path d="M 10,50 L 50,50 L 50,20 A 30,30 0 0 1 110,20 L 110,50 L 150,50"/>
+            </svg>
+        </div>
+        <div class="shape-caption">Line + Arc + Line = 1 Polyline</div>
+    </div>
+
+    <div class="coffee-break">
+        <h3>COFFEE BREAK</h3>
+        <p>Setelah latihan ini selesai<br>14:00 - 14:15 (15 menit)</p>
+    </div>
+</div>
+</div>
+<div class="time-badge">7 menit</div>
+<div class="slide-num">31 / 62</div>
+
+<div class="presenter-notes" style="display:none;">
+<h3>CATATAN PRESENTER - Slide 31: Workshop POLYLINE</h3>
+
+<p><strong>Durasi:</strong> 7 menit</p>
+
+<p><strong>Script:</strong></p>
+<div class="script">
+"Praktik POLYLINE!
+
+[LATIHAN 1]
+Latihan 1: PL Enter, klik 5 titik, Enter. Sekarang klik di salah satu segmen - lihat semua terpilih sekaligus!
+
+[LATIHAN 2]
+Latihan 2: Buat polyline tertutup. PL Enter, klik 4 titik membentuk persegi, ketik C untuk Close.
+
+[LATIHAN 3]
+Latihan 3: Kombinasi garis dan arc. Ini powerful!
+
+PL Enter...
+Klik titik pertama...
+Klik titik kedua (garis jadi)...
+Ketik A untuk beralih ke Arc...
+Klik titik ketiga (arc jadi)...
+Ketik L untuk kembali ke Line...
+Klik titik keempat (garis lagi)...
+Enter.
+
+[Demo]
+
+Lihat! Kombinasi garis-arc-garis dalam SATU polyline.
+
+[LATIHAN 4]
+Latihan 4: Select polyline, tekan Ctrl+1 untuk Properties. Cari 'Length' - itu total panjang polyline. Dengan LINE biasa, kalian harus hitung satu-satu.
+
+[Berikan 3-4 menit eksplorasi]
+
+Setelah ini kita istirahat coffee break 15 menit. Setelah istirahat, kita akan belajar OSNAP dan mini project menggambar bentuk rumah sederhana."
+</div>
+
+<p><strong>COFFEE BREAK: 14:00 - 14:15 (15 menit)</strong></p>
+</div>
+</body></html>

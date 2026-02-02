@@ -1,0 +1,183 @@
+<!DOCTYPE html><html><head><style>
+html { background: #ffffff; }
+body { width: 720pt; height: 405pt; margin: 0; padding: 0; font-family: Arial, sans-serif; display: flex; flex-direction: column; }
+.title-bar { background: linear-gradient(135deg, #1a5276, #2980b9); padding: 12pt 30pt; }
+h1 { color: #ffffff; font-size: 26pt; margin: 0; }
+.content { padding: 12pt 25pt; flex: 1; display: flex; gap: 15pt; }
+.main { flex: 1.2; }
+.snaps { flex: 0.8; }
+h2 { color: #1a5276; font-size: 14pt; margin: 0 0 8pt 0; }
+.cmd-box { background: #1c2833; border-radius: 6pt; padding: 10pt; margin-bottom: 8pt; }
+.cmd-main { color: #2ecc71; font-family: monospace; font-size: 16pt; font-weight: bold; }
+.cmd-alias { color: #f39c12; font-size: 11pt; margin-top: 3pt; }
+.description { font-size: 11pt; color: #1c2833; line-height: 1.4; margin-bottom: 8pt; }
+.snap-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 6pt; }
+.snap-card { background: #f8f9fa; border-radius: 5pt; padding: 8pt; border-left: 3pt solid #3498db; }
+.snap-name { color: #2980b9; font-size: 11pt; font-weight: bold; }
+.snap-desc { font-size: 9pt; color: #7f8c8d; }
+.snap-icon { font-size: 14pt; float: right; }
+.important-box { background: #d5f4e6; border-radius: 6pt; padding: 10pt; margin-top: 8pt; }
+.important-box h3 { color: #27ae60; font-size: 12pt; margin: 0 0 5pt 0; }
+.important-text { font-size: 10pt; color: #1e8449; }
+.toggle-box { background: #ecf0f1; border-radius: 6pt; padding: 10pt; margin-top: 8pt; }
+.toggle-title { color: #e74c3c; font-size: 12pt; font-weight: bold; margin-bottom: 5pt; }
+.toggle-text { font-size: 10pt; color: #1c2833; }
+.key { background: #7f8c8d; color: white; padding: 1pt 5pt; border-radius: 2pt; font-size: 9pt; }
+.slide-num { position: absolute; bottom: 10pt; right: 20pt; color: #7f8c8d; font-size: 10pt; }
+.time-badge { position: absolute; bottom: 10pt; left: 20pt; background: rgba(0,0,0,0.7); color: white; padding: 3pt 10pt; border-radius: 10pt; font-size: 10pt; }
+@media print { .presenter-notes { display: block !important; page-break-before: always; padding: 20pt; border: 1px solid #ccc; margin-top: 20pt; font-size: 11pt; } }
+</style></head><body>
+<div class="title-bar"><h1>OSNAP - Object Snap</h1></div>
+<div class="content">
+<div class="main">
+    <div class="cmd-box">
+        <div class="cmd-main">OSNAP</div>
+        <div class="cmd-alias">Shortcut: F3 (toggle ON/OFF) | OS (settings)</div>
+    </div>
+
+    <div class="description">
+        Object Snap memungkinkan cursor "menempel" ke titik-titik penting pada objek yang sudah ada. <strong>SANGAT PENTING</strong> untuk gambar presisi!
+    </div>
+
+    <h2>6 OSNAP Paling Penting:</h2>
+    <div class="snap-grid">
+        <div class="snap-card">
+            <span class="snap-icon">◇</span>
+            <div class="snap-name">Endpoint</div>
+            <div class="snap-desc">Ujung garis/arc</div>
+        </div>
+        <div class="snap-card">
+            <span class="snap-icon">△</span>
+            <div class="snap-name">Midpoint</div>
+            <div class="snap-desc">Tengah garis/arc</div>
+        </div>
+        <div class="snap-card">
+            <span class="snap-icon">○</span>
+            <div class="snap-name">Center</div>
+            <div class="snap-desc">Pusat lingkaran/arc</div>
+        </div>
+        <div class="snap-card">
+            <span class="snap-icon">⨉</span>
+            <div class="snap-name">Intersection</div>
+            <div class="snap-desc">Perpotongan 2 objek</div>
+        </div>
+        <div class="snap-card">
+            <span class="snap-icon">⊥</span>
+            <div class="snap-name">Perpendicular</div>
+            <div class="snap-desc">Tegak lurus ke objek</div>
+        </div>
+        <div class="snap-card">
+            <span class="snap-icon">◌</span>
+            <div class="snap-name">Quadrant</div>
+            <div class="snap-desc">Titik 0°/90°/180°/270° lingkaran</div>
+        </div>
+    </div>
+
+    <div class="important-box">
+        <h3>Untuk Mechanical Engineering:</h3>
+        <div class="important-text">
+            OSNAP menjamin garis BENAR-BENAR bertemu di titik yang sama, bukan "hampir". Ini critical untuk gambar teknik presisi!
+        </div>
+    </div>
+</div>
+<div class="snaps">
+    <h2>Cara Mengaktifkan:</h2>
+
+    <div class="toggle-box">
+        <div class="toggle-title">Quick Toggle:</div>
+        <div class="toggle-text">
+            Tekan <span class="key">F3</span> untuk ON/OFF semua OSNAP sekaligus
+        </div>
+    </div>
+
+    <div class="toggle-box" style="margin-top: 8pt;">
+        <div class="toggle-title">Setting OSNAP:</div>
+        <div class="toggle-text">
+            Ketik <span class="key">OS</span> + Enter untuk membuka dialog setting. Centang snap yang diinginkan.
+        </div>
+    </div>
+
+    <div class="toggle-box" style="margin-top: 8pt; background: #fff3cd;">
+        <div class="toggle-title" style="color: #d35400;">One-Time Override:</div>
+        <div class="toggle-text" style="color: #856404;">
+            Saat menggambar, tahan <span class="key">Shift</span> + klik kanan untuk menu OSNAP. Pilih snap yang dibutuhkan.
+        </div>
+    </div>
+
+    <div class="important-box" style="background: #fadbd8;">
+        <h3 style="color: #c0392b;">Peringatan:</h3>
+        <div class="important-text" style="color: #922b21;">
+            Terlalu banyak OSNAP aktif = cursor jadi "loncat-loncat". Aktifkan hanya yang diperlukan!
+        </div>
+    </div>
+</div>
+</div>
+<div class="time-badge">8 menit</div>
+<div class="slide-num">32 / 62</div>
+
+<div class="presenter-notes" style="display:none;">
+<h3>CATATAN PRESENTER - Slide 32: OSNAP</h3>
+
+<p><strong>Durasi:</strong> 8 menit</p>
+
+<p><strong>DEMO LANGSUNG - WAJIB!</strong></p>
+<ol>
+    <li>Gambar garis dan lingkaran</li>
+    <li>Tekan F3 (OSNAP ON)</li>
+    <li>Mulai LINE, dekatkan cursor ke ujung garis - tunjukkan marker Endpoint</li>
+    <li>Dekatkan ke tengah - tunjukkan marker Midpoint</li>
+    <li>Dekatkan ke center lingkaran - tunjukkan marker Center</li>
+    <li>Demo Shift+klik kanan untuk override menu</li>
+</ol>
+
+<p><strong>Script (Baca Langsung):</strong></p>
+<div class="script">
+"Sekarang konsep yang SANGAT PENTING - OSNAP atau Object Snap.
+
+[Demo di layar - gambar garis dan lingkaran dulu]
+
+OSNAP membuat cursor kalian bisa 'menempel' ke titik-titik penting pada objek yang sudah ada.
+
+Saya aktifkan OSNAP dengan F3...
+
+[Tekan F3]
+
+Lihat di status bar bawah - OSNAP sekarang ON.
+
+Sekarang saya mulai command LINE, L Enter...
+
+[L Enter]
+
+Saya dekatkan cursor ke UJUNG garis ini...
+
+[Dekatkan cursor]
+
+Lihat! Ada marker berbentuk kotak - ini ENDPOINT. Kalau saya klik sekarang, garis baru akan TEPAT mulai dari ujung garis yang ada.
+
+[Dekatkan ke tengah garis]
+
+Sekarang marker berbentuk segitiga - ini MIDPOINT, tepat di tengah garis.
+
+[Dekatkan ke center lingkaran]
+
+Dan ini marker untuk CENTER lingkaran.
+
+Mengapa ini PENTING? Terutama untuk mechanical engineering:
+
+Bayangkan kalian menggambar komponen yang harus presisi. Tanpa OSNAP, kalian mungkin klik 'hampir' di ujung garis, tapi tidak TEPAT. Di gambar terlihat sama, tapi sebenarnya ada gap kecil. Ini bisa jadi masalah saat di-manufacture.
+
+Dengan OSNAP, kalian PASTI menggambar di titik yang tepat!
+
+[Demo Shift+klik kanan]
+
+Kalau kalian butuh snap tertentu saja, saat menggambar tahan Shift dan klik kanan. Muncul menu - pilih snap yang dibutuhkan.
+
+PERINGATAN: Jangan aktifkan TERLALU BANYAK osnap. Cursor akan loncat-loncat dan susah dikontrol. Aktifkan yang perlu saja."
+</div>
+
+<p><strong>Transisi:</strong></p>
+<div class="script">
+"Sekarang praktik OSNAP..."
+</div>
+</div>
+</body></html>

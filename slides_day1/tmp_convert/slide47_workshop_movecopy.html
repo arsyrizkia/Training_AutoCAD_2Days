@@ -1,0 +1,82 @@
+<!DOCTYPE html><html><head><style>
+html { background: #ffffff; }
+body {  width: 720pt; height: 405pt;   font-family: Arial, sans-serif; display: flex; flex-direction: column;  padding: 36pt; margin: 0; box-sizing: border-box; }
+.title-bar { background: #27AE60; padding: 8pt 20pt; position: relative; }
+h1 { color: #ffffff; font-size: 20pt; margin: 0; }
+.workshop-badge {  top: 50%;  transform: translateY(-50%); background: #f39c12; color: white; padding: 5pt 15pt; border-radius: 15pt; font-size: 10pt; font-weight: bold; }
+.content { padding: 10pt 20pt; flex: 1; display: flex; gap: 10pt; }
+.exercises { flex: 1.2; }
+.visual { flex: 0.8; }
+h2 { color: #27ae60; font-size: 10pt; margin: 0 0 6pt 0; }
+.exercise { margin- padding: 10pt; background: #f8f9fa; border-radius: 6pt; border- }
+.ex-title { color: #1a5276; font-size: 10pt; font-weight: bold; margin- }
+.ex-steps { font-size: 10pt; color: #1c2833; line-height: 1.3; }
+.coord { background: #2c3e50; color: #2ecc71; font-family: monospace; padding: 2pt 6pt; border-radius: 3pt; font-size: 10pt; }
+h3 { color: #1a5276; font-size: 10pt; margin: 0 0 5pt 0; }
+.preview-box { background: #f8f9fa; border-radius: 8pt; padding: 8pt; margin- }
+.preview-image { background: white; border: 2px solid #16a085; height: 120pt; display: flex; justify-content: center; align-items: center; margin- }
+.preview-caption { text-align: center; font-size: 10pt; color: #7f8c8d; }
+.tip-box { background: #d5f4e6; border-radius: 6pt; padding: 10pt; }
+.tip-box h3 { color: #27ae60; margin- }
+.tip-text { font-size: 10pt; color: #1e8449; line-height: 1.3; }
+.slide-num {    color: #7f8c8d; font-size: 10pt; }
+.time-badge {    background: rgba(0,0,0,0.7); color: white; padding: 3pt 10pt; border-radius: 10pt; font-size: 10pt; }
+@media print { .presenter-notes { display: block !important; page-break-before: always; padding: 20pt; border: 1px solid #ccc; margin- font-size: 10pt; } }
+</style></head><body style="; overflow: hidden;">
+<div class="title-bar">
+    <h1>Latihan: MOVE &amp; COPY</h1>
+    <span class="workshop-badge">WORKSHOP</span>
+</div>
+<div class="content">
+<div class="exercises">
+    <h2>Latihan Praktis:</h2>
+
+    <div class="exercise">
+        <div class="ex-title"><p>Latihan 1: MOVE dengan Koordinat Relatif</p></div>
+        <div class="ex-steps"><p>Gambar circle Ø50 → M → pilih → Enter → klik center</p><br><p>→ ketik</p><span class="coord">@150,0</span><p>→ Enter</p><br>
+            <em>Circle berpindah 150 unit ke kanan</em>
+        </div>
+    </div>
+
+    <div class="exercise">
+        <div class="ex-title"><p>Latihan 2: COPY Bolt Hole Pattern</p></div>
+        <div class="ex-steps"><p>Gambar circle Ø10 (bolt hole) → CO → pilih → Enter</p><br><p>→ klik center →</p><span class="coord">@60,0</span><p>→</p><span class="coord">@0,60</span><p>→</p><span class="coord">@-60,0</span><p>→ Enter</p><br>
+            <em>4 bolt holes dengan spacing 60mm</em>
+        </div>
+    </div>
+
+    <div class="exercise">
+        <div class="ex-title"><p>Latihan 3: Arrange Furniture</p></div>
+        <div class="ex-steps"><p>Gambar rectangle 50x30 (meja) → CO → pilih → Enter</p><br><p>→ klik corner → klik 3 posisi berbeda untuk ruangan</p><br>
+            <em>3 meja di ruangan</em>
+        </div>
+    </div>
+
+    <div class="exercise">
+        <div class="ex-title"><p>Latihan 4: MOVE Multiple Objects</p></div>
+        <div class="ex-steps"><p>Pilih beberapa objek sekaligus (window selection)</p><br><p>→ M → Enter → klik base point → klik destination</p><br>
+            <em>Semua objek terpilih pindah bersama</em>
+        </div>
+    </div>
+</div>
+<div class="visual">
+    <div class="preview-box">
+        <h3>Bolt Pattern (4 holes):</h3>
+        <div class="preview-image">
+            <p style="color: #7f8c8d; font-style: italic;">[Diagram]</p>
+        </div>
+        <div class="preview-caption"><p>Copy circle ke 4 posisi</p></div>
+    </div>
+
+    <div class="tip-box">
+        <h3>Tips Selection:</h3>
+        <div class="tip-text"><p>Klik kiri-ke-kanan = Window (objek harus 100% di dalam)</p><br><p>Klik kanan-ke-kiri = Crossing (objek sebagian tersentuh)</p><br><p>Shift+klik = Deselect objek</p></div>
+    </div>
+</div>
+</div>
+
+
+
+
+
+</body></html>

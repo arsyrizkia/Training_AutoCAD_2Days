@@ -1,0 +1,66 @@
+<!DOCTYPE html><html><head><style>
+html { background: #ffffff; }
+body {  width: 720pt; height: 405pt;   font-family: Arial, sans-serif; display: flex; flex-direction: column;  padding: 36pt; margin: 0; box-sizing: border-box; }
+.title-bar { background: #1A5276; padding: 8pt 20pt; }
+h1 { color: #ffffff; font-size: 22pt; margin: 0; }
+.content { padding: 10pt 20pt; flex: 1; display: flex; gap: 10pt; }
+.main { flex: 1; }
+h2 { color: #1a5276; font-size: 15pt; margin: 0 0 5pt 0; }
+.principle-box { background: #d5f4e6; border: 2px solid #27ae60; border-radius: 8pt; padding: 10pt; text-align: center; margin- }
+.principle-text { color: #27ae60; font-size: 18pt; font-weight: bold; }
+.principle-sub { color: #1e8449; font-size: 10pt; margin- }
+.scale-table { width: 100%; border-collapse: collapse; font-size: 10pt; margin- }
+.scale-table th { background: #3498db; color: white; padding: 8pt; text-align: center; }
+.scale-table td { padding: 8pt; border-bottom: 1px solid #ecf0f1; text-align: center; }
+.scale-table tr:nth-child(even) { background: #f8f9fa; }
+.example-box { display: flex; gap: 8pt; }
+.example-card { flex: 1; background: #f8f9fa; border-radius: 6pt; padding: 10pt; }
+.example-title { color: #8e44ad; font-size: 10pt; font-weight: bold; margin- }
+.example-content { font-size: 10pt; color: #1c2833; line-height: 1.3; }
+.important-note { background: #fff3cd; border-radius: 6pt; padding: 10pt; margin- }
+.note-title { color: #d35400; font-size: 10pt; font-weight: bold; margin- }
+.note-text { font-size: 10pt; color: #856404; }
+.slide-num {    color: #7f8c8d; font-size: 10pt; }
+.time-badge {    background: rgba(0,0,0,0.7); color: white; padding: 3pt 10pt; border-radius: 10pt; font-size: 10pt; }
+@media print { .presenter-notes { display: block !important; page-break-before: always; padding: 20pt; border: 1px solid #ccc; margin- font-size: 10pt; } }
+</style></head><body style="; overflow: hidden;">
+<div class="title-bar"><h1>Prinsip Skala Gambar</h1></div>
+<div class="content">
+<div class="main">
+    <div class="principle-box">
+        <div class="principle-text"><p>GAMBAR 1:1 (UKURAN SEBENARNYA)</p></div>
+        <div class="principle-sub"><p>Di AutoCAD, selalu gambar dengan ukuran REAL. Skala diatur saat PRINT.</p></div>
+    </div>
+
+    <h2>Contoh:</h2>
+    <table class="scale-table">
+        <tbody><tr><th>Objek Real</th><th>Di AutoCAD</th><th>Saat Print</th></tr>
+        <tr><td>Shaft Ø50mm</td><td>Gambar circle Ø50</td><td>Atur skala di print setting</td></tr>
+        <tr><td>Ruang 4x5 meter</td><td>Gambar 4000x5000 mm</td><td>Print skala 1:100 atau 1:50</td></tr>
+        <tr><td>Bolt M10</td><td>Gambar sesuai ukuran M10</td><td>Print di kertas yang sesuai</td></tr>
+    </tbody></table>
+
+    <div class="example-box">
+        <div class="example-card">
+            <div class="example-title"><p>Mechanical (mm)</p></div>
+            <div class="example-content"><p>Shaft diameter 50mm</p><br><p>→ Gambar circle dengan diameter</p><strong>50</strong><br><p>→ AutoCAD: 50 unit = 50mm</p></div>
+        </div>
+        <div class="example-card">
+            <div class="example-title"><p>Architecture (m → mm)</p></div>
+            <div class="example-content"><p>Ruang 4m x 5m</p><br><p>→ Gambar rectangle</p><strong>4000 x 5000</strong><br><p>→ 4000mm = 4m</p></div>
+        </div>
+    </div>
+
+    <div class="important-note">
+        <div class="note-title"><p>Penting untuk Mechanical Engineering:</p></div>
+        <div class="note-text"><p>Kalau unit = millimeters, maka 1 unit AutoCAD = 1mm.</p><br><p>Shaft Ø50mm → gambar circle dengan radius 25 (atau diameter 50).</p><br>
+            <strong>JANGAN gambar ukuran kecil lalu scale up!</strong><p>Selalu gambar 1:1.</p></div>
+    </div>
+</div>
+</div>
+
+
+
+
+
+</body></html>

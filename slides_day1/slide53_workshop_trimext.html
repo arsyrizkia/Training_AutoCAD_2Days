@@ -1,0 +1,157 @@
+<!DOCTYPE html><html><head><style>
+html { background: #ffffff; }
+body { width: 720pt; height: 405pt; margin: 0; padding: 0; font-family: Arial, sans-serif; display: flex; flex-direction: column; }
+.title-bar { background: linear-gradient(135deg, #27ae60, #2ecc71); padding: 12pt 30pt; position: relative; }
+h1 { color: #ffffff; font-size: 24pt; margin: 0; }
+.workshop-badge { position: absolute; top: 50%; right: 30pt; transform: translateY(-50%); background: #f39c12; color: white; padding: 5pt 15pt; border-radius: 15pt; font-size: 11pt; font-weight: bold; }
+.content { padding: 15pt 25pt; flex: 1; display: flex; gap: 20pt; }
+.exercises { flex: 1.2; }
+.visual { flex: 0.8; }
+h2 { color: #27ae60; font-size: 16pt; margin: 0 0 12pt 0; }
+.exercise { margin-bottom: 10pt; padding: 10pt; background: #f8f9fa; border-radius: 6pt; border-left: 3pt solid #2980b9; }
+.ex-title { color: #1a5276; font-size: 12pt; font-weight: bold; margin-bottom: 5pt; }
+.ex-steps { font-size: 11pt; color: #1c2833; line-height: 1.5; }
+.coord { background: #2c3e50; color: #2ecc71; font-family: monospace; padding: 2pt 6pt; border-radius: 3pt; font-size: 10pt; }
+h3 { color: #1a5276; font-size: 13pt; margin: 0 0 10pt 0; }
+.preview-box { background: #f8f9fa; border-radius: 8pt; padding: 12pt; margin-bottom: 10pt; }
+.preview-image { background: white; border: 2px solid #2980b9; height: 100pt; display: flex; justify-content: center; align-items: center; margin-bottom: 6pt; }
+.preview-caption { text-align: center; font-size: 10pt; color: #7f8c8d; }
+.shortcut-box { background: #d6eaf8; border-radius: 6pt; padding: 10pt; }
+.shortcut-title { color: #2980b9; font-size: 12pt; font-weight: bold; margin-bottom: 6pt; }
+.shortcut-text { font-size: 10pt; color: #1a5276; line-height: 1.5; }
+.slide-num { position: absolute; bottom: 10pt; right: 20pt; color: #7f8c8d; font-size: 10pt; }
+.time-badge { position: absolute; bottom: 10pt; left: 20pt; background: rgba(0,0,0,0.7); color: white; padding: 3pt 10pt; border-radius: 10pt; font-size: 10pt; }
+@media print { .presenter-notes { display: block !important; page-break-before: always; padding: 20pt; border: 1px solid #ccc; margin-top: 20pt; font-size: 11pt; } }
+</style></head><body>
+<div class="title-bar">
+    <h1>Latihan: TRIM & EXTEND</h1>
+    <span class="workshop-badge">WORKSHOP</span>
+</div>
+<div class="content">
+<div class="exercises">
+    <h2>Latihan Praktis:</h2>
+
+    <div class="exercise">
+        <div class="ex-title">Latihan 1: Buat Lubang Pintu di Dinding</div>
+        <div class="ex-steps">
+            Gambar 2 garis paralel (dinding) → gambar 2 garis vertikal (batas pintu)<br>
+            → TR → Enter → klik 2 segmen dinding di antara garis vertikal<br>
+            <em>Lubang pintu 80cm di dinding!</em>
+        </div>
+    </div>
+
+    <div class="exercise">
+        <div class="ex-title">Latihan 2: Bersihkan Grid Intersection</div>
+        <div class="ex-steps">
+            Gambar 2 garis horizontal + 2 garis vertikal (grid)<br>
+            → TR → Enter → klik bagian yang keluar dari kotak<br>
+            <em>Grid bersih tanpa garis berlebih</em>
+        </div>
+    </div>
+
+    <div class="exercise">
+        <div class="ex-title">Latihan 3: Extend ke Wall</div>
+        <div class="ex-steps">
+            Gambar garis vertikal (dinding) + garis horizontal pendek<br>
+            → EX → Enter → klik ujung garis horizontal<br>
+            <em>Garis extend sampai dinding</em>
+        </div>
+    </div>
+
+    <div class="exercise">
+        <div class="ex-title">Latihan 4: Kombinasi TRIM + Shift=EXTEND</div>
+        <div class="ex-steps">
+            TR → Enter → klik untuk trim → tahan Shift + klik untuk extend<br>
+            <em>Switch antara TRIM dan EXTEND tanpa keluar command!</em>
+        </div>
+    </div>
+</div>
+<div class="visual">
+    <div class="preview-box">
+        <h3>Lubang Pintu:</h3>
+        <div class="preview-image">
+            <svg width="140" height="80" style="fill: none; stroke-width: 2;">
+                <!-- Wall top -->
+                <line x1="10" y1="25" x2="50" y2="25" stroke="#2980b9"/>
+                <line x1="90" y1="25" x2="130" y2="25" stroke="#2980b9"/>
+                <!-- Wall bottom -->
+                <line x1="10" y1="55" x2="50" y2="55" stroke="#2980b9"/>
+                <line x1="90" y1="55" x2="130" y2="55" stroke="#2980b9"/>
+                <!-- Door opening lines -->
+                <line x1="50" y1="20" x2="50" y2="60" stroke="#e74c3c" stroke-dasharray="3,3"/>
+                <line x1="90" y1="20" x2="90" y2="60" stroke="#e74c3c" stroke-dasharray="3,3"/>
+                <!-- Dimension -->
+                <text x="60" y="45" fill="#7f8c8d" font-size="8pt">80cm</text>
+            </svg>
+        </div>
+        <div class="preview-caption">Trim dinding untuk lubang pintu</div>
+    </div>
+
+    <div class="shortcut-box">
+        <div class="shortcut-title">Shortcut Wajib Ingat:</div>
+        <div class="shortcut-text">
+            • TR = TRIM<br>
+            • EX = EXTEND<br>
+            • Di TRIM: Shift+klik = EXTEND<br>
+            • Di EXTEND: Shift+klik = TRIM
+        </div>
+    </div>
+</div>
+</div>
+<div class="time-badge">7 menit</div>
+<div class="slide-num">53 / 62</div>
+
+<div class="presenter-notes" style="display:none;">
+<h3>CATATAN PRESENTER - Slide 53: Workshop TRIM & EXTEND</h3>
+
+<p><strong>Durasi:</strong> 7 menit</p>
+
+<p><strong>Script (Baca Langsung):</strong></p>
+<div class="script">
+"Praktik TRIM dan EXTEND!
+
+[LATIHAN 1 - LUBANG PINTU]
+Latihan 1: Membuat lubang pintu di dinding. Ini sangat sering dipakai di architecture!
+
+Gambar dua garis horizontal paralel dengan offset 150 (dinding)...
+Gambar dua garis vertikal sebagai batas pintu, jarak 80 (800mm = lebar pintu standar)...
+
+TR Enter, Enter (pilih semua)...
+Klik dua segmen dinding yang ada di antara garis vertikal...
+
+[Demo]
+
+Lihat! Lubang pintu 80cm di dinding!
+
+[LATIHAN 2 - GRID]
+Latihan 2: Bersihkan grid. Kalau gambar grid dengan garis yang melewati boundary, trim untuk membersihkan.
+
+[Demo singkat jika waktu ada]
+
+[LATIHAN 3 - EXTEND]
+Latihan 3: Extend garis ke dinding. Praktis kalau garis kurang panjang.
+
+Gambar garis vertikal... gambar garis horizontal yang belum nyentuh dinding...
+EX Enter, Enter, klik ujung garis horizontal...
+
+Garis langsung extend sampai menyentuh dinding!
+
+[LATIHAN 4 - KOMBINASI]
+Latihan 4: Trick paling powerful!
+
+Dalam TRIM command, kalau tahan Shift lalu klik, itu jadi EXTEND!
+Dan sebaliknya.
+
+Jadi kalian bisa kerja cepat tanpa bolak-balik keluar masuk command.
+
+[Berikan 4 menit]
+
+Siapa yang sudah bisa membuat lubang pintu di dinding?"
+</div>
+
+<p><strong>Transisi:</strong></p>
+<div class="script">
+"Sekarang perintah terakhir untuk sesi modify - FILLET dan CHAMFER untuk sudut!"
+</div>
+</div>
+</body></html>

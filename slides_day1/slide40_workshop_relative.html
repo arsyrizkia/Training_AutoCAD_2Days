@@ -1,0 +1,126 @@
+<!DOCTYPE html><html><head><style>
+html { background: #ffffff; }
+body { width: 720pt; height: 405pt; margin: 0; padding: 0; font-family: Arial, sans-serif; display: flex; flex-direction: column; }
+.title-bar { background: linear-gradient(135deg, #27ae60, #2ecc71); padding: 12pt 30pt; position: relative; }
+h1 { color: #ffffff; font-size: 24pt; margin: 0; }
+.workshop-badge { position: absolute; top: 50%; right: 30pt; transform: translateY(-50%); background: #f39c12; color: white; padding: 5pt 15pt; border-radius: 15pt; font-size: 11pt; font-weight: bold; }
+.content { padding: 15pt 25pt; flex: 1; display: flex; gap: 20pt; }
+.exercises { flex: 1.2; }
+.visual { flex: 0.8; }
+h2 { color: #27ae60; font-size: 16pt; margin: 0 0 12pt 0; }
+.exercise { margin-bottom: 10pt; padding: 10pt; background: #f8f9fa; border-radius: 6pt; border-left: 3pt solid #8e44ad; }
+.ex-title { color: #1a5276; font-size: 12pt; font-weight: bold; margin-bottom: 5pt; }
+.ex-steps { font-size: 11pt; color: #1c2833; line-height: 1.5; }
+.coord { background: #2c3e50; color: #2ecc71; font-family: monospace; padding: 2pt 6pt; border-radius: 3pt; font-size: 10pt; }
+h3 { color: #1a5276; font-size: 13pt; margin: 0 0 10pt 0; }
+.shape-preview { background: #f8f9fa; border-radius: 8pt; padding: 12pt; margin-bottom: 10pt; }
+.shape-box { background: white; border: 2px solid #8e44ad; height: 100pt; display: flex; justify-content: center; align-items: center; margin-bottom: 6pt; }
+.shape-caption { text-align: center; font-size: 10pt; color: #7f8c8d; }
+.tip-box { background: #d5f4e6; border-radius: 6pt; padding: 10pt; }
+.tip-box h3 { color: #27ae60; }
+.slide-num { position: absolute; bottom: 10pt; right: 20pt; color: #7f8c8d; font-size: 10pt; }
+.time-badge { position: absolute; bottom: 10pt; left: 20pt; background: rgba(0,0,0,0.7); color: white; padding: 3pt 10pt; border-radius: 10pt; font-size: 10pt; }
+@media print { .presenter-notes { display: block !important; page-break-before: always; padding: 20pt; border: 1px solid #ccc; margin-top: 20pt; font-size: 11pt; } }
+</style></head><body>
+<div class="title-bar">
+    <h1>Latihan: Koordinat Relatif</h1>
+    <span class="workshop-badge">WORKSHOP</span>
+</div>
+<div class="content">
+<div class="exercises">
+    <h2>Latihan Koordinat Relatif:</h2>
+
+    <div class="exercise">
+        <div class="ex-title">Latihan 1: Rectangle 100x80</div>
+        <div class="ex-steps">
+            L → klik sembarang → <span class="coord">@100,0</span> → <span class="coord">@0,80</span> → <span class="coord">@-100,0</span> → C
+        </div>
+    </div>
+
+    <div class="exercise">
+        <div class="ex-title">Latihan 2: Persegi 50x50</div>
+        <div class="ex-steps">
+            L → klik → <span class="coord">@50,0</span> → <span class="coord">@0,50</span> → <span class="coord">@-50,0</span> → C
+        </div>
+    </div>
+
+    <div class="exercise">
+        <div class="ex-title">Latihan 3: L-Bracket (Mechanical)</div>
+        <div class="ex-steps">
+            L → klik → <span class="coord">@80,0</span> → <span class="coord">@0,20</span> → <span class="coord">@-50,0</span> → <span class="coord">@0,40</span> → <span class="coord">@-30,0</span> → C
+        </div>
+    </div>
+
+    <div class="exercise">
+        <div class="ex-title">Latihan 4: Step Shape</div>
+        <div class="ex-steps">
+            L → klik → <span class="coord">@40,0</span> → <span class="coord">@0,20</span> → <span class="coord">@40,0</span> → <span class="coord">@0,20</span> → <span class="coord">@40,0</span> → <span class="coord">@0,20</span> → <span class="coord">@-120,0</span> → C
+        </div>
+    </div>
+</div>
+<div class="visual">
+    <div class="shape-preview">
+        <h3>L-Bracket (Latihan 3):</h3>
+        <div class="shape-box">
+            <svg width="100" height="80" style="fill: none; stroke: #8e44ad; stroke-width: 2;">
+                <path d="M 10,70 L 90,70 L 90,50 L 40,50 L 40,10 L 10,10 Z"/>
+            </svg>
+        </div>
+        <div class="shape-caption">80x60, dengan step 50x40</div>
+    </div>
+
+    <div class="tip-box">
+        <h3>Ingat:</h3>
+        <p style="font-size: 10pt; color: #1e8449;">
+            • + X = ke kanan<br>
+            • - X = ke kiri<br>
+            • + Y = ke atas<br>
+            • - Y = ke bawah
+        </p>
+    </div>
+</div>
+</div>
+<div class="time-badge">7 menit</div>
+<div class="slide-num">40 / 62</div>
+
+<div class="presenter-notes" style="display:none;">
+<h3>CATATAN PRESENTER - Slide 40: Workshop Relatif</h3>
+
+<p><strong>Durasi:</strong> 7 menit</p>
+
+<p><strong>Script:</strong></p>
+<div class="script">
+"Praktik koordinat relatif!
+
+[LATIHAN 1-2]
+Latihan 1 dan 2 adalah rectangle basic. Ingat pola: kanan, atas, kiri, close.
+
+[LATIHAN 3 - PENTING]
+Latihan 3: L-Bracket. Ini bentuk yang sangat umum di mechanical engineering!
+
+L Enter, klik sembarang...
+@80,0 - ke kanan 80
+@0,20 - naik 20
+@-50,0 - ke kiri 50
+@0,40 - naik 40
+@-30,0 - ke kiri 30 (untuk menutup sisa)
+C - close
+
+[Demo]
+
+Lihat! L-bracket dengan ukuran presisi.
+
+[LATIHAN 4]
+Latihan 4: Step shape. Tiga step naik.
+
+[Berikan 4-5 menit eksplorasi]
+
+Sudah mulai terasa powerful kan? Dengan relatif, kalian bisa gambar bentuk apapun dengan ukuran presisi!"
+</div>
+
+<p><strong>Transisi:</strong></p>
+<div class="script">
+"Sekarang koordinat terakhir - Polar, untuk garis dengan sudut tertentu..."
+</div>
+</div>
+</body></html>

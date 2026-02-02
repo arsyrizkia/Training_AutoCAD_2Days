@@ -1,0 +1,52 @@
+<!DOCTYPE html><html><head><style>
+
+html { background: #ffffff; }
+body {  width: 720pt; height: 405pt;   font-family: Arial, sans-serif; display: flex; flex-direction: column;  padding: 36pt; margin: 0; box-sizing: border-box; }
+.title-bar { background: #1A5276; padding: 8pt 20pt; }
+h1 { color: #ffffff; font-size: 22pt; margin: 0; }
+.content { padding: 10pt 20pt; flex: 1; display: flex; gap: 8pt; }
+.setting-card { flex: 1; background: #f8f9fa; border-radius: 8pt; padding: 8pt; border- }
+h2 { color: #1a5276; font-size: 10pt; margin: 0 0 5pt 0; display: flex; align-items: center; gap: 8pt; }
+.icon { font-size: 18pt; }
+.setting-desc { font-size: 10pt; color: #1c2833; line-height: 1.2; margin- }
+.cmd-box { background: #2c3e50; border-radius: 4pt; padding: 8pt; margin- }
+.cmd-label { color: #7f8c8d; font-size: 9pt; }
+.cmd-text { color: #2ecc71; font-family: monospace; font-size: 10pt; }
+.setting-tip { font-size: 10pt; color: #7f8c8d; font-style: italic; margin- padding- border-top: 1px dashed #ddd; }
+.recommended { background: #d5f4e6; border-radius: 4pt; padding: 6pt; margin- font-size: 10pt; color: #1e8449; }
+.slide-num {    color: #7f8c8d; font-size: 10pt; }
+.time-badge {    background: rgba(0,0,0,0.7); color: white; padding: 3pt 10pt; border-radius: 10pt; font-size: 10pt; }
+@media print { .presenter-notes { display: block !important; page-break-before: always; padding: 20pt; border: 1px solid #ccc; margin- font-size: 10pt; } .presenter-notes h3 { color: #1a5276; } .presenter-notes .script { background: #f8f9fa; padding: 10pt; border-left: 3px solid #27ae60; margin: 10pt 0; font-style: italic; } }
+
+</style></head><body style="; overflow: hidden;">
+<div class="title-bar">
+    <h1>Pengaturan Awal - Units, Grid, Snap (1/2)</h1>
+    
+</div>
+<div class="content">
+<div class="setting-card">
+    <h2><span class="icon">📏</span> UNITS</h2>
+    <div class="setting-desc"><p>Menentukan satuan ukuran drawing. Untuk teknik mesin gunakan <strong>Millimeters</strong>, untuk arsitektur bisa Meters.</p></div>
+    <div class="cmd-box">
+        <div class="cmd-label"><p>Command:</p></div>
+        <div class="cmd-text"><p>UNITS</p></div>
+    </div>
+    <div class="setting-desc"><p>Pilih: Length Type = <strong>Decimal</strong>, Precision = <strong>0.00</strong></p></div>
+    <div class="recommended"><p>
+        <strong>Mechanical:</strong> Millimeters, Precision 0.01<br>
+        <strong>Architecture:</strong> Meters, Precision 0.001
+    </p></div>
+</div>
+<div class="setting-card">
+    <h2><span class="icon">🔲</span> GRID</h2>
+    <div class="setting-desc"><p>Menampilkan garis bantu berbentuk kotak di Drawing Area. Membantu orientasi dan estimasi jarak.</p></div>
+    <div class="cmd-box">
+        <div class="cmd-label"><p>Shortcut:</p></div>
+        <div class="cmd-text"><p>F7</p></div>
+    </div>
+    <div class="setting-desc"><p>Tekan F7 untuk toggle ON/OFF. Atau klik icon Grid di Status Bar.</p></div>
+    <div class="setting-tip"><p>Grid hanya visual aid, tidak tercetak saat print.</p></div>
+</div>
+</div>
+
+</body></html>

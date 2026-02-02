@@ -1,0 +1,151 @@
+<!DOCTYPE html><html><head><style>
+html { background: #ffffff; }
+body { width: 720pt; height: 405pt; margin: 0; padding: 0; font-family: Arial, sans-serif; display: flex; flex-direction: column; }
+.title-bar { background: linear-gradient(135deg, #1a5276, #2980b9); padding: 12pt 30pt; }
+h1 { color: #ffffff; font-size: 26pt; margin: 0; }
+.content { padding: 15pt 25pt; flex: 1; display: flex; gap: 20pt; }
+.main { flex: 1.2; }
+.methods { flex: 0.8; }
+h2 { color: #1a5276; font-size: 16pt; margin: 0 0 10pt 0; }
+.cmd-box { background: #1c2833; border-radius: 6pt; padding: 12pt; margin-bottom: 12pt; }
+.cmd-main { color: #2ecc71; font-family: monospace; font-size: 18pt; font-weight: bold; }
+.cmd-alias { color: #f39c12; font-size: 12pt; margin-top: 5pt; }
+.basic-steps { background: #f8f9fa; border-radius: 6pt; padding: 12pt; margin-bottom: 10pt; }
+.step { display: flex; align-items: flex-start; margin-bottom: 6pt; }
+.step-num { background: #3498db; color: white; width: 18pt; height: 18pt; border-radius: 50%; display: flex; justify-content: center; align-items: center; font-size: 10pt; margin-right: 8pt; flex-shrink: 0; }
+.step-text { font-size: 11pt; color: #1c2833; line-height: 1.4; }
+.method-card { background: #f8f9fa; border-radius: 6pt; padding: 10pt; margin-bottom: 8pt; border-left: 3pt solid #9b59b6; }
+.method-title { color: #8e44ad; font-size: 11pt; font-weight: bold; margin-bottom: 4pt; }
+.method-desc { font-size: 10pt; color: #1c2833; line-height: 1.3; }
+.method-cmd { color: #2980b9; font-family: monospace; font-size: 9pt; }
+.example-box { background: #d5f4e6; border-radius: 6pt; padding: 10pt; margin-top: 10pt; }
+.example-box h3 { color: #27ae60; font-size: 12pt; margin: 0 0 6pt 0; }
+.example-text { font-size: 10pt; color: #1e8449; }
+.slide-num { position: absolute; bottom: 10pt; right: 20pt; color: #7f8c8d; font-size: 10pt; }
+.time-badge { position: absolute; bottom: 10pt; left: 20pt; background: rgba(0,0,0,0.7); color: white; padding: 3pt 10pt; border-radius: 10pt; font-size: 10pt; }
+@media print { .presenter-notes { display: block !important; page-break-before: always; padding: 20pt; border: 1px solid #ccc; margin-top: 20pt; font-size: 11pt; } }
+</style></head><body>
+<div class="title-bar"><h1>CIRCLE - Perintah Lingkaran</h1></div>
+<div class="content">
+<div class="main">
+    <div class="cmd-box">
+        <div class="cmd-main">CIRCLE</div>
+        <div class="cmd-alias">Shortcut: C</div>
+    </div>
+
+    <h2>Metode Default (Center, Radius):</h2>
+    <div class="basic-steps">
+        <div class="step"><span class="step-num">1</span><span class="step-text">Ketik <strong>C</strong> lalu tekan <strong>Enter</strong></span></div>
+        <div class="step"><span class="step-num">2</span><span class="step-text">Klik untuk menentukan <strong>titik pusat</strong></span></div>
+        <div class="step"><span class="step-num">3</span><span class="step-text">Geser mouse dan klik untuk <strong>radius</strong>, ATAU ketik nilai radius (misal: <strong>50</strong>)</span></div>
+    </div>
+
+    <div class="example-box">
+        <h3>Contoh Mechanical Engineering:</h3>
+        <div class="example-text">
+            • <strong>Bolt hole pattern</strong> - lubang baut pada flange<br>
+            • <strong>Shaft cross-section</strong> - penampang poros<br>
+            • <strong>Bearing housing</strong> - rumah bearing<br>
+            • <strong>Gear pitch circle</strong> - lingkaran pitch gear
+        </div>
+    </div>
+</div>
+<div class="methods">
+    <h2>5 Metode CIRCLE:</h2>
+
+    <div class="method-card">
+        <div class="method-title">1. Center, Radius</div>
+        <div class="method-desc">Default. Tentukan pusat, lalu radius.</div>
+        <div class="method-cmd">C → klik center → ketik 25 (radius)</div>
+    </div>
+
+    <div class="method-card">
+        <div class="method-title">2. Center, Diameter</div>
+        <div class="method-desc">Seperti default, tapi input diameter.</div>
+        <div class="method-cmd">C → klik center → D → ketik 50 (diameter)</div>
+    </div>
+
+    <div class="method-card">
+        <div class="method-title">3. 2 Points (2P)</div>
+        <div class="method-desc">Lingkaran melalui 2 titik (diameter).</div>
+        <div class="method-cmd">C → 2P → klik 2 titik</div>
+    </div>
+
+    <div class="method-card">
+        <div class="method-title">4. 3 Points (3P)</div>
+        <div class="method-desc">Lingkaran melalui 3 titik sembarang.</div>
+        <div class="method-cmd">C → 3P → klik 3 titik</div>
+    </div>
+
+    <div class="method-card">
+        <div class="method-title">5. Tan, Tan, Radius (TTR)</div>
+        <div class="method-desc">Lingkaran tangent ke 2 objek dengan radius tertentu.</div>
+        <div class="method-cmd">C → T → pilih 2 objek → ketik radius</div>
+    </div>
+</div>
+</div>
+<div class="time-badge">8 menit</div>
+<div class="slide-num">22 / 62</div>
+
+<div class="presenter-notes" style="display:none;">
+<h3>CATATAN PRESENTER - Slide 22: CIRCLE Command</h3>
+
+<p><strong>Durasi:</strong> 8 menit</p>
+
+<p><strong>DEMO LANGSUNG:</strong></p>
+<ol>
+    <li>Demo Center, Radius: C Enter, klik, ketik 50 Enter</li>
+    <li>Demo Center, Diameter: C Enter, klik, D, ketik 100 Enter</li>
+    <li>Demo input radius dengan klik (drag mouse)</li>
+</ol>
+
+<p><strong>Script (Baca Langsung):</strong></p>
+<div class="script">
+"CIRCLE - untuk menggambar lingkaran. Shortcut-nya C.
+
+[Demo di layar]
+
+Saya ketik C, Enter...
+
+[Ketik C, Enter]
+
+Prompt: 'Specify center point'. Saya klik di sini untuk titik pusat...
+
+[Klik]
+
+Sekarang 'Specify radius'. Saya bisa klik untuk menentukan radius secara visual, ATAU ketik angka untuk presisi. Saya ketik 50...
+
+[Ketik 50, Enter]
+
+Jadi! Lingkaran dengan radius 50 (dalam unit yang kita set tadi - millimeter).
+
+[Buat lingkaran lagi]
+
+Kalau mau pakai DIAMETER bukan radius, setelah klik center, ketik D Enter, lalu masukkan diameter...
+
+[Demo D option]
+
+Lihat? Sekarang pakai diameter 100, yang berarti radius 50 - sama dengan yang tadi.
+
+Untuk teman-teman Teknik Mesin, CIRCLE ini kalian pakai untuk:
+- Menggambar bolt hole pattern pada flange
+- Cross-section shaft
+- Bearing housing
+- Pitch circle gear
+
+Metode 2P, 3P, dan TTR lebih advanced - untuk sekarang fokus ke Center-Radius dulu."
+</div>
+
+<p><strong>Untuk Mechanical Engineering:</strong></p>
+<ul>
+    <li>Bolt hole pattern biasanya dengan ARRAY setelah buat 1 circle</li>
+    <li>Diameter lebih umum dipakai di mesin (bukan radius)</li>
+    <li>Toleransi diameter biasanya dalam 0.01mm</li>
+</ul>
+
+<p><strong>Transisi:</strong></p>
+<div class="script">
+"Sekarang praktik CIRCLE di komputer kalian..."
+</div>
+</div>
+</body></html>

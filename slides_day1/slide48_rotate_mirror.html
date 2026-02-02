@@ -1,0 +1,149 @@
+<!DOCTYPE html><html><head><style>
+html { background: #ffffff; }
+body { width: 720pt; height: 405pt; margin: 0; padding: 0; font-family: Arial, sans-serif; display: flex; flex-direction: column; }
+.title-bar { background: linear-gradient(135deg, #1a5276, #2980b9); padding: 12pt 30pt; }
+h1 { color: #ffffff; font-size: 26pt; margin: 0; }
+.content { padding: 15pt 25pt; flex: 1; display: flex; gap: 20pt; }
+.left-panel { flex: 1; }
+.right-panel { flex: 1; }
+h2 { color: #8e44ad; font-size: 16pt; margin: 0 0 10pt 0; }
+.command-box { background: #1c2833; border-radius: 8pt; padding: 12pt; margin-bottom: 12pt; }
+.cmd-name { color: #e74c3c; font-family: monospace; font-size: 20pt; font-weight: bold; }
+.cmd-alias { color: #f39c12; font-size: 12pt; margin-top: 5pt; }
+.steps-box { background: #f8f9fa; border-radius: 6pt; padding: 10pt; margin-bottom: 10pt; }
+.step { font-size: 11pt; color: #1c2833; margin-bottom: 5pt; line-height: 1.4; }
+.step-num { display: inline-block; width: 18pt; height: 18pt; background: #8e44ad; color: white; border-radius: 50%; text-align: center; font-size: 10pt; line-height: 18pt; margin-right: 5pt; }
+.diagram-box { background: #f8f9fa; border-radius: 6pt; padding: 10pt; text-align: center; margin-bottom: 10pt; }
+.use-case { background: #f5eef8; border-radius: 6pt; padding: 10pt; }
+.use-title { color: #8e44ad; font-size: 12pt; font-weight: bold; margin-bottom: 8pt; }
+.use-item { font-size: 10pt; color: #6c3483; margin-bottom: 4pt; }
+.slide-num { position: absolute; bottom: 10pt; right: 20pt; color: #7f8c8d; font-size: 10pt; }
+.time-badge { position: absolute; bottom: 10pt; left: 20pt; background: rgba(0,0,0,0.7); color: white; padding: 3pt 10pt; border-radius: 10pt; font-size: 10pt; }
+@media print { .presenter-notes { display: block !important; page-break-before: always; padding: 20pt; border: 1px solid #ccc; margin-top: 20pt; font-size: 11pt; } }
+</style></head><body>
+<div class="title-bar"><h1>ROTATE & MIRROR - Memutar & Mencerminkan</h1></div>
+<div class="content">
+<div class="left-panel">
+    <h2>Perintah ROTATE</h2>
+    <div class="command-box">
+        <div class="cmd-name">ROTATE</div>
+        <div class="cmd-alias">Shortcut: RO</div>
+    </div>
+    <div class="steps-box">
+        <div class="step"><span class="step-num">1</span>Ketik RO → Enter</div>
+        <div class="step"><span class="step-num">2</span>Pilih objek → Enter</div>
+        <div class="step"><span class="step-num">3</span>Klik titik pusat rotasi</div>
+        <div class="step"><span class="step-num">4</span>Ketik sudut (misal: 45) → Enter</div>
+    </div>
+    <div class="diagram-box">
+        <svg width="140" height="80" style="font-family: Arial;">
+            <rect x="10" y="30" width="40" height="25" fill="none" stroke="#bdc3c7" stroke-width="1.5"/>
+            <rect x="80" y="20" width="40" height="25" fill="none" stroke="#8e44ad" stroke-width="2" transform="rotate(30, 100, 32)"/>
+            <path d="M 55,42 Q 65,30 75,35" fill="none" stroke="#e74c3c" stroke-width="1.5" marker-end="url(#arr)"/>
+            <text x="60" y="25" fill="#e74c3c" font-size="9pt">30°</text>
+        </svg>
+    </div>
+
+    <div class="use-case">
+        <div class="use-title">Penggunaan:</div>
+        <div class="use-item">• Mechanical: Rotate bracket 90°</div>
+        <div class="use-item">• Architecture: Rotate door symbol</div>
+        <div class="use-item">• Sudut positif = counter-clockwise</div>
+    </div>
+</div>
+<div class="right-panel">
+    <h2>Perintah MIRROR</h2>
+    <div class="command-box">
+        <div class="cmd-name">MIRROR</div>
+        <div class="cmd-alias">Shortcut: MI</div>
+    </div>
+    <div class="steps-box">
+        <div class="step"><span class="step-num">1</span>Ketik MI → Enter</div>
+        <div class="step"><span class="step-num">2</span>Pilih objek → Enter</div>
+        <div class="step"><span class="step-num">3</span>Klik 2 titik untuk garis cermin</div>
+        <div class="step"><span class="step-num">4</span>Delete source? Y/N → Enter</div>
+    </div>
+    <div class="diagram-box">
+        <svg width="140" height="80" style="font-family: Arial;">
+            <polygon points="20,60 50,60 35,25" fill="none" stroke="#bdc3c7" stroke-width="1.5"/>
+            <line x1="70" y1="15" x2="70" y2="70" stroke="#e74c3c" stroke-width="1" stroke-dasharray="3,3"/>
+            <polygon points="120,60 90,60 105,25" fill="none" stroke="#8e44ad" stroke-width="2"/>
+            <text x="72" y="45" fill="#e74c3c" font-size="8pt">Mirror</text>
+            <text x="72" y="55" fill="#e74c3c" font-size="8pt">Line</text>
+        </svg>
+    </div>
+
+    <div class="use-case">
+        <div class="use-title">Penggunaan:</div>
+        <div class="use-item">• Gambar setengah, mirror untuk lengkap</div>
+        <div class="use-item">• Objek simetris: bracket, housing</div>
+        <div class="use-item">• Architecture: denah simetris</div>
+    </div>
+</div>
+</div>
+<div class="time-badge">8 menit</div>
+<div class="slide-num">48 / 62</div>
+
+<div class="presenter-notes" style="display:none;">
+<h3>CATATAN PRESENTER - Slide 48: ROTATE & MIRROR</h3>
+
+<p><strong>Durasi:</strong> 8 menit</p>
+
+<p><strong>DEMO LANGSUNG:</strong></p>
+<ol>
+    <li>Gambar rectangle, demo ROTATE 45 derajat</li>
+    <li>Gambar segitiga, demo MIRROR dengan garis vertikal</li>
+</ol>
+
+<p><strong>Script (Baca Langsung):</strong></p>
+<div class="script">
+"ROTATE dan MIRROR - dua perintah untuk memanipulasi orientasi objek.
+
+ROTATE - shortcut RO.
+Fungsi: memutar objek di sekitar titik pusat tertentu.
+
+Caranya:
+1. RO Enter
+2. Pilih objek, Enter
+3. Klik titik pusat rotasi - ini poros putarnya
+4. Ketik sudut, misalnya 45 untuk putar 45 derajat
+
+[Demo ROTATE]
+
+Saya gambar rectangle... RO Enter, pilih, Enter, klik pojok kiri bawah sebagai pusat, ketik 45 Enter...
+
+Lihat! Rectangle berputar 45 derajat. Sudut positif = counter-clockwise (berlawanan jarum jam).
+
+MIRROR - shortcut MI.
+Fungsi: membuat cerminan objek. Sangat powerful untuk objek simetris!
+
+Caranya:
+1. MI Enter
+2. Pilih objek, Enter
+3. Klik DUA TITIK untuk mendefinisikan garis cermin
+4. AutoCAD tanya 'Delete source objects?' - ketik N untuk keep original, Y untuk hapus
+
+[Demo MIRROR]
+
+Saya gambar segitiga... MI Enter, pilih, Enter, sekarang saya klik dua titik vertikal untuk garis cermin... N Enter (keep original)...
+
+Lihat! Segitiga sudah tercermin! Kita punya dua segitiga simetris.
+
+Ini SANGAT berguna di mechanical engineering!
+Kalau komponen simetris, gambar SETENGAH saja, lalu MIRROR. Hemat waktu 50%!
+
+Contoh: bracket, housing, gear, symmetric plate - semua bisa pakai teknik ini."
+</div>
+
+<p><strong>Pertanyaan yang Mungkin Muncul:</strong></p>
+<ul>
+    <li>Q: "Bagaimana rotate dengan sudut presisi?" A: "Ketik angka sudutnya langsung, misal 30, 45, 90"</li>
+    <li>Q: "Mirror horizontal bagaimana?" A: "Garis cermin horizontal - klik dua titik yang sejajar horizontal"</li>
+</ul>
+
+<p><strong>Transisi:</strong></p>
+<div class="script">
+"Sekarang praktik ROTATE dan MIRROR..."
+</div>
+</div>
+</body></html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html><html><head><style>
+html { background: #ffffff; }
+body { width: 720pt; height: 405pt; margin: 0; padding: 0; font-family: Arial, sans-serif; display: flex; flex-direction: column; }
+.title-bar { background: linear-gradient(135deg, #1a5276, #2980b9); padding: 12pt 30pt; }
+h1 { color: #ffffff; font-size: 26pt; margin: 0; }
+.content { padding: 15pt 25pt; flex: 1; display: flex; gap: 20pt; }
+.main { flex: 1; }
+h2 { color: #1a5276; font-size: 16pt; margin: 0 0 10pt 0; }
+.coord-diagram { background: #f8f9fa; border-radius: 8pt; padding: 15pt; text-align: center; margin-bottom: 15pt; }
+.coord-type { background: #f8f9fa; border-radius: 6pt; padding: 10pt; margin-bottom: 10pt; border-left: 4pt solid #8e44ad; }
+.type-title { color: #8e44ad; font-size: 13pt; font-weight: bold; margin-bottom: 5pt; }
+.type-format { font-family: monospace; font-size: 14pt; color: #2980b9; background: #ecf0f1; padding: 5pt 10pt; border-radius: 4pt; display: inline-block; margin: 5pt 0; }
+.type-desc { font-size: 11pt; color: #1c2833; }
+.type-example { font-size: 10pt; color: #7f8c8d; font-style: italic; margin-top: 5pt; }
+.important-box { background: #d5f4e6; border-radius: 6pt; padding: 10pt; margin-top: 10pt; }
+.important-box h3 { color: #27ae60; font-size: 12pt; margin: 0 0 5pt 0; }
+.important-text { font-size: 10pt; color: #1e8449; }
+.slide-num { position: absolute; bottom: 10pt; right: 20pt; color: #7f8c8d; font-size: 10pt; }
+.time-badge { position: absolute; bottom: 10pt; left: 20pt; background: rgba(0,0,0,0.7); color: white; padding: 3pt 10pt; border-radius: 10pt; font-size: 10pt; }
+@media print { .presenter-notes { display: block !important; page-break-before: always; padding: 20pt; border: 1px solid #ccc; margin-top: 20pt; font-size: 11pt; } }
+</style></head><body>
+<div class="title-bar"><h1>Konsep Sistem Koordinat</h1></div>
+<div class="content">
+<div class="main">
+    <div class="coord-diagram">
+        <svg width="280" height="140" style="font-family: Arial;">
+            <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#e74c3c"/></marker></defs>
+            <line x1="40" y1="100" x2="260" y2="100" stroke="#e74c3c" stroke-width="2" marker-end="url(#arrow)"/>
+            <line x1="60" y1="120" x2="60" y2="20" stroke="#27ae60" stroke-width="2" marker-end="url(#arrow)"/>
+            <text x="250" y="115" fill="#e74c3c" font-size="12pt">X (horizontal)</text>
+            <text x="70" y="30" fill="#27ae60" font-size="12pt">Y (vertikal)</text>
+            <circle cx="60" cy="100" r="4" fill="#1a5276"/>
+            <text x="50" y="130" fill="#1a5276" font-size="10pt" font-weight="bold">Origin (0,0)</text>
+            <circle cx="160" cy="50" r="5" fill="#8e44ad"/>
+            <text x="170" y="55" fill="#8e44ad" font-size="10pt">Titik (100, 50)</text>
+            <line x1="60" y1="50" x2="160" y2="50" stroke="#8e44ad" stroke-dasharray="5,3"/>
+            <line x1="160" y1="100" x2="160" y2="50" stroke="#8e44ad" stroke-dasharray="5,3"/>
+        </svg>
+    </div>
+
+    <h2>3 Jenis Koordinat di AutoCAD:</h2>
+
+    <div class="coord-type">
+        <div class="type-title">1. ABSOLUT - Dari Origin (0,0)</div>
+        <div class="type-format">X,Y</div>
+        <div class="type-desc">Koordinat dari titik origin (0,0). Selalu tetap tidak peduli posisi sebelumnya.</div>
+        <div class="type-example">Contoh: 100,50 → titik di X=100, Y=50 dari origin</div>
+    </div>
+
+    <div class="coord-type">
+        <div class="type-title">2. RELATIF - Dari Titik Sebelumnya</div>
+        <div class="type-format">@X,Y</div>
+        <div class="type-desc">Koordinat dari titik TERAKHIR yang diklik. Simbol @ = "relatif".</div>
+        <div class="type-example">Contoh: @100,50 → 100 ke kanan, 50 ke atas dari titik sebelumnya</div>
+    </div>
+
+    <div class="coord-type">
+        <div class="type-title">3. POLAR - Jarak dan Sudut</div>
+        <div class="type-format">@jarak&lt;sudut</div>
+        <div class="type-desc">Koordinat dengan jarak dan sudut dari titik sebelumnya.</div>
+        <div class="type-example">Contoh: @100<45 → 100 unit dengan sudut 45° dari horizontal</div>
+    </div>
+</div>
+</div>
+<div class="time-badge">8 menit</div>
+<div class="slide-num">36 / 62</div>
+
+<div class="presenter-notes" style="display:none;">
+<h3>CATATAN PRESENTER - Slide 36: Konsep Sistem Koordinat</h3>
+
+<p><strong>Durasi:</strong> 8 menit</p>
+
+<p><strong>Script (Baca Langsung):</strong></p>
+<div class="script">
+"Sebelum masuk ke detail, mari pahami konsep dasar sistem koordinat di AutoCAD.
+
+[Tunjuk diagram]
+
+Lihat diagram ini. AutoCAD menggunakan sistem koordinat Cartesian - ada sumbu X (horizontal, merah) dan sumbu Y (vertikal, hijau).
+
+Titik pertemuan X dan Y adalah ORIGIN, dengan koordinat (0,0).
+
+Setiap titik di AutoCAD bisa ditentukan posisinya dengan koordinat X dan Y. Contoh, titik ungu ini ada di X=100, Y=50.
+
+Sekarang ada 3 cara menulis koordinat:
+
+[ABSOLUT]
+PERTAMA - ABSOLUT. Format: X,Y (tanpa simbol apapun).
+
+Koordinat absolut selalu dihitung dari ORIGIN (0,0). Tidak peduli kalian sebelumnya ada di mana, kalau ketik 100,50 maka titik akan di X=100, Y=50 dari origin.
+
+[RELATIF]
+KEDUA - RELATIF. Format: @X,Y (dengan simbol @).
+
+Simbol @ artinya 'dari titik sebelumnya'. Jadi @100,50 artinya 100 ke kanan dan 50 ke atas DARI TITIK TERAKHIR kalian, bukan dari origin.
+
+INI YANG PALING SERING DIPAKAI! Karena kita biasanya menggambar berdasarkan ukuran, bukan posisi absolut.
+
+[POLAR]
+KETIGA - POLAR. Format: @jarak<sudut.
+
+Ini untuk gambar yang perlu sudut tertentu. @100<45 artinya 100 unit dengan sudut 45 derajat dari horizontal.
+
+Untuk mechanical engineering, RELATIF dan POLAR adalah yang paling sering dipakai. Kita akan praktik ketiganya."
+</div>
+
+<p><strong>Transisi:</strong></p>
+<div class="script">
+"Mari mulai dengan koordinat Absolut..."
+</div>
+</div>
+</body></html>

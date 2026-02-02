@@ -1,0 +1,80 @@
+<!DOCTYPE html><html><head><style>
+html { background: #ffffff; }
+body {  width: 720pt; height: 405pt;   font-family: Arial, sans-serif; display: flex; flex-direction: column;  padding: 36pt; margin: 0; box-sizing: border-box; }
+.title-bar { background: #1A5276; padding: 8pt 20pt; }
+h1 { color: #ffffff; font-size: 22pt; margin: 0; }
+.content { padding: 10pt 20pt; flex: 1; display: flex; gap: 10pt; }
+.main { flex: 1.3; }
+.tips { flex: 0.7; }
+h2 { color: #1a5276; font-size: 10pt; margin: 0 0 6pt 0; }
+.cmd-demo { background: #1c2833; border-radius: 6pt; padding: 8pt; font-family: monospace; margin- }
+.cmd-prompt { color: #7f8c8d; font-size: 10pt; }
+.cmd-input { color: #2ecc71; font-size: 10pt; margin- }
+.cmd-response { color: #f39c12; font-size: 10pt; margin- }
+.advantage { display: flex; align-items: flex-start; gap: 10pt; margin- padding: 8pt; background: #f8f9fa; border-radius: 6pt; }
+.adv-icon { font-size: 20pt; }
+.adv-text { font-size: 10pt; color: #1c2833; line-height: 1.2; }
+.shortcut-box { background: #ecf0f1; border-radius: 6pt; padding: 8pt; }
+h3 { color: #e74c3c; font-size: 10pt; margin: 0 0 5pt 0; }
+.shortcut-table { width: 100%; font-size: 10pt; }
+.shortcut-table td { padding: 4pt 6pt; border-bottom: 1px solid #ddd; }
+.shortcut-table td:first-child { font-family: monospace; color: #2980b9; font-weight: bold; background: #f8f9fa; width: 35pt; text-align: center; }
+.pro-tip { margin- background: #d5f4e6; border-radius: 6pt; padding: 10pt; font-size: 10pt; color: #1e8449; }
+.slide-num {    color: #7f8c8d; font-size: 10pt; }
+.time-badge {    background: rgba(0,0,0,0.7); color: white; padding: 3pt 10pt; border-radius: 10pt; font-size: 10pt; }
+@media print { .presenter-notes { display: block !important; page-break-before: always; padding: 20pt; border: 1px solid #ccc; margin- font-size: 10pt; } .presenter-notes h3 { color: #1a5276; } .presenter-notes .script { background: #f8f9fa; padding: 10pt; border-left: 3px solid #27ae60; margin: 10pt 0; font-style: italic; } }
+</style></head><body style="; overflow: hidden;">
+<div class="title-bar"><h1>Command Line - Pusat Kendali AutoCAD</h1></div>
+<div class="content">
+<div class="main">
+    <h2>Mengapa Command Line PENTING?</h2>
+    <div class="cmd-demo">
+        <div class="cmd-prompt"><p>Command:</p></div>
+        <div class="cmd-input"><p>LINE ↵</p></div>
+        <div class="cmd-response"><p>Specify first point:</p></div>
+    </div>
+
+    <div class="advantage">
+        <span class="adv-icon"><p>⚡</p></span>
+        <span class="adv-text"><p><strong>LEBIH CEPAT:</strong> Ketik "L" + Enter jauh lebih cepat daripada klik menu Home → Draw → Line</p></span>
+    </div>
+    <div class="advantage">
+        <span class="adv-icon"><p>🎯</p></span>
+        <span class="adv-text"><p><strong>PRESISI:</strong> Langsung input koordinat dan nilai numerik dengan tepat</p></span>
+    </div>
+    <div class="advantage">
+        <span class="adv-icon"><p>📋</p></span>
+        <span class="adv-text"><p><strong>FEEDBACK:</strong> AutoCAD selalu memberitahu apa yang harus dilakukan selanjutnya</p></span>
+    </div>
+    <div class="advantage">
+        <span class="adv-icon"><p>💼</p></span>
+        <span class="adv-text"><p><strong>PROFESSIONAL:</strong> Drafter/engineer profesional menggunakan command line, bukan klik menu</p></span>
+    </div>
+</div>
+<div class="tips">
+    <div class="shortcut-box">
+        <h3>Shortcut WAJIB HAFAL:</h3>
+        <table class="shortcut-table">
+            <tbody><tr><td>L</td><td>LINE (Garis)</td></tr>
+            <tr><td>C</td><td>CIRCLE (Lingkaran)</td></tr>
+            <tr><td>REC</td><td>RECTANGLE (Persegi)</td></tr>
+            <tr><td>M</td><td>MOVE (Pindah)</td></tr>
+            <tr><td>CO</td><td>COPY (Salin)</td></tr>
+            <tr><td>O</td><td>OFFSET (Paralel)</td></tr>
+            <tr><td>TR</td><td>TRIM (Potong)</td></tr>
+            <tr><td>E</td><td>ERASE (Hapus)</td></tr>
+            <tr><td>Z</td><td>ZOOM</td></tr>
+            <tr><td>U</td><td>UNDO (Ctrl+Z)</td></tr>
+        </tbody></table>
+    </div>
+    <div class="pro-tip"><p>
+        <strong>Pro Tip:</strong> Selalu BACA Command Line! AutoCAD memberitahu langkah selanjutnya di sana.
+    </p></div>
+</div>
+</div>
+
+
+
+
+
+</body></html>

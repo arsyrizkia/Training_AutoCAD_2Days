@@ -1,0 +1,135 @@
+<!DOCTYPE html><html><head><style>
+html { background: #ffffff; }
+body { width: 720pt; height: 405pt; margin: 0; padding: 0; font-family: Arial, sans-serif; display: flex; flex-direction: column; }
+.title-bar { background: linear-gradient(135deg, #27ae60, #2ecc71); padding: 12pt 30pt; position: relative; }
+h1 { color: #ffffff; font-size: 24pt; margin: 0; }
+.workshop-badge { position: absolute; top: 50%; right: 30pt; transform: translateY(-50%); background: #f39c12; color: white; padding: 5pt 15pt; border-radius: 15pt; font-size: 11pt; font-weight: bold; }
+.content { padding: 15pt 25pt; flex: 1; display: flex; gap: 20pt; }
+.exercises { flex: 1.2; }
+.visual { flex: 0.8; }
+h2 { color: #27ae60; font-size: 16pt; margin: 0 0 12pt 0; }
+.exercise { margin-bottom: 10pt; padding: 10pt; background: #f8f9fa; border-radius: 6pt; border-left: 3pt solid #3498db; }
+.ex-title { color: #1a5276; font-size: 12pt; font-weight: bold; margin-bottom: 5pt; }
+.ex-steps { font-size: 11pt; color: #1c2833; line-height: 1.5; }
+.cmd { background: #2c3e50; color: #2ecc71; font-family: monospace; padding: 2pt 6pt; border-radius: 3pt; font-size: 10pt; }
+h3 { color: #1a5276; font-size: 13pt; margin: 0 0 10pt 0; }
+.shape-preview { background: #f8f9fa; border-radius: 8pt; padding: 12pt; margin-bottom: 10pt; }
+.shape-box { background: white; border: 2px solid #3498db; height: 90pt; display: flex; justify-content: center; align-items: center; margin-bottom: 6pt; }
+.shape-caption { text-align: center; font-size: 10pt; color: #7f8c8d; }
+.challenge { background: #d5f4e6; border-radius: 6pt; padding: 10pt; }
+.challenge h3 { color: #27ae60; }
+.slide-num { position: absolute; bottom: 10pt; right: 20pt; color: #7f8c8d; font-size: 10pt; }
+.time-badge { position: absolute; bottom: 10pt; left: 20pt; background: rgba(0,0,0,0.7); color: white; padding: 3pt 10pt; border-radius: 10pt; font-size: 10pt; }
+@media print { .presenter-notes { display: block !important; page-break-before: always; padding: 20pt; border: 1px solid #ccc; margin-top: 20pt; font-size: 11pt; } }
+</style></head><body>
+<div class="title-bar">
+    <h1>Latihan: Gambar Polygon</h1>
+    <span class="workshop-badge">WORKSHOP</span>
+</div>
+<div class="content">
+<div class="exercises">
+    <h2>Latihan POLYGON:</h2>
+
+    <div class="exercise">
+        <div class="ex-title">Latihan 1: Hexagon (Segi Enam)</div>
+        <div class="ex-steps">
+            <span class="cmd">POL</span> + Enter → <span class="cmd">6</span> (sisi) → Klik center → <span class="cmd">I</span> (Inscribed) → <span class="cmd">15</span><br>
+            Hasil: Hexagon radius 15mm
+        </div>
+    </div>
+
+    <div class="exercise">
+        <div class="ex-title">Latihan 2: Hex Bolt Head (M10)</div>
+        <div class="ex-steps">
+            <span class="cmd">POL</span> + Enter → <span class="cmd">6</span> → Klik center → <span class="cmd">C</span> (Circumscribed) → <span class="cmd">8.5</span><br>
+            Hasil: Hex bolt M10 (AF=17mm, jadi radius sisi = 8.5)
+        </div>
+    </div>
+
+    <div class="exercise">
+        <div class="ex-title">Latihan 3: Pentagon (Segi Lima)</div>
+        <div class="ex-steps">
+            <span class="cmd">POL</span> + Enter → <span class="cmd">5</span> → Klik center → <span class="cmd">I</span> → <span class="cmd">20</span><br>
+            Hasil: Pentagon radius 20mm
+        </div>
+    </div>
+
+    <div class="exercise">
+        <div class="ex-title">Latihan 4: Hex Nut dengan Lubang</div>
+        <div class="ex-steps">
+            1. Buat hexagon: <span class="cmd">POL</span> → 6 → klik → C → 8.5<br>
+            2. Buat circle di center: <span class="cmd">C</span> → klik center hex → <span class="cmd">5</span> (radius lubang M10)<br>
+            Hasil: Tampilan atas hex nut!
+        </div>
+    </div>
+</div>
+<div class="visual">
+    <div class="shape-preview">
+        <h3>Hex Bolt Head (Top View):</h3>
+        <div class="shape-box">
+            <svg width="80" height="80">
+                <polygon points="40,8 68,22 68,58 40,72 12,58 12,22" style="fill:none;stroke:#3498db;stroke-width:2"/>
+                <circle cx="40" cy="40" r="12" style="fill:none;stroke:#27ae60;stroke-width:2"/>
+            </svg>
+        </div>
+        <div class="shape-caption">Hexagon + Circle = Bolt Top View</div>
+    </div>
+
+    <div class="challenge">
+        <h3>Tantangan Mechanical:</h3>
+        <p style="font-size: 10pt; color: #1e8449;">
+            Gambar <strong>Allen Key</strong> (hex socket):<br>
+            • Hexagon 6 sisi (circumscribed)<br>
+            • Di dalam lingkaran untuk socket<br><br>
+            Ukuran Allen Key M5: AF = 4mm
+        </p>
+    </div>
+</div>
+</div>
+<div class="time-badge">7 menit</div>
+<div class="slide-num">29 / 62</div>
+
+<div class="presenter-notes" style="display:none;">
+<h3>CATATAN PRESENTER - Slide 29: Workshop POLYGON</h3>
+
+<p><strong>Durasi:</strong> 7 menit</p>
+
+<p><strong>Script:</strong></p>
+<div class="script">
+"Praktik POLYGON!
+
+[LATIHAN 1-2]
+Latihan 1: Hexagon basic dengan Inscribed.
+Latihan 2: Hex bolt M10 dengan Circumscribed. Across Flats M10 = 17mm, jadi radius circumscribed = 8.5mm.
+
+[Demo latihan 2]
+
+POL Enter, 6 Enter, klik center, C untuk Circumscribed, 8.5 Enter.
+
+Hexagon ini ukurannya tepat untuk bolt M10!
+
+[LATIHAN 3]
+Latihan 3: Pentagon - coba variasi jumlah sisi.
+
+[LATIHAN 4 - PENTING]
+Latihan 4: Hex nut lengkap!
+
+Buat hexagon dulu untuk bodi nut...
+Kemudian buat circle DI TENGAH hexagon untuk lubang.
+
+[Demo]
+
+POL, 6, klik, C, 8.5 Enter.
+Sekarang C untuk Circle, klik DI TITIK YANG SAMA dengan center hex tadi, 5 Enter.
+
+Jadi! Ini tampilan atas hex nut M10.
+
+Ada yang berhasil tantangan Allen Key?"
+</div>
+
+<p><strong>Transisi:</strong></p>
+<div class="script">
+"Bagus! Sekarang perintah terakhir di sesi Draw - POLYLINE..."
+</div>
+</div>
+</body></html>

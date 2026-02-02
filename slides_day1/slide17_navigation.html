@@ -1,0 +1,159 @@
+<!DOCTYPE html><html><head><style>
+html { background: #ffffff; }
+body { width: 720pt; height: 405pt; margin: 0; padding: 0; font-family: Arial, sans-serif; display: flex; flex-direction: column; }
+.title-bar { background: linear-gradient(135deg, #1a5276, #2980b9); padding: 12pt 30pt; }
+h1 { color: #ffffff; font-size: 26pt; margin: 0; }
+.content { padding: 15pt 25pt; flex: 1; display: flex; gap: 15pt; }
+.nav-card { flex: 1; background: #f8f9fa; border-radius: 8pt; padding: 12pt; border-top: 4pt solid #3498db; }
+h2 { color: #1a5276; font-size: 14pt; margin: 0 0 8pt 0; display: flex; align-items: center; gap: 8pt; }
+.icon { font-size: 22pt; }
+.nav-desc { font-size: 11pt; color: #1c2833; line-height: 1.4; margin-bottom: 8pt; }
+.method { background: #ecf0f1; padding: 6pt 10pt; border-radius: 4pt; margin-bottom: 6pt; font-size: 10pt; color: #1c2833; }
+.method-title { font-weight: bold; color: #2980b9; }
+.shortcut { display: inline-block; background: #2c3e50; color: #2ecc71; font-family: monospace; padding: 2pt 6pt; border-radius: 3pt; font-size: 10pt; margin-left: 5pt; }
+.pro-tip { margin-top: 8pt; padding: 8pt; background: #d5f4e6; border-radius: 4pt; font-size: 9pt; color: #1e8449; }
+.mouse-icon { font-size: 14pt; margin-right: 5pt; }
+.slide-num { position: absolute; bottom: 10pt; right: 20pt; color: #7f8c8d; font-size: 10pt; }
+.time-badge { position: absolute; bottom: 10pt; left: 20pt; background: rgba(0,0,0,0.7); color: white; padding: 3pt 10pt; border-radius: 10pt; font-size: 10pt; }
+@media print { .presenter-notes { display: block !important; page-break-before: always; padding: 20pt; border: 1px solid #ccc; margin-top: 20pt; font-size: 11pt; } .presenter-notes h3 { color: #1a5276; } .presenter-notes .script { background: #f8f9fa; padding: 10pt; border-left: 3px solid #27ae60; margin: 10pt 0; font-style: italic; } }
+</style></head><body>
+<div class="title-bar"><h1>Navigasi Drawing - Zoom, Pan, Orbit</h1></div>
+<div class="content">
+<div class="nav-card">
+    <h2><span class="icon">🔍</span> ZOOM</h2>
+    <div class="nav-desc">Memperbesar atau memperkecil tampilan drawing</div>
+
+    <div class="method">
+        <span class="method-title"><span class="mouse-icon">🖱️</span>Scroll Wheel:</span> Scroll ke depan = Zoom In, Scroll ke belakang = Zoom Out
+    </div>
+    <div class="method">
+        <span class="method-title">Zoom Extents:</span> Lihat seluruh gambar <span class="shortcut">Z → E</span>
+    </div>
+    <div class="method">
+        <span class="method-title">Zoom Window:</span> Zoom ke area tertentu <span class="shortcut">Z → W</span>
+    </div>
+    <div class="method">
+        <span class="method-title">Zoom Previous:</span> Kembali ke zoom sebelumnya <span class="shortcut">Z → P</span>
+    </div>
+
+    <div class="pro-tip"><strong>Pro Tip:</strong> Double-click scroll wheel = Zoom Extents instant!</div>
+</div>
+<div class="nav-card">
+    <h2><span class="icon">✋</span> PAN</h2>
+    <div class="nav-desc">Menggeser tampilan tanpa mengubah zoom level</div>
+
+    <div class="method">
+        <span class="method-title"><span class="mouse-icon">🖱️</span>Middle Button:</span> Tekan & tahan scroll wheel, lalu drag
+    </div>
+    <div class="method">
+        <span class="method-title">Command:</span> Ketik PAN, Enter, lalu drag <span class="shortcut">P</span>
+    </div>
+    <div class="method">
+        <span class="method-title">Transparent:</span> Ketik 'PAN saat command lain aktif <span class="shortcut">'P</span>
+    </div>
+
+    <div class="pro-tip"><strong>Paling Cepat:</strong> Tekan & tahan scroll wheel + drag!</div>
+</div>
+<div class="nav-card">
+    <h2><span class="icon">⚡</span> SHORTCUT PENTING</h2>
+    <div class="nav-desc">Kombinasi yang wajib dikuasai</div>
+
+    <div class="method">
+        <span class="method-title">Zoom All/Extents:</span><span class="shortcut">Z → A</span> atau <span class="shortcut">Z → E</span>
+    </div>
+    <div class="method">
+        <span class="method-title">Zoom Object:</span> Pilih objek, lalu <span class="shortcut">Z → O</span>
+    </div>
+    <div class="method">
+        <span class="method-title">Regen:</span> Refresh tampilan <span class="shortcut">RE</span>
+    </div>
+    <div class="method">
+        <span class="method-title">Redraw:</span> Bersihkan tampilan <span class="shortcut">R</span>
+    </div>
+
+    <div class="pro-tip"><strong>Ingat:</strong> Zoom & Pan TIDAK mengubah ukuran objek, hanya TAMPILAN!</div>
+</div>
+</div>
+<div class="time-badge">10 menit</div>
+<div class="slide-num">17 / 62</div>
+
+<div class="presenter-notes" style="display:none;">
+<h3>CATATAN PRESENTER - Slide 17: Navigasi</h3>
+
+<p><strong>Durasi:</strong> 10 menit</p>
+
+<p><strong>Poin Utama:</strong></p>
+<ul>
+    <li>ZOOM dan PAN adalah navigasi dasar yang HARUS dikuasai</li>
+    <li>Mouse wheel adalah cara paling efisien</li>
+    <li>Zoom/Pan tidak mengubah ukuran objek - hanya tampilan</li>
+</ul>
+
+<p><strong>DEMO LANGSUNG - WAJIB!</strong></p>
+<ol>
+    <li>Gambar beberapa objek dulu (L untuk garis, C untuk circle)</li>
+    <li>Demo Scroll wheel zoom in/out</li>
+    <li>Demo double-click scroll = Zoom Extents</li>
+    <li>Demo tekan+tahan scroll = Pan</li>
+    <li>Demo Z E untuk Zoom Extents via command</li>
+    <li>Demo Z W untuk Zoom Window</li>
+</ol>
+
+<p><strong>Script (Baca Langsung):</strong></p>
+<div class="script">
+"Sekarang kita belajar navigasi - cara bergerak di dalam drawing. Ini sangat penting, terutama saat gambar kalian besar dan kompleks.
+
+Pertama, saya gambar beberapa objek dulu supaya ada yang dilihat...
+
+[Gambar beberapa garis dan lingkaran]
+
+[ZOOM - SCROLL WHEEL]
+Cara paling mudah untuk ZOOM adalah pakai scroll wheel mouse. Scroll ke depan untuk zoom in...
+
+[Demo scroll forward - zoom in]
+
+Scroll ke belakang untuk zoom out...
+
+[Demo scroll backward - zoom out]
+
+Ini yang paling sering dipakai.
+
+[ZOOM EXTENTS]
+Kalau sudah zoom terlalu dekat dan kehilangan gambar, DOUBLE-CLICK scroll wheel!
+
+[Demo double-click scroll]
+
+Boom! Langsung terlihat semua gambar. Ini namanya Zoom Extents. Bisa juga dengan ketik Z Enter, lalu E Enter.
+
+[PAN]
+Sekarang PAN - menggeser tampilan. TEKAN DAN TAHAN scroll wheel, lalu drag...
+
+[Demo tekan+tahan scroll, drag]
+
+Lihat, tampilan bergeser tapi zoom level tetap. Sangat berguna untuk navigasi.
+
+[ZOOM WINDOW]
+Kalau mau zoom ke area tertentu, ketik Z Enter, W Enter, lalu buat kotak di area yang mau dizoom...
+
+[Demo Z W, buat kotak]
+
+Area dalam kotak sekarang memenuhi layar.
+
+PENTING: Zoom dan Pan TIDAK mengubah ukuran objek. Objek tetap sama, yang berubah hanya TAMPILAN. Ini seperti kalian melihat melalui kamera - objek di dunia nyata tidak berubah ukurannya.
+
+Untuk teknik mesin ini penting - ukuran real objek tetap, meskipun di layar terlihat besar atau kecil."
+</div>
+
+<p><strong>Tips untuk Trainer:</strong></p>
+<ul>
+    <li>Pastikan semua peserta punya mouse dengan scroll wheel</li>
+    <li>Jika ada yang pakai trackpad, ajarkan gesture zoom atau command line</li>
+    <li>Tekankan bahwa zoom tidak mengubah ukuran sebenarnya</li>
+</ul>
+
+<p><strong>Transisi:</strong></p>
+<div class="script">
+"Sekarang praktik navigasi. Kalian akan menguasai zoom dan pan dalam beberapa menit..."
+</div>
+</div>
+</body></html>

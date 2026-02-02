@@ -1,0 +1,121 @@
+<!DOCTYPE html><html><head><style>
+html { background: #ffffff; }
+body { width: 720pt; height: 405pt; margin: 0; padding: 0; font-family: Arial, sans-serif; display: flex; flex-direction: column; }
+.title-bar { background: linear-gradient(135deg, #27ae60, #2ecc71); padding: 12pt 30pt; position: relative; }
+h1 { color: #ffffff; font-size: 24pt; margin: 0; }
+.workshop-badge { position: absolute; top: 50%; right: 30pt; transform: translateY(-50%); background: #f39c12; color: white; padding: 5pt 15pt; border-radius: 15pt; font-size: 11pt; font-weight: bold; }
+.content { padding: 15pt 25pt; flex: 1; display: flex; gap: 20pt; }
+.exercises { flex: 1.2; }
+.visual { flex: 0.8; }
+h2 { color: #27ae60; font-size: 16pt; margin: 0 0 12pt 0; }
+.exercise { margin-bottom: 10pt; padding: 10pt; background: #f8f9fa; border-radius: 6pt; border-left: 3pt solid #3498db; }
+.ex-title { color: #1a5276; font-size: 12pt; font-weight: bold; margin-bottom: 5pt; }
+.ex-steps { font-size: 11pt; color: #1c2833; line-height: 1.5; }
+.coord { background: #2c3e50; color: #2ecc71; font-family: monospace; padding: 2pt 6pt; border-radius: 3pt; font-size: 10pt; }
+h3 { color: #1a5276; font-size: 13pt; margin: 0 0 10pt 0; }
+.shape-preview { background: #f8f9fa; border-radius: 8pt; padding: 12pt; margin-bottom: 10pt; }
+.shape-box { background: white; border: 2px solid #3498db; height: 100pt; display: flex; justify-content: center; align-items: center; margin-bottom: 6pt; }
+.shape-caption { text-align: center; font-size: 10pt; color: #7f8c8d; }
+.slide-num { position: absolute; bottom: 10pt; right: 20pt; color: #7f8c8d; font-size: 10pt; }
+.time-badge { position: absolute; bottom: 10pt; left: 20pt; background: rgba(0,0,0,0.7); color: white; padding: 3pt 10pt; border-radius: 10pt; font-size: 10pt; }
+@media print { .presenter-notes { display: block !important; page-break-before: always; padding: 20pt; border: 1px solid #ccc; margin-top: 20pt; font-size: 11pt; } }
+</style></head><body>
+<div class="title-bar">
+    <h1>Latihan: Koordinat Absolut</h1>
+    <span class="workshop-badge">WORKSHOP</span>
+</div>
+<div class="content">
+<div class="exercises">
+    <h2>Latihan Koordinat Absolut:</h2>
+
+    <div class="exercise">
+        <div class="ex-title">Latihan 1: Garis dari Origin</div>
+        <div class="ex-steps">
+            L → <span class="coord">0,0</span> → <span class="coord">100,0</span> → Enter<br>
+            Hasil: Garis horizontal 100 unit dari origin
+        </div>
+    </div>
+
+    <div class="exercise">
+        <div class="ex-title">Latihan 2: Rectangle dari Origin</div>
+        <div class="ex-steps">
+            L → <span class="coord">0,0</span> → <span class="coord">80,0</span> → <span class="coord">80,60</span> → <span class="coord">0,60</span> → C<br>
+            Hasil: Rectangle 80x60 dengan corner di origin
+        </div>
+    </div>
+
+    <div class="exercise">
+        <div class="ex-title">Latihan 3: Segitiga Siku-siku</div>
+        <div class="ex-steps">
+            L → <span class="coord">0,0</span> → <span class="coord">80,0</span> → <span class="coord">0,60</span> → C<br>
+            Hasil: Segitiga siku-siku dengan sudut siku di origin
+        </div>
+    </div>
+
+    <div class="exercise">
+        <div class="ex-title">Latihan 4: Circle di Posisi Tertentu</div>
+        <div class="ex-steps">
+            C → <span class="coord">50,50</span> → 25<br>
+            Hasil: Circle radius 25 dengan center di (50,50)
+        </div>
+    </div>
+</div>
+<div class="visual">
+    <div class="shape-preview">
+        <h3>Hasil Latihan 2 & 3:</h3>
+        <div class="shape-box">
+            <svg width="120" height="90" style="fill: none; stroke-width: 2;">
+                <!-- Rectangle -->
+                <rect x="10" y="20" width="80" height="60" stroke="#3498db"/>
+                <!-- Triangle -->
+                <polygon points="10,80 90,80 10,20" stroke="#27ae60"/>
+                <!-- Origin marker -->
+                <circle cx="10" cy="80" r="3" fill="#e74c3c"/>
+                <text x="15" y="88" fill="#e74c3c" font-size="8pt">(0,0)</text>
+            </svg>
+        </div>
+        <div class="shape-caption">Rectangle dan Segitiga dari Origin</div>
+    </div>
+</div>
+</div>
+<div class="time-badge">7 menit</div>
+<div class="slide-num">38 / 62</div>
+
+<div class="presenter-notes" style="display:none;">
+<h3>CATATAN PRESENTER - Slide 38: Workshop Absolut</h3>
+
+<p><strong>Durasi:</strong> 7 menit</p>
+
+<p><strong>Script:</strong></p>
+<div class="script">
+"Praktik koordinat absolut!
+
+[LATIHAN 1-2]
+Latihan 1 dan 2 - gambar garis dan rectangle dari origin. Perhatikan bahwa setiap koordinat dihitung dari (0,0).
+
+[Demo latihan 2]
+
+L Enter...
+0,0 Enter (mulai dari origin)
+80,0 Enter (ke X=80, Y=0)
+80,60 Enter (ke X=80, Y=60)
+0,60 Enter (ke X=0, Y=60)
+C untuk close.
+
+[LATIHAN 3]
+Latihan 3 - segitiga siku-siku. Tiga titik saja: origin, kanan, atas, lalu close.
+
+[LATIHAN 4]
+Latihan 4 - circle dengan center di posisi tertentu. C Enter, ketik 50,50 untuk center, lalu radius 25.
+
+[Berikan waktu 3-4 menit]
+
+Perhatikan, dengan absolut kalian harus tahu POSISI setiap titik dari origin. Sekarang kita belajar cara yang lebih praktis - RELATIF!"
+</div>
+
+<p><strong>Transisi:</strong></p>
+<div class="script">
+"Sekarang masuk ke koordinat yang PALING SERING DIPAKAI - Relatif..."
+</div>
+</div>
+</body></html>

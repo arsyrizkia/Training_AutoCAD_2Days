@@ -1,0 +1,95 @@
+<!DOCTYPE html><html><head><style>
+html { background: #ffffff; }
+body { width: 720pt; height: 405pt; margin: 0; padding: 0; font-family: Arial, sans-serif; display: flex; flex-direction: column; }
+.title-bar { background: linear-gradient(135deg, #1a5276, #2980b9); padding: 12pt 30pt; }
+h1 { color: #ffffff; font-size: 26pt; margin: 0; }
+.content { padding: 15pt 30pt; display: flex; gap: 20pt; flex: 1; }
+.timeline { flex: 1.2; }
+.info-box { flex: 0.8; background: #ecf0f1; border-radius: 8pt; padding: 15pt; }
+h2 { color: #1a5276; font-size: 14pt; margin: 0 0 10pt 0; }
+.session { display: flex; align-items: flex-start; margin-bottom: 8pt; padding: 6pt; border-radius: 4pt; }
+.session:nth-child(odd) { background: #f8f9fa; }
+.time { color: #2980b9; font-size: 10pt; font-weight: bold; min-width: 70pt; }
+.topic { color: #1c2833; font-size: 11pt; flex: 1; }
+.type-theory { background: #3498db; color: white; font-size: 8pt; padding: 2pt 6pt; border-radius: 8pt; margin-left: 5pt; }
+.type-workshop { background: #27ae60; color: white; font-size: 8pt; padding: 2pt 6pt; border-radius: 8pt; margin-left: 5pt; }
+.type-break { background: #95a5a6; color: white; font-size: 8pt; padding: 2pt 6pt; border-radius: 8pt; margin-left: 5pt; }
+.info-item { font-size: 11pt; color: #1c2833; margin-bottom: 8pt; }
+.slide-num { position: absolute; bottom: 10pt; right: 20pt; color: #7f8c8d; font-size: 10pt; }
+.time-badge { position: absolute; bottom: 10pt; left: 20pt; background: rgba(0,0,0,0.7); color: white; padding: 3pt 10pt; border-radius: 10pt; font-size: 10pt; }
+@media print { .presenter-notes { display: block !important; page-break-before: always; padding: 20pt; border: 1px solid #ccc; margin-top: 20pt; font-size: 11pt; } .presenter-notes h3 { color: #1a5276; border-bottom: 2px solid #1a5276; padding-bottom: 5pt; } .presenter-notes .script { background: #f8f9fa; padding: 10pt; border-left: 3px solid #27ae60; margin: 10pt 0; font-style: italic; } }
+</style></head><body>
+<div class="title-bar"><h1>Agenda Hari 1</h1></div>
+<div class="content">
+<div class="timeline">
+    <h2>JADWAL SESI</h2>
+    <div class="session"><span class="time">08:00 - 09:30</span><span class="topic">Pembukaan & Pengenalan CAD</span><span class="type-theory">Teori</span></div>
+    <div class="session"><span class="time">09:30 - 09:45</span><span class="topic">Coffee Break</span><span class="type-break">Istirahat</span></div>
+    <div class="session"><span class="time">09:45 - 11:15</span><span class="topic">Interface & Pengaturan Awal</span><span class="type-workshop">Workshop</span></div>
+    <div class="session"><span class="time">11:15 - 12:15</span><span class="topic">Istirahat Makan Siang</span><span class="type-break">Istirahat</span></div>
+    <div class="session"><span class="time">12:15 - 14:00</span><span class="topic">Perintah Draw Dasar</span><span class="type-workshop">Workshop</span></div>
+    <div class="session"><span class="time">14:00 - 14:15</span><span class="topic">Coffee Break</span><span class="type-break">Istirahat</span></div>
+    <div class="session"><span class="time">14:15 - 15:15</span><span class="topic">Sistem Koordinat</span><span class="type-workshop">Workshop</span></div>
+    <div class="session"><span class="time">15:15 - 16:30</span><span class="topic">Perintah Modify</span><span class="type-workshop">Workshop</span></div>
+    <div class="session"><span class="time">16:30 - 17:00</span><span class="topic">Ringkasan & Penutup</span><span class="type-theory">Teori</span></div>
+</div>
+<div class="info-box">
+    <h2>INFORMASI PENTING</h2>
+    <div class="info-item">📊 <strong>Rasio:</strong> 50% Teori, 50% Praktik</div>
+    <div class="info-item">⏱️ <strong>Total:</strong> 6 jam efektif</div>
+    <div class="info-item">💻 <strong>Software:</strong> AutoCAD 2024+</div>
+    <div class="info-item">📁 <strong>File Latihan:</strong> Disediakan</div>
+    <div class="info-item" style="margin-top: 15pt; padding-top: 10pt; border-top: 1px solid #bdc3c7;">
+        <strong style="color: #e74c3c;">Aturan Penting:</strong><br>
+        <span style="font-size: 10pt;">• Silakan bertanya kapan saja<br>• Jangan malu jika belum paham<br>• Ikuti langkah demi langkah</span>
+    </div>
+</div>
+</div>
+<div class="time-badge">5 menit</div>
+<div class="slide-num">2 / 62</div>
+
+<div class="presenter-notes" style="display:none;">
+<h3>CATATAN PRESENTER - Slide 02: Agenda Hari Ini</h3>
+
+<p><strong>Durasi:</strong> 5 menit</p>
+
+<p><strong>Poin Utama yang Harus Disampaikan:</strong></p>
+<ul>
+    <li>Jelaskan struktur waktu - kapan teori, kapan praktik</li>
+    <li>Tekankan bahwa setiap teori akan LANGSUNG diikuti praktik</li>
+    <li>Jelaskan kapan istirahat (peserta perlu tahu ini!)</li>
+    <li>Sebutkan bahwa 50:50 berarti mereka akan banyak hands-on</li>
+</ul>
+
+<p><strong>Script (Baca Langsung):</strong></p>
+<div class="script">
+"Ini adalah agenda kita hari ini. Perhatikan bahwa kita punya 6 sesi utama dengan total 6 jam efektif, belum termasuk istirahat.
+
+Lihat di kolom kanan - ada tag TEORI dan WORKSHOP. Setiap kali saya selesai menjelaskan teori, kalian akan langsung praktik. Jadi jangan khawatir kalau merasa 'kapan nih praktiknya?' - praktik akan sering kita lakukan.
+
+Yang PENTING: Saya ingin kalian merasa nyaman untuk bertanya KAPAN SAJA. Tidak perlu tunggu sampai selesai slide, tidak perlu malu. Kalau ada yang tidak jelas, langsung angkat tangan. Lebih baik tanya sekarang daripada bingung di sesi praktik nanti.
+
+Coffee break ada di jam 9:30 dan jam 2 siang. Makan siang jam 11:15 sampai 12:15 - satu jam penuh.
+
+Oh ya, untuk teman-teman dari Teknik Mesin - materi hari ini sangat relevan dengan pekerjaan kalian nanti. Kita akan belajar menggambar komponen, menggunakan koordinat presisi, dan memodifikasi gambar. Skill ini persis yang dipakai untuk gambar teknik mesin."
+</div>
+
+<p><strong>Tips untuk Trainer:</strong></p>
+<ul>
+    <li>Tunjuk ke layar saat menjelaskan jadwal</li>
+    <li>Buat penekanan verbal pada kata "KAPAN SAJA" saat membahas pertanyaan</li>
+    <li>Peserta biasanya antusias saat tahu ada banyak praktik - manfaatkan momentum ini</li>
+</ul>
+
+<p><strong>Pertanyaan yang Mungkin Muncul:</strong></p>
+<ul>
+    <li>Q: "Apakah ada materi yang dibawa pulang?" → A: "Ya, di akhir sesi akan ada cheat sheet shortcut dan ringkasan."</li>
+    <li>Q: "Kalau ketinggalan bagaimana?" → A: "Saya akan keliling saat praktik, jadi tenang saja."</li>
+</ul>
+
+<p><strong>Transisi ke Slide Berikutnya:</strong></p>
+<div class="script">
+"Sebelum kita masuk ke materi, saya ingin sampaikan dulu apa yang akan kalian BISA lakukan setelah pelatihan ini selesai. Mari kita lihat tujuan pembelajaran kita..."
+</div>
+</div>
+</body></html>

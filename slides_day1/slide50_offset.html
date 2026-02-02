@@ -1,0 +1,152 @@
+<!DOCTYPE html><html><head><style>
+html { background: #ffffff; }
+body { width: 720pt; height: 405pt; margin: 0; padding: 0; font-family: Arial, sans-serif; display: flex; flex-direction: column; }
+.title-bar { background: linear-gradient(135deg, #c0392b, #e74c3c); padding: 12pt 30pt; position: relative; }
+h1 { color: #ffffff; font-size: 26pt; margin: 0; }
+.important-badge { position: absolute; top: 50%; right: 30pt; transform: translateY(-50%); background: #f1c40f; color: #1c2833; padding: 5pt 15pt; border-radius: 15pt; font-size: 11pt; font-weight: bold; }
+.content { padding: 15pt 25pt; flex: 1; display: flex; gap: 20pt; }
+.main { flex: 1.2; }
+.sidebar { flex: 0.8; }
+h2 { color: #c0392b; font-size: 16pt; margin: 0 0 10pt 0; }
+.command-box { background: #1c2833; border-radius: 8pt; padding: 15pt; text-align: center; margin-bottom: 12pt; }
+.cmd-name { color: #e74c3c; font-family: monospace; font-size: 28pt; font-weight: bold; }
+.cmd-alias { color: #f39c12; font-size: 14pt; margin-top: 8pt; }
+.steps-box { background: #fadbd8; border-radius: 6pt; padding: 12pt; margin-bottom: 12pt; border-left: 4pt solid #c0392b; }
+.step { font-size: 12pt; color: #1c2833; margin-bottom: 6pt; line-height: 1.4; }
+.step-num { display: inline-block; width: 20pt; height: 20pt; background: #c0392b; color: white; border-radius: 50%; text-align: center; font-size: 11pt; line-height: 20pt; margin-right: 6pt; }
+.diagram-box { background: #f8f9fa; border-radius: 8pt; padding: 15pt; text-align: center; margin-bottom: 10pt; }
+.use-case-box { background: #fef9e7; border-radius: 6pt; padding: 10pt; margin-bottom: 10pt; }
+.use-title { color: #d68910; font-size: 13pt; font-weight: bold; margin-bottom: 8pt; }
+.use-item { font-size: 11pt; color: #9a7d0a; margin-bottom: 5pt; }
+.why-box { background: #d5f4e6; border-radius: 6pt; padding: 10pt; }
+.why-title { color: #27ae60; font-size: 12pt; font-weight: bold; margin-bottom: 6pt; }
+.why-text { font-size: 10pt; color: #1e8449; line-height: 1.5; }
+.slide-num { position: absolute; bottom: 10pt; right: 20pt; color: #7f8c8d; font-size: 10pt; }
+.time-badge { position: absolute; bottom: 10pt; left: 20pt; background: rgba(0,0,0,0.7); color: white; padding: 3pt 10pt; border-radius: 10pt; font-size: 10pt; }
+@media print { .presenter-notes { display: block !important; page-break-before: always; padding: 20pt; border: 1px solid #ccc; margin-top: 20pt; font-size: 11pt; } }
+</style></head><body>
+<div class="title-bar">
+    <h1>OFFSET - Perintah PALING PENTING!</h1>
+    <span class="important-badge">CRITICAL</span>
+</div>
+<div class="content">
+<div class="main">
+    <div class="command-box">
+        <div class="cmd-name">OFFSET</div>
+        <div class="cmd-alias">Shortcut: O</div>
+    </div>
+
+    <div class="steps-box">
+        <div class="step"><span class="step-num">1</span>Ketik O → Enter</div>
+        <div class="step"><span class="step-num">2</span>Ketik jarak offset (misal: 15) → Enter</div>
+        <div class="step"><span class="step-num">3</span>Klik objek yang akan di-offset</div>
+        <div class="step"><span class="step-num">4</span>Klik sisi mana offset dibuat</div>
+        <div class="step"><span class="step-num">5</span>Ulangi 3-4 atau Enter untuk selesai</div>
+    </div>
+
+    <h2>Fungsi Utama:</h2>
+    <div class="use-case-box">
+        <div class="use-title">Membuat Garis Paralel dengan Jarak Tertentu</div>
+        <div class="use-item">• <strong>Architecture:</strong> Ketebalan dinding 15cm → Offset 150</div>
+        <div class="use-item">• <strong>Mechanical:</strong> Ketebalan plate 10mm → Offset 10</div>
+        <div class="use-item">• <strong>Piping:</strong> Offset center line untuk wall thickness</div>
+    </div>
+</div>
+<div class="sidebar">
+    <div class="diagram-box">
+        <svg width="160" height="120" style="font-family: Arial;">
+            <line x1="20" y1="60" x2="140" y2="60" stroke="#c0392b" stroke-width="3"/>
+            <line x1="20" y1="40" x2="140" y2="40" stroke="#3498db" stroke-width="2"/>
+            <line x1="20" y1="80" x2="140" y2="80" stroke="#3498db" stroke-width="2"/>
+            <line x1="80" y1="40" x2="80" y2="60" stroke="#7f8c8d" stroke-width="1" stroke-dasharray="2,2"/>
+            <line x1="80" y1="60" x2="80" y2="80" stroke="#7f8c8d" stroke-width="1" stroke-dasharray="2,2"/>
+            <text x="85" y="52" fill="#7f8c8d" font-size="9pt">20</text>
+            <text x="85" y="75" fill="#7f8c8d" font-size="9pt">20</text>
+            <text x="60" y="105" fill="#1c2833" font-size="10pt">Offset 20</text>
+        </svg>
+    </div>
+
+    <div class="why-box">
+        <div class="why-title">Kenapa OFFSET Penting?</div>
+        <div class="why-text">
+            • Cara TERCEPAT membuat ketebalan<br>
+            • Satu perintah untuk paralel sempurna<br>
+            • Bekerja pada LINE, ARC, CIRCLE, POLYLINE<br>
+            • Industri standar untuk wall/plate thickness
+        </div>
+    </div>
+</div>
+</div>
+<div class="time-badge">10 menit</div>
+<div class="slide-num">50 / 62</div>
+
+<div class="presenter-notes" style="display:none;">
+<h3>CATATAN PRESENTER - Slide 50: OFFSET</h3>
+
+<p><strong>Durasi:</strong> 10 menit (perintah ini sangat penting!)</p>
+
+<p><strong>DEMO LANGSUNG - WAJIB:</strong></p>
+<ol>
+    <li>Gambar garis horizontal, demo offset ke atas dan bawah</li>
+    <li>Gambar rectangle, demo offset ke dalam untuk ketebalan</li>
+    <li>Gambar circle, demo offset untuk membuat ring/washer</li>
+</ol>
+
+<p><strong>Script (Baca Langsung):</strong></p>
+<div class="script">
+"OFFSET - ini perintah PALING PENTING yang akan sering kalian pakai!
+
+Fungsinya: membuat GARIS PARALEL dengan jarak tertentu.
+
+Shortcut: O (satu huruf saja!)
+
+Kenapa penting?
+- Architecture: dinding punya ketebalan 15cm. Gambar garis center, offset 150mm ke dua sisi = dinding dengan ketebalan!
+- Mechanical: plate punya ketebalan 10mm. Gambar outline, offset 10 = ketebalan plate.
+
+[Demo 1 - Garis]
+
+Saya gambar garis horizontal... sekarang:
+O Enter (offset command)
+Ketik 20 Enter (jarak offset 20 unit)
+Klik garis...
+Klik di ATAS garis...
+
+Lihat! Garis paralel 20 unit di atas!
+
+Sekarang klik garis asli lagi, klik di BAWAH...
+Garis paralel di bawah juga!
+
+Enter untuk selesai.
+
+[Demo 2 - Rectangle untuk ketebalan]
+
+Gambar rectangle 100x60... O Enter, 10 Enter, klik rectangle, klik di DALAM...
+
+Lihat! Rectangle lebih kecil di dalam dengan jarak 10 dari tepi!
+
+Ini cara standar industri untuk menggambar ketebalan material.
+
+[Demo 3 - Circle untuk washer/ring]
+
+Gambar circle radius 30... O Enter, 10 Enter, klik circle, klik di dalam atau luar...
+
+Ini cara membuat washer, bearing ring, pipe cross-section!
+
+INGAT: Offset bekerja pada LINE, ARC, CIRCLE, POLYLINE - hampir semua objek!
+
+Setelah ini, kalian tidak akan bisa hidup tanpa OFFSET!"
+</div>
+
+<p><strong>Pertanyaan yang Mungkin Muncul:</strong></p>
+<ul>
+    <li>Q: "Bisa offset berkali-kali dengan jarak sama?" A: "Ya! Setelah set jarak, terus klik objek dan sisi tanpa ketik ulang jaraknya"</li>
+    <li>Q: "Offset circle ke dalam hasilnya apa?" A: "Circle lebih kecil. Kalau radius asli 30, offset 10, hasilnya radius 20"</li>
+</ul>
+
+<p><strong>Transisi:</strong></p>
+<div class="script">
+"Sekarang praktik OFFSET intensif..."
+</div>
+</div>
+</body></html>

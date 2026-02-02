@@ -1,0 +1,133 @@
+<!DOCTYPE html><html><head><style>
+html { background: #ffffff; }
+body { width: 720pt; height: 405pt; margin: 0; padding: 0; font-family: Arial, sans-serif; display: flex; flex-direction: column; }
+.title-bar { background: linear-gradient(135deg, #27ae60, #2ecc71); padding: 12pt 30pt; position: relative; }
+h1 { color: #ffffff; font-size: 24pt; margin: 0; }
+.workshop-badge { position: absolute; top: 50%; right: 30pt; transform: translateY(-50%); background: #f39c12; color: white; padding: 5pt 15pt; border-radius: 15pt; font-size: 11pt; font-weight: bold; }
+.content { padding: 15pt 25pt; flex: 1; display: flex; gap: 20pt; }
+.instructions { flex: 1.2; }
+.checklist { flex: 0.8; background: #f8f9fa; border-radius: 8pt; padding: 15pt; }
+h2 { color: #27ae60; font-size: 16pt; margin: 0 0 12pt 0; }
+.step { display: flex; align-items: flex-start; margin-bottom: 10pt; padding: 8pt; background: #f8f9fa; border-radius: 6pt; border-left: 3pt solid #3498db; }
+.step-num { background: #3498db; color: white; width: 20pt; height: 20pt; border-radius: 50%; display: flex; justify-content: center; align-items: center; font-size: 11pt; font-weight: bold; margin-right: 10pt; flex-shrink: 0; }
+.step-text { font-size: 11pt; color: #1c2833; line-height: 1.4; }
+.step-cmd { background: #2c3e50; color: #2ecc71; font-family: monospace; padding: 2pt 6pt; border-radius: 3pt; font-size: 10pt; }
+h3 { color: #1a5276; font-size: 13pt; margin: 0 0 10pt 0; }
+.check-item { display: flex; align-items: center; gap: 8pt; margin-bottom: 8pt; font-size: 11pt; color: #1c2833; }
+.checkbox { width: 14pt; height: 14pt; border: 2px solid #27ae60; border-radius: 3pt; }
+.result-box { margin-top: 15pt; padding: 10pt; background: #d5f4e6; border-radius: 6pt; border: 1px solid #27ae60; }
+.result-box p { font-size: 10pt; color: #1e8449; margin: 0; }
+.slide-num { position: absolute; bottom: 10pt; right: 20pt; color: #7f8c8d; font-size: 10pt; }
+.time-badge { position: absolute; bottom: 10pt; left: 20pt; background: rgba(0,0,0,0.7); color: white; padding: 3pt 10pt; border-radius: 10pt; font-size: 10pt; }
+@media print { .presenter-notes { display: block !important; page-break-before: always; padding: 20pt; border: 1px solid #ccc; margin-top: 20pt; font-size: 11pt; } .presenter-notes h3 { color: #1a5276; } .presenter-notes .script { background: #f8f9fa; padding: 10pt; border-left: 3px solid #27ae60; margin: 10pt 0; font-style: italic; } }
+</style></head><body>
+<div class="title-bar">
+    <h1>Latihan: Jelajahi Ribbon Menu</h1>
+    <span class="workshop-badge">WORKSHOP</span>
+</div>
+<div class="content">
+<div class="instructions">
+    <h2>Ikuti Langkah Berikut:</h2>
+    <div class="step">
+        <span class="step-num">1</span>
+        <span class="step-text">Klik Tab <strong>HOME</strong> di Ribbon. Perhatikan panel-panel yang ada.</span>
+    </div>
+    <div class="step">
+        <span class="step-num">2</span>
+        <span class="step-text">Hover mouse di atas tool <strong>LINE</strong> (jangan klik). Baca tooltip yang muncul.</span>
+    </div>
+    <div class="step">
+        <span class="step-num">3</span>
+        <span class="step-text">Klik Tab <strong>INSERT</strong>. Lihat tools apa saja yang ada di sini.</span>
+    </div>
+    <div class="step">
+        <span class="step-num">4</span>
+        <span class="step-text">Klik Tab <strong>VIEW</strong>. Temukan tool untuk menampilkan Grid.</span>
+    </div>
+    <div class="step">
+        <span class="step-num">5</span>
+        <span class="step-text">Kembali ke Tab <strong>HOME</strong>. Ini adalah "rumah" kita selama pelatihan.</span>
+    </div>
+    <div class="step">
+        <span class="step-num">6</span>
+        <span class="step-text"><strong>Eksplorasi bebas:</strong> Klik panel Draw, lihat tools apa saja yang tersedia.</span>
+    </div>
+</div>
+<div class="checklist">
+    <h3>Checklist Eksplorasi:</h3>
+    <div class="check-item"><span class="checkbox"></span> Menemukan Panel Draw di Tab HOME</div>
+    <div class="check-item"><span class="checkbox"></span> Menemukan Panel Modify di Tab HOME</div>
+    <div class="check-item"><span class="checkbox"></span> Membaca tooltip tool LINE</div>
+    <div class="check-item"><span class="checkbox"></span> Melihat Tab INSERT</div>
+    <div class="check-item"><span class="checkbox"></span> Melihat Tab VIEW</div>
+    <div class="check-item"><span class="checkbox"></span> Kembali ke Tab HOME</div>
+    <div class="result-box">
+        <p><strong>Hasil yang Diharapkan:</strong><br>Kalian familiar dengan lokasi tools utama di Ribbon dan tahu cara mencari informasi via tooltip.</p>
+    </div>
+</div>
+</div>
+<div class="time-badge">10 menit</div>
+<div class="slide-num">12 / 62</div>
+
+<div class="presenter-notes" style="display:none;">
+<h3>CATATAN PRESENTER - Slide 12: Workshop Jelajahi Ribbon</h3>
+
+<p><strong>Durasi:</strong> 10 menit</p>
+
+<p><strong>Tipe:</strong> WORKSHOP - Peserta harus AKTIF mengikuti</p>
+
+<p><strong>Persiapan:</strong></p>
+<ul>
+    <li>Pastikan AutoCAD sudah terbuka di semua komputer peserta</li>
+    <li>Buka AutoCAD di komputer presenter untuk demonstrasi</li>
+</ul>
+
+<p><strong>Script (Baca Langsung):</strong></p>
+<div class="script">
+"Sekarang saatnya praktik pertama kita! Buka AutoCAD di komputer kalian.
+
+Kita akan menjelajahi Ribbon bersama-sama. Ikuti langkah saya.
+
+[LANGKAH 1 - Demo lalu tunggu peserta]
+LANGKAH 1: Klik Tab HOME di Ribbon. Pastikan kalian di Tab HOME. Ada yang belum ketemu? [Tunggu]
+
+[LANGKAH 2]
+LANGKAH 2: Sekarang, JANGAN KLIK, tapi HOVER - arahkan mouse ke tool LINE di Panel Draw. Lihat tooltip yang muncul. Ada penjelasan dan shortcut-nya kan? Shortcut LINE adalah 'L'. Catat itu.
+
+[LANGKAH 3]
+LANGKAH 3: Klik Tab INSERT. Lihat tools yang ada. Ini untuk menyisipkan Block, External Reference, dan lainnya. Kita pelajari ini di Hari 2.
+
+[LANGKAH 4]
+LANGKAH 4: Klik Tab VIEW. Di sini ada pengaturan tampilan. Coba cari tool untuk Grid - biasanya di panel Palettes atau Appearance.
+
+[LANGKAH 5]
+LANGKAH 5: Sekarang kembali ke Tab HOME. Ini 'rumah' kita.
+
+[LANGKAH 6]
+LANGKAH 6: Eksplorasi bebas - klik Panel Draw, lihat semua tools. Ada LINE, POLYLINE, CIRCLE, ARC, dan banyak lagi.
+
+[Berikan waktu 2-3 menit untuk eksplorasi bebas]
+
+Ada pertanyaan? Ada yang menemukan sesuatu menarik?"
+</div>
+
+<p><strong>Keliling Cek Peserta:</strong></p>
+<ul>
+    <li>Pastikan semua peserta mengikuti langkah</li>
+    <li>Bantu yang kesulitan menemukan Tab</li>
+    <li>Jawab pertanyaan individual</li>
+</ul>
+
+<p><strong>Masalah Umum & Solusi:</strong></p>
+<ul>
+    <li>"Ribbon tidak muncul" → Ketik RIBBON di Command Line</li>
+    <li>"Tampilan berbeda" → Versi berbeda, tapi konsep sama</li>
+    <li>"Tooltip tidak muncul" → Pastikan mouse diam sebentar di atas tool</li>
+</ul>
+
+<p><strong>Transisi:</strong></p>
+<div class="script">
+"Bagus! Sekarang kalian sudah familiar dengan Ribbon. Tapi ingat, professional AutoCAD users lebih sering pakai COMMAND LINE daripada klik Ribbon. Mari kita pelajari Command Line..."
+</div>
+</div>
+</body></html>

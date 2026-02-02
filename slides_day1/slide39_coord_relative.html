@@ -1,0 +1,145 @@
+<!DOCTYPE html><html><head><style>
+html { background: #ffffff; }
+body { width: 720pt; height: 405pt; margin: 0; padding: 0; font-family: Arial, sans-serif; display: flex; flex-direction: column; }
+.title-bar { background: linear-gradient(135deg, #1a5276, #2980b9); padding: 12pt 30pt; }
+h1 { color: #ffffff; font-size: 26pt; margin: 0; }
+.content { padding: 15pt 25pt; flex: 1; display: flex; gap: 20pt; }
+.main { flex: 1.2; }
+.sidebar { flex: 0.8; }
+h2 { color: #1a5276; font-size: 15pt; margin: 0 0 10pt 0; }
+.format-box { background: #1c2833; border-radius: 6pt; padding: 15pt; text-align: center; margin-bottom: 12pt; }
+.format-text { color: #2ecc71; font-family: monospace; font-size: 28pt; font-weight: bold; }
+.format-desc { color: #f39c12; font-size: 14pt; margin-top: 8pt; }
+.most-used { background: #d5f4e6; border: 2px solid #27ae60; border-radius: 6pt; padding: 10pt; margin-bottom: 12pt; text-align: center; }
+.most-used-text { color: #27ae60; font-size: 14pt; font-weight: bold; }
+.example-table { width: 100%; border-collapse: collapse; font-size: 11pt; }
+.example-table th { background: #8e44ad; color: white; padding: 8pt; text-align: left; }
+.example-table td { padding: 8pt; border-bottom: 1px solid #ecf0f1; }
+.example-table td:first-child { font-family: monospace; color: #8e44ad; font-weight: bold; }
+.advantage-box { background: #f8f9fa; border-radius: 6pt; padding: 12pt; margin-bottom: 10pt; }
+.adv-title { color: #27ae60; font-size: 13pt; font-weight: bold; margin-bottom: 8pt; }
+.adv-item { font-size: 10pt; color: #1c2833; margin-bottom: 5pt; padding-left: 15pt; position: relative; }
+.adv-item:before { content: "★"; position: absolute; left: 0; color: #f39c12; }
+.example-draw { background: #fff3cd; border-radius: 6pt; padding: 10pt; font-size: 11pt; }
+.example-draw h3 { color: #d35400; font-size: 12pt; margin: 0 0 8pt 0; }
+.slide-num { position: absolute; bottom: 10pt; right: 20pt; color: #7f8c8d; font-size: 10pt; }
+.time-badge { position: absolute; bottom: 10pt; left: 20pt; background: rgba(0,0,0,0.7); color: white; padding: 3pt 10pt; border-radius: 10pt; font-size: 10pt; }
+@media print { .presenter-notes { display: block !important; page-break-before: always; padding: 20pt; border: 1px solid #ccc; margin-top: 20pt; font-size: 11pt; } }
+</style></head><body>
+<div class="title-bar"><h1>Koordinat Relatif (@X,Y)</h1></div>
+<div class="content">
+<div class="main">
+    <div class="format-box">
+        <div class="format-text">@X,Y</div>
+        <div class="format-desc">@ = "dari titik sebelumnya"</div>
+    </div>
+
+    <div class="most-used">
+        <div class="most-used-text">PALING SERING DIPAKAI!</div>
+    </div>
+
+    <h2>Contoh Penggunaan:</h2>
+    <table class="example-table">
+        <tr><th>Input</th><th>Artinya</th></tr>
+        <tr><td>@100,0</td><td>100 ke KANAN dari titik sebelumnya</td></tr>
+        <tr><td>@0,50</td><td>50 ke ATAS dari titik sebelumnya</td></tr>
+        <tr><td>@-100,0</td><td>100 ke KIRI dari titik sebelumnya</td></tr>
+        <tr><td>@0,-50</td><td>50 ke BAWAH dari titik sebelumnya</td></tr>
+        <tr><td>@100,50</td><td>100 kanan, 50 atas (diagonal)</td></tr>
+    </table>
+
+    <div class="example-draw" style="margin-top: 10pt;">
+        <h3>Rectangle 100x60 dengan Relatif:</h3>
+        L → klik sembarang → <strong>@100,0</strong> → <strong>@0,60</strong> → <strong>@-100,0</strong> → C
+    </div>
+</div>
+<div class="sidebar">
+    <div class="advantage-box">
+        <div class="adv-title">Keuntungan Relatif:</div>
+        <div class="adv-item">Tidak perlu hitung posisi dari origin</div>
+        <div class="adv-item">Langsung input UKURAN objek</div>
+        <div class="adv-item">Bisa mulai dari mana saja</div>
+        <div class="adv-item">Ideal untuk gambar teknik dengan dimensi</div>
+        <div class="adv-item">Sesuai dengan cara baca gambar teknik</div>
+    </div>
+
+    <div class="example-draw">
+        <h3>Contoh Bracket L:</h3>
+        <div style="font-size: 10pt; color: #856404; line-height: 1.6;">
+            L → klik → <strong>@80,0</strong> →<br>
+            <strong>@0,20</strong> → <strong>@-50,0</strong> →<br>
+            <strong>@0,40</strong> → <strong>@-30,0</strong> → C
+        </div>
+    </div>
+</div>
+</div>
+<div class="time-badge">8 menit</div>
+<div class="slide-num">39 / 62</div>
+
+<div class="presenter-notes" style="display:none;">
+<h3>CATATAN PRESENTER - Slide 39: Koordinat Relatif</h3>
+
+<p><strong>Durasi:</strong> 8 menit</p>
+
+<p><strong>DEMO LANGSUNG - PENTING!</strong></p>
+<ol>
+    <li>Demo rectangle: L, klik sembarang, @100,0, @0,60, @-100,0, C</li>
+    <li>Demo bahwa bisa mulai dari MANA SAJA - hasil sama</li>
+</ol>
+
+<p><strong>Script (Baca Langsung):</strong></p>
+<div class="script">
+"Ini koordinat yang PALING SERING DIPAKAI - Koordinat Relatif!
+
+Format: @X,Y - simbol @ artinya 'dari titik sebelumnya'.
+
+[Tunjuk tabel]
+
+@100,0 artinya 100 ke KANAN dari titik sebelumnya.
+@0,50 artinya 50 ke ATAS dari titik sebelumnya.
+@-100,0 artinya 100 ke KIRI (negatif X).
+@0,-50 artinya 50 ke BAWAH (negatif Y).
+
+Kenapa ini lebih sering dipakai?
+
+[Demo di layar]
+
+Saya gambar rectangle 100x60. Dengan absolut, saya harus hitung posisi setiap corner dari origin. Dengan relatif?
+
+L Enter...
+Klik di MANA SAJA sebagai titik awal...
+@100,0 Enter (ke kanan 100)
+@0,60 Enter (ke atas 60)
+@-100,0 Enter (ke kiri 100)
+C untuk close.
+
+[Demo]
+
+Rectangle 100x60, persis seperti yang diinginkan! Dan saya tidak perlu peduli posisi absolutnya.
+
+Ini seperti cara membaca gambar teknik - kalian lihat DIMENSI objek, bukan koordinat posisinya.
+
+Untuk mechanical engineering, ini SANGAT BERGUNA. Kalau gambar bracket dengan ukuran tertentu, langsung input ukurannya dengan relatif.
+
+[Demo bracket L]
+
+Contoh L-bracket:
+L Enter, klik...
+@80,0 (horizontal)
+@0,20 (naik)
+@-50,0 (kiri)
+@0,40 (naik)
+@-30,0 (kiri)
+C untuk close.
+
+[Demo]
+
+Bentuk L! Semua ukuran presisi sesuai yang diinput."
+</div>
+
+<p><strong>Transisi:</strong></p>
+<div class="script">
+"Sekarang praktik relatif..."
+</div>
+</div>
+</body></html>

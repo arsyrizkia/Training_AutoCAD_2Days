@@ -1,0 +1,148 @@
+<!DOCTYPE html><html><head><style>
+html { background: #ffffff; }
+body { width: 720pt; height: 405pt; margin: 0; padding: 0; font-family: Arial, sans-serif; display: flex; flex-direction: column; }
+.title-bar { background: linear-gradient(135deg, #1a5276, #2980b9); padding: 12pt 30pt; }
+h1 { color: #ffffff; font-size: 26pt; margin: 0; }
+.content { padding: 15pt 25pt; flex: 1; display: flex; gap: 20pt; }
+.main { flex: 1.3; }
+.tips { flex: 0.7; }
+h2 { color: #1a5276; font-size: 16pt; margin: 0 0 12pt 0; }
+.cmd-demo { background: #1c2833; border-radius: 6pt; padding: 12pt; font-family: monospace; margin-bottom: 12pt; }
+.cmd-prompt { color: #7f8c8d; font-size: 10pt; }
+.cmd-input { color: #2ecc71; font-size: 14pt; margin-top: 5pt; }
+.cmd-response { color: #f39c12; font-size: 10pt; margin-top: 5pt; }
+.advantage { display: flex; align-items: flex-start; gap: 10pt; margin-bottom: 10pt; padding: 8pt; background: #f8f9fa; border-radius: 6pt; }
+.adv-icon { font-size: 20pt; }
+.adv-text { font-size: 11pt; color: #1c2833; line-height: 1.4; }
+.shortcut-box { background: #ecf0f1; border-radius: 6pt; padding: 12pt; }
+h3 { color: #e74c3c; font-size: 14pt; margin: 0 0 10pt 0; }
+.shortcut-table { width: 100%; font-size: 10pt; }
+.shortcut-table td { padding: 4pt 6pt; border-bottom: 1px solid #ddd; }
+.shortcut-table td:first-child { font-family: monospace; color: #2980b9; font-weight: bold; background: #f8f9fa; width: 35pt; text-align: center; }
+.pro-tip { margin-top: 12pt; background: #d5f4e6; border-radius: 6pt; padding: 10pt; font-size: 10pt; color: #1e8449; }
+.slide-num { position: absolute; bottom: 10pt; right: 20pt; color: #7f8c8d; font-size: 10pt; }
+.time-badge { position: absolute; bottom: 10pt; left: 20pt; background: rgba(0,0,0,0.7); color: white; padding: 3pt 10pt; border-radius: 10pt; font-size: 10pt; }
+@media print { .presenter-notes { display: block !important; page-break-before: always; padding: 20pt; border: 1px solid #ccc; margin-top: 20pt; font-size: 11pt; } .presenter-notes h3 { color: #1a5276; } .presenter-notes .script { background: #f8f9fa; padding: 10pt; border-left: 3px solid #27ae60; margin: 10pt 0; font-style: italic; } }
+</style></head><body>
+<div class="title-bar"><h1>Command Line - Pusat Kendali AutoCAD</h1></div>
+<div class="content">
+<div class="main">
+    <h2>Mengapa Command Line PENTING?</h2>
+    <div class="cmd-demo">
+        <div class="cmd-prompt">Command:</div>
+        <div class="cmd-input">LINE ↵</div>
+        <div class="cmd-response">Specify first point:</div>
+    </div>
+
+    <div class="advantage">
+        <span class="adv-icon">⚡</span>
+        <span class="adv-text"><strong>LEBIH CEPAT:</strong> Ketik "L" + Enter jauh lebih cepat daripada klik menu Home → Draw → Line</span>
+    </div>
+    <div class="advantage">
+        <span class="adv-icon">🎯</span>
+        <span class="adv-text"><strong>PRESISI:</strong> Langsung input koordinat dan nilai numerik dengan tepat</span>
+    </div>
+    <div class="advantage">
+        <span class="adv-icon">📋</span>
+        <span class="adv-text"><strong>FEEDBACK:</strong> AutoCAD selalu memberitahu apa yang harus dilakukan selanjutnya</span>
+    </div>
+    <div class="advantage">
+        <span class="adv-icon">💼</span>
+        <span class="adv-text"><strong>PROFESSIONAL:</strong> Drafter/engineer profesional menggunakan command line, bukan klik menu</span>
+    </div>
+</div>
+<div class="tips">
+    <div class="shortcut-box">
+        <h3>Shortcut WAJIB HAFAL:</h3>
+        <table class="shortcut-table">
+            <tr><td>L</td><td>LINE (Garis)</td></tr>
+            <tr><td>C</td><td>CIRCLE (Lingkaran)</td></tr>
+            <tr><td>REC</td><td>RECTANGLE (Persegi)</td></tr>
+            <tr><td>M</td><td>MOVE (Pindah)</td></tr>
+            <tr><td>CO</td><td>COPY (Salin)</td></tr>
+            <tr><td>O</td><td>OFFSET (Paralel)</td></tr>
+            <tr><td>TR</td><td>TRIM (Potong)</td></tr>
+            <tr><td>E</td><td>ERASE (Hapus)</td></tr>
+            <tr><td>Z</td><td>ZOOM</td></tr>
+            <tr><td>U</td><td>UNDO (Ctrl+Z)</td></tr>
+        </table>
+    </div>
+    <div class="pro-tip">
+        <strong>Pro Tip:</strong> Selalu BACA Command Line! AutoCAD memberitahu langkah selanjutnya di sana.
+    </div>
+</div>
+</div>
+<div class="time-badge">10 menit</div>
+<div class="slide-num">13 / 62</div>
+
+<div class="presenter-notes" style="display:none;">
+<h3>CATATAN PRESENTER - Slide 13: Command Line</h3>
+
+<p><strong>Durasi:</strong> 10 menit</p>
+
+<p><strong>Poin Utama - SANGAT PENTING:</strong></p>
+<ul>
+    <li>Command Line adalah JANTUNG AutoCAD</li>
+    <li>Professional users 90% menggunakan command line, bukan klik ribbon</li>
+    <li>Selalu BACA apa yang ditampilkan di command line - itu panduan kalian</li>
+</ul>
+
+<p><strong>DEMO LANGSUNG - Wajib!</strong></p>
+<ol>
+    <li>Tunjukkan lokasi Command Line di layar AutoCAD</li>
+    <li>Ketik L lalu Enter - tunjukkan muncul "Specify first point:"</li>
+    <li>Tekan Escape untuk batal</li>
+    <li>Ketik CIRCLE lalu Enter - tunjukkan prompt-nya berbeda</li>
+    <li>Tekan Escape</li>
+</ol>
+
+<p><strong>Script (Baca Langsung):</strong></p>
+<div class="script">
+"Sekarang kita bahas yang PALING PENTING di AutoCAD - Command Line.
+
+[Tunjuk Command Line di layar AutoCAD]
+
+Lihat area di bawah ini? Ini adalah Command Line. Ini adalah tempat kalian 'berkomunikasi' dengan AutoCAD.
+
+Saya tunjukkan. Lihat, saya ketik L lalu tekan Enter...
+
+[Ketik L, Enter]
+
+Lihat! Command Line sekarang bertanya 'Specify first point:' - artinya AutoCAD minta saya menentukan titik pertama garis.
+
+[Tekan Escape]
+
+Ini yang membedakan pemula dan professional. Pemula klik-klik menu, professional ketik perintah. JAUH lebih cepat.
+
+Contoh: untuk menggambar garis, pemula harus klik Home → Draw → Line. Butuh 3 klik. Professional? Ketik L, Enter. 2 ketukan.
+
+Kalikan dengan ratusan perintah per hari - hemat BANYAK waktu!
+
+[Tunjuk tabel shortcut]
+
+Ini 10 shortcut yang WAJIB kalian hafal. Jangan khawatir, kita akan praktik berulang kali sampai hafal otomatis.
+
+L untuk LINE, C untuk CIRCLE, REC untuk RECTANGLE, dan seterusnya.
+
+PENTING: Selalu BACA Command Line! Kalau bingung, lihat ke bawah. AutoCAD selalu memberitahu apa yang harus dilakukan."
+</div>
+
+<p><strong>Tips untuk Trainer:</strong></p>
+<ul>
+    <li>Tekankan berkali-kali: "BACA COMMAND LINE"</li>
+    <li>Ini konsep yang sering diabaikan pemula tapi sangat penting</li>
+    <li>Demo langsung sangat membantu pemahaman</li>
+</ul>
+
+<p><strong>Untuk Mechanical Engineering:</strong></p>
+<ul>
+    <li>Di industri, kecepatan drafting adalah nilai jual</li>
+    <li>Engineer yang cepat menggunakan keyboard shortcut lebih dihargai</li>
+</ul>
+
+<p><strong>Transisi:</strong></p>
+<div class="script">
+"Sekarang mari kita praktikkan langsung mengetik perintah di Command Line..."
+</div>
+</div>
+</body></html>

@@ -1,0 +1,182 @@
+<!DOCTYPE html><html><head><style>
+html { background: #ffffff; }
+body { width: 720pt; height: 405pt; margin: 0; padding: 0; font-family: Arial, sans-serif; display: flex; flex-direction: column; }
+.title-bar { background: linear-gradient(135deg, #f39c12, #e67e22); padding: 12pt 30pt; position: relative; }
+h1 { color: #ffffff; font-size: 24pt; margin: 0; }
+.project-badge { position: absolute; top: 50%; right: 30pt; transform: translateY(-50%); background: #c0392b; color: white; padding: 5pt 15pt; border-radius: 15pt; font-size: 11pt; font-weight: bold; }
+.content { padding: 15pt 25pt; flex: 1; display: flex; gap: 20pt; }
+.instructions { flex: 1.2; }
+.visual { flex: 0.8; }
+h2 { color: #d35400; font-size: 16pt; margin: 0 0 12pt 0; }
+.step-card { margin-bottom: 8pt; padding: 8pt 10pt; background: #f8f9fa; border-radius: 6pt; border-left: 3pt solid #e67e22; }
+.step-num { display: inline-block; background: #e67e22; color: white; width: 18pt; height: 18pt; border-radius: 50%; text-align: center; line-height: 18pt; font-size: 10pt; margin-right: 8pt; }
+.step-text { font-size: 11pt; color: #1c2833; }
+.cmd { background: #2c3e50; color: #2ecc71; font-family: monospace; padding: 2pt 6pt; border-radius: 3pt; font-size: 10pt; }
+h3 { color: #1a5276; font-size: 13pt; margin: 0 0 10pt 0; }
+.preview-box { background: #f8f9fa; border-radius: 8pt; padding: 15pt; text-align: center; }
+.preview-image { background: white; border: 2px solid #e67e22; height: 140pt; display: flex; justify-content: center; align-items: center; margin-bottom: 8pt; }
+.preview-caption { font-size: 10pt; color: #7f8c8d; }
+.specs-box { background: #fff3cd; border-radius: 6pt; padding: 10pt; margin-top: 10pt; }
+.specs-title { color: #d35400; font-size: 12pt; font-weight: bold; margin-bottom: 5pt; }
+.spec-item { font-size: 10pt; color: #856404; margin-bottom: 3pt; }
+.slide-num { position: absolute; bottom: 10pt; right: 20pt; color: #7f8c8d; font-size: 10pt; }
+.time-badge { position: absolute; bottom: 10pt; left: 20pt; background: rgba(0,0,0,0.7); color: white; padding: 3pt 10pt; border-radius: 10pt; font-size: 10pt; }
+@media print { .presenter-notes { display: block !important; page-break-before: always; padding: 20pt; border: 1px solid #ccc; margin-top: 20pt; font-size: 11pt; } }
+</style></head><body>
+<div class="title-bar">
+    <h1>Mini Project: Bentuk Rumah Sederhana</h1>
+    <span class="project-badge">PROJECT</span>
+</div>
+<div class="content">
+<div class="instructions">
+    <h2>Langkah-langkah:</h2>
+
+    <div class="step-card">
+        <span class="step-num">1</span>
+        <span class="step-text">Aktifkan ORTHO (<span class="cmd">F8</span>) dan OSNAP (<span class="cmd">F3</span>)</span>
+    </div>
+
+    <div class="step-card">
+        <span class="step-num">2</span>
+        <span class="step-text">Gambar RECTANGLE untuk badan rumah: <span class="cmd">REC</span> → klik → <span class="cmd">@120,80</span></span>
+    </div>
+
+    <div class="step-card">
+        <span class="step-num">3</span>
+        <span class="step-text">Gambar atap dengan LINE dari midpoint atas rectangle:<br>
+        <span class="cmd">L</span> → OSNAP Midpoint di sisi atas → gerak ke atas → klik<br>
+        Sambung ke corner kiri dan kanan atas rectangle</span>
+    </div>
+
+    <div class="step-card">
+        <span class="step-num">4</span>
+        <span class="step-text">Gambar pintu dengan RECTANGLE: <span class="cmd">REC</span> → klik di dasar rumah → <span class="cmd">@25,50</span></span>
+    </div>
+
+    <div class="step-card">
+        <span class="step-num">5</span>
+        <span class="step-text">Gambar jendela dengan RECTANGLE: <span class="cmd">REC</span> → <span class="cmd">@30,25</span> (letakkan di sisi rumah)</span>
+    </div>
+
+    <div class="step-card">
+        <span class="step-num">6</span>
+        <span class="step-text">Tambahkan CIRCLE kecil untuk handle pintu: <span class="cmd">C</span> → klik → radius <span class="cmd">2</span></span>
+    </div>
+
+    <div class="step-card">
+        <span class="step-num">7</span>
+        <span class="step-text"><strong>BONUS:</strong> Tambahkan cerobong dengan RECTANGLE di atap</span>
+    </div>
+</div>
+<div class="visual">
+    <div class="preview-box">
+        <h3>Target Hasil:</h3>
+        <div class="preview-image">
+            <svg width="160" height="130" style="fill: none;">
+                <!-- House body -->
+                <rect x="20" y="50" width="120" height="80" stroke="#3498db" stroke-width="2"/>
+                <!-- Roof -->
+                <polygon points="80,10 20,50 140,50" stroke="#e67e22" stroke-width="2"/>
+                <!-- Door -->
+                <rect x="60" y="80" width="25" height="50" stroke="#27ae60" stroke-width="2"/>
+                <circle cx="80" cy="105" r="3" stroke="#27ae60" stroke-width="2"/>
+                <!-- Window -->
+                <rect x="100" y="65" width="30" height="25" stroke="#9b59b6" stroke-width="2"/>
+                <line x1="115" y1="65" x2="115" y2="90" stroke="#9b59b6" stroke-width="1"/>
+                <line x1="100" y1="77" x2="130" y2="77" stroke="#9b59b6" stroke-width="1"/>
+            </svg>
+        </div>
+        <div class="preview-caption">Rumah sederhana dengan atap, pintu, jendela</div>
+    </div>
+
+    <div class="specs-box">
+        <div class="specs-title">Perintah yang Digunakan:</div>
+        <div class="spec-item">• RECTANGLE (REC)</div>
+        <div class="spec-item">• LINE (L)</div>
+        <div class="spec-item">• CIRCLE (C)</div>
+        <div class="spec-item">• OSNAP (F3)</div>
+        <div class="spec-item">• ORTHO (F8)</div>
+    </div>
+</div>
+</div>
+<div class="time-badge">10 menit</div>
+<div class="slide-num">34 / 62</div>
+
+<div class="presenter-notes" style="display:none;">
+<h3>CATATAN PRESENTER - Slide 34: Mini Project Bentuk Rumah</h3>
+
+<p><strong>Durasi:</strong> 10 menit</p>
+
+<p><strong>Tujuan:</strong> Mengkombinasikan semua perintah Draw yang sudah dipelajari</p>
+
+<p><strong>Script (Baca Langsung):</strong></p>
+<div class="script">
+"Ini mini project pertama kita - menggambar bentuk rumah sederhana. Kita akan menggunakan semua perintah yang sudah dipelajari.
+
+Ikuti langkah-langkah di slide. Saya akan demo setiap langkah.
+
+[STEP 1]
+Pertama, aktifkan ORTHO dengan F8 dan OSNAP dengan F3.
+
+[STEP 2]
+Buat badan rumah dengan Rectangle: REC Enter, klik, @120,80 Enter.
+
+[Demo]
+
+[STEP 3]
+Sekarang atap. Kita perlu mulai dari MIDPOINT sisi atas rectangle.
+
+L Enter...
+Dekatkan cursor ke sisi ATAS rectangle, di TENGAH-nya...
+Tunggu marker midpoint (△)...
+Klik!
+Sekarang gerak ke ATAS (ORTHO membantu), klik untuk puncak atap.
+
+Untuk sisi kiri atap: L Enter, snap ke puncak yang baru dibuat, snap ke corner kiri atas rectangle.
+
+Untuk sisi kanan: sama, dari puncak ke corner kanan.
+
+[Demo]
+
+[STEP 4-5]
+Pintu dan jendela dengan Rectangle. Tempatkan dengan tepat.
+
+[Demo]
+
+[STEP 6]
+Handle pintu dengan Circle kecil.
+
+[Demo]
+
+Sekarang kalian coba sendiri! Saya akan keliling membantu.
+
+[Berikan 5-7 menit untuk peserta mengerjakan]
+
+Siapa yang sudah selesai? Ada yang coba bonus cerobong?"
+</div>
+
+<p><strong>Keliling Cek:</strong></p>
+<ul>
+    <li>Peserta yang kesulitan dengan OSNAP midpoint untuk atap</li>
+    <li>Peserta yang lupa aktifkan ORTHO</li>
+    <li>Bantu dengan posisi pintu dan jendela</li>
+</ul>
+
+<p><strong>Penutup Session 3:</strong></p>
+<div class="script">
+"Selamat! Kalian sudah menyelesaikan Session 3 - Perintah Draw Dasar.
+
+Kalian sekarang bisa menggambar:
+- Garis (LINE)
+- Lingkaran (CIRCLE)
+- Persegi panjang (RECTANGLE)
+- Busur (ARC)
+- Segi banyak (POLYGON)
+- Garis terhubung (POLYLINE)
+
+Dan kalian sudah paham pentingnya OSNAP untuk presisi!
+
+Sekarang istirahat coffee break 15 menit. Setelah itu, kita masuk ke Sistem Koordinat - cara menggambar dengan ukuran PRESISI!"
+</div>
+</div>
+</body></html>

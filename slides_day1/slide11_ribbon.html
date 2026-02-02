@@ -1,0 +1,147 @@
+<!DOCTYPE html><html><head><style>
+html { background: #ffffff; }
+body { width: 720pt; height: 405pt; margin: 0; padding: 0; font-family: Arial, sans-serif; display: flex; flex-direction: column; }
+.title-bar { background: linear-gradient(135deg, #1a5276, #2980b9); padding: 12pt 30pt; }
+h1 { color: #ffffff; font-size: 26pt; margin: 0; }
+.content { padding: 15pt 25pt; flex: 1; }
+h2 { color: #1a5276; font-size: 14pt; margin: 0 0 12pt 0; }
+.tabs-container { display: flex; gap: 8pt; margin-bottom: 15pt; flex-wrap: wrap; }
+.tab { padding: 8pt 15pt; border-radius: 4pt 4pt 0 0; font-size: 11pt; font-weight: bold; cursor: pointer; }
+.tab.home { background: #3498db; color: white; }
+.tab.insert { background: #ecf0f1; color: #7f8c8d; }
+.tab.annotate { background: #ecf0f1; color: #7f8c8d; }
+.tab.view { background: #ecf0f1; color: #7f8c8d; }
+.tab.manage { background: #ecf0f1; color: #7f8c8d; }
+.panels { display: flex; gap: 10pt; background: #f8f9fa; padding: 12pt; border-radius: 0 8pt 8pt 8pt; }
+.panel { flex: 1; background: white; border-radius: 6pt; padding: 10pt; border: 1px solid #ddd; }
+.panel-title { color: #7f8c8d; font-size: 9pt; text-transform: uppercase; margin-bottom: 8pt; text-align: center; border-bottom: 1px solid #eee; padding-bottom: 5pt; }
+.panel-tools { display: flex; flex-wrap: wrap; gap: 5pt; justify-content: center; }
+.tool { background: #ecf0f1; padding: 4pt 8pt; border-radius: 3pt; font-size: 9pt; color: #1c2833; }
+.tool.highlight { background: #27ae60; color: white; }
+.tip-box { margin-top: 12pt; background: #fff3cd; border: 1px solid #ffc107; border-radius: 6pt; padding: 10pt; display: flex; gap: 10pt; }
+.tip-icon { font-size: 20pt; }
+.tip-text { font-size: 11pt; color: #856404; line-height: 1.4; }
+.slide-num { position: absolute; bottom: 10pt; right: 20pt; color: #7f8c8d; font-size: 10pt; }
+.time-badge { position: absolute; bottom: 10pt; left: 20pt; background: rgba(0,0,0,0.7); color: white; padding: 3pt 10pt; border-radius: 10pt; font-size: 10pt; }
+@media print { .presenter-notes { display: block !important; page-break-before: always; padding: 20pt; border: 1px solid #ccc; margin-top: 20pt; font-size: 11pt; } .presenter-notes h3 { color: #1a5276; } .presenter-notes .script { background: #f8f9fa; padding: 10pt; border-left: 3px solid #27ae60; margin: 10pt 0; font-style: italic; } }
+</style></head><body>
+<div class="title-bar"><h1>Ribbon Menu - Tab & Panel</h1></div>
+<div class="content">
+<h2>Tab Utama di Ribbon (Fokus: HOME Tab)</h2>
+<div class="tabs-container">
+    <span class="tab home">HOME ★</span>
+    <span class="tab insert">INSERT</span>
+    <span class="tab annotate">ANNOTATE</span>
+    <span class="tab view">VIEW</span>
+    <span class="tab manage">MANAGE</span>
+</div>
+<div class="panels">
+    <div class="panel">
+        <div class="panel-title">Draw</div>
+        <div class="panel-tools">
+            <span class="tool highlight">Line</span>
+            <span class="tool highlight">Circle</span>
+            <span class="tool highlight">Rectangle</span>
+            <span class="tool">Arc</span>
+            <span class="tool">Polygon</span>
+            <span class="tool highlight">Polyline</span>
+        </div>
+    </div>
+    <div class="panel">
+        <div class="panel-title">Modify</div>
+        <div class="panel-tools">
+            <span class="tool highlight">Move</span>
+            <span class="tool highlight">Copy</span>
+            <span class="tool">Rotate</span>
+            <span class="tool">Mirror</span>
+            <span class="tool highlight">Offset</span>
+            <span class="tool highlight">Trim</span>
+            <span class="tool">Fillet</span>
+        </div>
+    </div>
+    <div class="panel">
+        <div class="panel-title">Annotation</div>
+        <div class="panel-tools">
+            <span class="tool">Text</span>
+            <span class="tool">Dimension</span>
+            <span class="tool">Leader</span>
+        </div>
+    </div>
+    <div class="panel">
+        <div class="panel-title">Layers</div>
+        <div class="panel-tools">
+            <span class="tool">Layer Properties</span>
+            <span class="tool">Layer Control</span>
+        </div>
+    </div>
+</div>
+<div class="tip-box">
+    <span class="tip-icon">💡</span>
+    <span class="tip-text"><strong>Pro Tip:</strong> Tools berwarna hijau adalah yang PALING SERING dipakai. Hari ini kita akan fokus ke tools tersebut. Tidak perlu hafal semua - cukup tahu cara mencarinya!</span>
+</div>
+</div>
+<div class="time-badge">10 menit</div>
+<div class="slide-num">11 / 62</div>
+
+<div class="presenter-notes" style="display:none;">
+<h3>CATATAN PRESENTER - Slide 11: Ribbon Menu</h3>
+
+<p><strong>Durasi:</strong> 10 menit</p>
+
+<p><strong>Poin Utama:</strong></p>
+<ul>
+    <li>Ribbon berisi SEMUA tools AutoCAD</li>
+    <li>Tab HOME adalah yang paling sering dipakai (90% pekerjaan)</li>
+    <li>Tidak perlu hafal semua - fokus ke yang sering dipakai</li>
+    <li>Tools hijau adalah fokus pelatihan hari ini</li>
+</ul>
+
+<p><strong>DEMO LANGSUNG - Tunjukkan di AutoCAD:</strong></p>
+<ol>
+    <li>Klik Tab HOME - jelaskan ini adalah "rumah" kita</li>
+    <li>Tunjuk Panel Draw - ini untuk membuat objek baru</li>
+    <li>Tunjuk Panel Modify - ini untuk mengubah objek yang sudah ada</li>
+    <li>Klik Tab lain (INSERT, VIEW) sebentar lalu kembali ke HOME</li>
+    <li>Hover di atas tool untuk menunjukkan tooltip</li>
+</ol>
+
+<p><strong>Script (Baca Langsung):</strong></p>
+<div class="script">
+"Sekarang mari kita lihat Ribbon lebih detail. Ikuti di layar kalian.
+
+[Klik Tab HOME]
+
+Tab HOME ini adalah tab yang PALING SERING kalian pakai. Saya berani bilang, 90% pekerjaan kalian di AutoCAD bisa diselesaikan dari tab ini saja.
+
+Lihat, di dalam tab ini ada beberapa PANEL:
+
+PANEL DRAW - ini berisi tools untuk MEMBUAT objek baru: Line, Circle, Rectangle, Arc, Polygon, Polyline. Ini yang akan kita pelajari di Sesi 3 nanti.
+
+PANEL MODIFY - ini berisi tools untuk MENGUBAH objek: Move, Copy, Rotate, Mirror, Offset, Trim, Fillet. Ini di Sesi 5.
+
+PANEL ANNOTATION - ini untuk dimensi dan teks - kita pelajari di Hari 2.
+
+PANEL LAYERS - ini untuk mengatur layer - juga Hari 2.
+
+[Klik Tab lain sebentar]
+
+Tab lain seperti INSERT, ANNOTATE, VIEW, MANAGE juga penting tapi untuk level intermediate. Hari ini kita fokus ke HOME dulu.
+
+Lihat tip di bawah - tools berwarna hijau adalah yang PALING SERING dipakai. Itu yang akan kita praktikkan hari ini.
+
+PENTING: Kalian TIDAK PERLU hafal semua tools. Yang penting tahu cara MENCARINYA. Hover mouse di atas tool apapun, akan muncul penjelasan."
+</div>
+
+<p><strong>Tips untuk Trainer:</strong></p>
+<ul>
+    <li>Jangan overwhelming peserta dengan terlalu banyak detail</li>
+    <li>Fokus ke HOME tab saja untuk hari ini</li>
+    <li>Demonstrasikan hover tooltip - ini sangat membantu pemula</li>
+</ul>
+
+<p><strong>Transisi:</strong></p>
+<div class="script">
+"Sekarang kalian sudah tahu di mana tools-nya. Mari kita praktik menjelajahi Ribbon..."
+</div>
+</div>
+</body></html>

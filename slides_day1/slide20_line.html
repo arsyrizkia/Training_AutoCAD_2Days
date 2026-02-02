@@ -1,0 +1,155 @@
+<!DOCTYPE html><html><head><style>
+html { background: #ffffff; }
+body { width: 720pt; height: 405pt; margin: 0; padding: 0; font-family: Arial, sans-serif; display: flex; flex-direction: column; }
+.title-bar { background: linear-gradient(135deg, #1a5276, #2980b9); padding: 12pt 30pt; }
+h1 { color: #ffffff; font-size: 26pt; margin: 0; }
+.content { padding: 15pt 25pt; flex: 1; display: flex; gap: 20pt; }
+.main { flex: 1.3; }
+.sidebar { flex: 0.7; }
+h2 { color: #1a5276; font-size: 16pt; margin: 0 0 10pt 0; }
+.cmd-box { background: #1c2833; border-radius: 6pt; padding: 12pt; margin-bottom: 12pt; }
+.cmd-label { color: #7f8c8d; font-size: 9pt; margin-bottom: 3pt; }
+.cmd-main { color: #2ecc71; font-family: monospace; font-size: 18pt; font-weight: bold; }
+.cmd-alias { color: #f39c12; font-size: 12pt; margin-top: 5pt; }
+.steps { background: #f8f9fa; border-radius: 6pt; padding: 12pt; }
+.step { display: flex; align-items: flex-start; margin-bottom: 8pt; }
+.step-num { background: #3498db; color: white; width: 18pt; height: 18pt; border-radius: 50%; display: flex; justify-content: center; align-items: center; font-size: 10pt; margin-right: 8pt; flex-shrink: 0; }
+.step-text { font-size: 11pt; color: #1c2833; line-height: 1.4; }
+.tips-box { background: #f8f9fa; border-radius: 6pt; padding: 12pt; margin-bottom: 10pt; }
+h3 { color: #e67e22; font-size: 13pt; margin: 0 0 8pt 0; }
+.tip-item { font-size: 10pt; color: #1c2833; margin-bottom: 6pt; line-height: 1.4; }
+.example-box { background: #d5f4e6; border-radius: 6pt; padding: 10pt; }
+.example-box h3 { color: #27ae60; }
+.example-text { font-size: 10pt; color: #1e8449; }
+.slide-num { position: absolute; bottom: 10pt; right: 20pt; color: #7f8c8d; font-size: 10pt; }
+.time-badge { position: absolute; bottom: 10pt; left: 20pt; background: rgba(0,0,0,0.7); color: white; padding: 3pt 10pt; border-radius: 10pt; font-size: 10pt; }
+@media print { .presenter-notes { display: block !important; page-break-before: always; padding: 20pt; border: 1px solid #ccc; margin-top: 20pt; font-size: 11pt; } }
+</style></head><body>
+<div class="title-bar"><h1>LINE - Perintah Garis</h1></div>
+<div class="content">
+<div class="main">
+    <div class="cmd-box">
+        <div class="cmd-label">Command:</div>
+        <div class="cmd-main">LINE</div>
+        <div class="cmd-alias">Shortcut: L</div>
+    </div>
+
+    <h2>Cara Menggunakan LINE:</h2>
+    <div class="steps">
+        <div class="step"><span class="step-num">1</span><span class="step-text">Ketik <strong>L</strong> lalu tekan <strong>Enter</strong></span></div>
+        <div class="step"><span class="step-num">2</span><span class="step-text">Klik titik pertama ATAU ketik koordinat (misal: <strong>0,0</strong>)</span></div>
+        <div class="step"><span class="step-num">3</span><span class="step-text">Klik titik kedua ATAU ketik koordinat (misal: <strong>100,0</strong>)</span></div>
+        <div class="step"><span class="step-num">4</span><span class="step-text">Lanjut klik untuk garis berikutnya, ATAU</span></div>
+        <div class="step"><span class="step-num">5</span><span class="step-text">Tekan <strong>Enter</strong> atau <strong>Escape</strong> untuk selesai</span></div>
+    </div>
+
+    <p style="font-size: 11pt; color: #7f8c8d; margin-top: 10pt;">
+        <strong>Close Option:</strong> Ketik <strong>C</strong> untuk menutup dan membentuk polygon tertutup
+    </p>
+</div>
+<div class="sidebar">
+    <div class="tips-box">
+        <h3>Tips Penting:</h3>
+        <div class="tip-item">• Aktifkan <strong>ORTHO (F8)</strong> untuk garis lurus horizontal/vertikal</div>
+        <div class="tip-item">• Gunakan <strong>koordinat relatif</strong> untuk panjang presisi: <strong>@100,0</strong></div>
+        <div class="tip-item">• <strong>Undo</strong> (U) bisa dipakai saat masih dalam command LINE</div>
+    </div>
+
+    <div class="example-box">
+        <h3>Contoh Mechanical:</h3>
+        <div class="example-text">
+            • Centerline shaft<br>
+            • Garis batas komponen<br>
+            • Leader line dimensi<br>
+            • Hidden lines (garis putus)
+        </div>
+    </div>
+
+    <div class="example-box" style="background: #fdebd0; margin-top: 10pt;">
+        <h3 style="color: #d35400;">Contoh Arsitektur:</h3>
+        <div class="example-text" style="color: #a04000;">
+            • Garis dinding<br>
+            • Garis atap<br>
+            • Property line<br>
+            • Grid line
+        </div>
+    </div>
+</div>
+</div>
+<div class="time-badge">8 menit</div>
+<div class="slide-num">20 / 62</div>
+
+<div class="presenter-notes" style="display:none;">
+<h3>CATATAN PRESENTER - Slide 20: LINE Command</h3>
+
+<p><strong>Durasi:</strong> 8 menit</p>
+
+<p><strong>DEMO LANGSUNG - WAJIB!</strong></p>
+<ol>
+    <li>Ketik L, Enter</li>
+    <li>Klik sembarang untuk titik pertama</li>
+    <li>Klik lagi untuk titik kedua - garis jadi</li>
+    <li>Lanjut klik untuk garis berikutnya</li>
+    <li>Tekan Enter untuk selesai</li>
+    <li>Demo dengan ORTHO ON (F8) - tunjukkan garis hanya H/V</li>
+    <li>Demo ketik C untuk Close - buat segitiga tertutup</li>
+</ol>
+
+<p><strong>Script (Baca Langsung):</strong></p>
+<div class="script">
+"LINE adalah perintah paling dasar di AutoCAD. Shortcut-nya adalah L - ingat, cuma satu huruf!
+
+[Demo di layar]
+
+Saya ketik L, Enter...
+
+[Ketik L, Enter]
+
+Lihat Command Line: 'Specify first point'. AutoCAD minta titik pertama. Saya klik di sini...
+
+[Klik]
+
+Sekarang 'Specify next point'. Saya klik lagi...
+
+[Klik]
+
+Satu garis jadi! Dan perhatikan - AutoCAD masih minta titik selanjutnya. Saya bisa terus membuat garis yang terhubung...
+
+[Klik beberapa kali]
+
+Untuk selesai, tekan Enter atau Escape.
+
+[Enter]
+
+Sekarang saya tunjukkan trik penting. Tekan F8 untuk ORTHO ON...
+
+[F8]
+
+Ketik L, Enter, klik...
+
+[Demo dengan ORTHO ON]
+
+Lihat! Garis sekarang hanya bisa lurus horizontal atau vertikal. Ini SANGAT berguna untuk gambar teknik yang butuh garis presisi 90°.
+
+Untuk teman-teman Teknik Mesin: LINE ini kalian pakai untuk centerline shaft, garis batas komponen, dan banyak lagi. Untuk arsitektur, untuk garis dinding.
+
+Satu lagi - kalau mau buat bentuk tertutup, setelah beberapa garis, ketik C Enter untuk Close...
+
+[Demo Close]
+
+Otomatis tertutup membentuk polygon!"
+</div>
+
+<p><strong>Untuk Mechanical Engineering:</strong></p>
+<ul>
+    <li>Centerline biasanya pakai layer khusus dengan linetype CENTER</li>
+    <li>Hidden lines pakai linetype HIDDEN</li>
+    <li>ORTHO sangat penting untuk gambar komponen rectangular</li>
+</ul>
+
+<p><strong>Transisi:</strong></p>
+<div class="script">
+"Sekarang mari praktik LINE di komputer kalian..."
+</div>
+</div>
+</body></html>

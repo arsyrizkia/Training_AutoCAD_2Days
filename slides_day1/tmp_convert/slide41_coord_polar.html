@@ -1,0 +1,56 @@
+<!DOCTYPE html><html><head><style>
+
+html { background: #ffffff; }
+body {  width: 720pt; height: 405pt;   font-family: Arial, sans-serif; display: flex; flex-direction: column;  padding: 36pt; margin: 0; box-sizing: border-box; }
+.title-bar { background: #1A5276; padding: 8pt 20pt; }
+h1 { color: #ffffff; font-size: 22pt; margin: 0; }
+.content { padding: 10pt 20pt; flex: 1; display: flex; gap: 10pt; }
+.main { flex: 1.2; }
+.sidebar { flex: 0.8; }
+h2 { color: #1a5276; font-size: 15pt; margin: 0 0 5pt 0; }
+.format-box { background: #1c2833; border-radius: 6pt; padding: 10pt; text-align: center; margin- }
+.format-text { color: #2ecc71; font-family: monospace; font-size: 22pt; font-weight: bold; }
+.format-desc { color: #f39c12; font-size: 10pt; margin- }
+.angle-diagram { background: #f8f9fa; border-radius: 6pt; padding: 8pt; text-align: center; margin- }
+.example-table { width: 100%; border-collapse: collapse; font-size: 10pt; }
+.example-table th { background: #16a085; color: white; padding: 8pt; text-align: left; }
+.example-table td { padding: 8pt; border-bottom: 1px solid #ecf0f1; }
+.example-table td:first-child { font-family: monospace; color: #16a085; font-weight: bold; }
+.use-case-box { background: #f8f9fa; border-radius: 6pt; padding: 8pt; margin- }
+.use-title { color: #16a085; font-size: 10pt; font-weight: bold; margin- }
+.use-item { font-size: 10pt; color: #1c2833; margin- }
+.angle-ref { background: #fff3cd; border-radius: 6pt; padding: 10pt; }
+.angle-ref h3 { color: #d35400; font-size: 10pt; margin: 0 0 8pt 0; }
+.slide-num {    color: #7f8c8d; font-size: 10pt; }
+.time-badge {    background: rgba(0,0,0,0.7); color: white; padding: 3pt 10pt; border-radius: 10pt; font-size: 10pt; }
+@media print { .presenter-notes { display: block !important; page-break-before: always; padding: 20pt; border: 1px solid #ccc; margin- font-size: 10pt; } }
+
+</style></head><body style="; overflow: hidden;">
+<div class="title-bar">
+    <h1>Koordinat Polar (@jarak<sudut) (1="" 2)<="" h1="">
+    
+</sudut)></h1></div>
+<div class="content">
+<div class="main">
+    <div class="format-box">
+        <div class="format-text"><p>@jarak<sudut< p=""></sudut<></p></div>
+        <div class="format-desc"><p>Jarak dan sudut dari titik sebelumnya</p></div>
+    </div>
+
+    <div class="angle-diagram">
+        <p style="color: #7f8c8d; font-style: italic;">[Diagram]</p>
+    </div>
+
+    <h2>Contoh Penggunaan:</h2>
+    <table class="example-table">
+        <tbody><tr><th>Input</th><th>Artinya</th></tr>
+        <tr><td>@100&lt;0</td><td>100 unit ke kanan (horizontal)</td></tr>
+        <tr><td>@100&lt;90</td><td>100 unit ke atas (vertikal)</td></tr>
+        <tr><td>@100&lt;45</td><td>100 unit diagonal 45°</td></tr>
+        <tr><td>@100&lt;180</td><td>100 unit ke kiri</td></tr>
+        <tr><td>@100&lt;-45</td><td>100 unit diagonal bawah kanan</td></tr>
+    </tbody></table>
+</div>
+</div>
+
+</body></html>

@@ -1,0 +1,162 @@
+<!DOCTYPE html><html><head><style>
+html { background: #ffffff; }
+body { width: 720pt; height: 405pt; margin: 0; padding: 0; font-family: Arial, sans-serif; display: flex; flex-direction: column; }
+.title-bar { background: linear-gradient(135deg, #27ae60, #2ecc71); padding: 12pt 30pt; position: relative; }
+h1 { color: #ffffff; font-size: 24pt; margin: 0; }
+.workshop-badge { position: absolute; top: 50%; right: 30pt; transform: translateY(-50%); background: #f39c12; color: white; padding: 5pt 15pt; border-radius: 15pt; font-size: 11pt; font-weight: bold; }
+.content { padding: 15pt 25pt; flex: 1; display: flex; gap: 20pt; }
+.exercises { flex: 1.2; }
+.visual { flex: 0.8; }
+h2 { color: #27ae60; font-size: 16pt; margin: 0 0 12pt 0; }
+.exercise { margin-bottom: 10pt; padding: 10pt; background: #f8f9fa; border-radius: 6pt; border-left: 3pt solid #9b59b6; }
+.ex-title { color: #1a5276; font-size: 12pt; font-weight: bold; margin-bottom: 5pt; }
+.ex-steps { font-size: 11pt; color: #1c2833; line-height: 1.5; }
+.coord { background: #2c3e50; color: #2ecc71; font-family: monospace; padding: 2pt 6pt; border-radius: 3pt; font-size: 10pt; }
+h3 { color: #1a5276; font-size: 13pt; margin: 0 0 10pt 0; }
+.preview-box { background: #f8f9fa; border-radius: 8pt; padding: 12pt; margin-bottom: 10pt; }
+.preview-image { background: white; border: 2px solid #9b59b6; height: 110pt; display: flex; justify-content: center; align-items: center; margin-bottom: 6pt; }
+.preview-caption { text-align: center; font-size: 10pt; color: #7f8c8d; }
+.tip-box { background: #f5eef8; border-radius: 6pt; padding: 10pt; }
+.tip-title { color: #9b59b6; font-size: 12pt; font-weight: bold; margin-bottom: 6pt; }
+.tip-text { font-size: 10pt; color: #6c3483; line-height: 1.5; }
+.slide-num { position: absolute; bottom: 10pt; right: 20pt; color: #7f8c8d; font-size: 10pt; }
+.time-badge { position: absolute; bottom: 10pt; left: 20pt; background: rgba(0,0,0,0.7); color: white; padding: 3pt 10pt; border-radius: 10pt; font-size: 10pt; }
+@media print { .presenter-notes { display: block !important; page-break-before: always; padding: 20pt; border: 1px solid #ccc; margin-top: 20pt; font-size: 11pt; } }
+</style></head><body>
+<div class="title-bar">
+    <h1>Latihan: FILLET & CHAMFER</h1>
+    <span class="workshop-badge">WORKSHOP</span>
+</div>
+<div class="content">
+<div class="exercises">
+    <h2>Latihan Praktis:</h2>
+
+    <div class="exercise">
+        <div class="ex-title">Latihan 1: Bracket dengan Fillet</div>
+        <div class="ex-steps">
+            Gambar L-bracket dengan LINE → F → R → <span class="coord">8</span> → Enter<br>
+            → klik sudut dalam bracket → repeat untuk sudut lain<br>
+            <em>Bracket dengan stress relief R8</em>
+        </div>
+    </div>
+
+    <div class="exercise">
+        <div class="ex-title">Latihan 2: Plate dengan Chamfer</div>
+        <div class="ex-steps">
+            Gambar rectangle 80x50 → CHA → D → <span class="coord">5,5</span> → Enter<br>
+            → klik 2 garis di setiap corner<br>
+            <em>Plate dengan 45° chamfer di semua corner</em>
+        </div>
+    </div>
+
+    <div class="exercise">
+        <div class="ex-title">Latihan 3: Rounded Rectangle (All Corners)</div>
+        <div class="ex-steps">
+            Gambar rectangle (POLYLINE) → F → R → <span class="coord">10</span> → Enter<br>
+            → ketik P (polyline) → pilih rectangle<br>
+            <em>Semua corner otomatis fillet R10!</em>
+        </div>
+    </div>
+
+    <div class="exercise">
+        <div class="ex-title">Latihan 4: Join Lines dengan Fillet R0</div>
+        <div class="ex-steps">
+            Gambar 2 garis yang tidak bertemu → F → R → <span class="coord">0</span> → Enter<br>
+            → klik kedua garis<br>
+            <em>Garis terhubung di corner!</em>
+        </div>
+    </div>
+</div>
+<div class="visual">
+    <div class="preview-box">
+        <h3>Mechanical Bracket:</h3>
+        <div class="preview-image">
+            <svg width="130" height="100" style="fill: none; stroke-width: 2;">
+                <!-- Outer L-bracket with fillet -->
+                <path d="M 20,85 L 20,35 Q 20,20 35,20 L 110,20 L 110,40 L 55,40 Q 40,40 40,55 L 40,85 Z" stroke="#9b59b6"/>
+                <!-- Inner corner fillet indication -->
+                <text x="45" y="35" fill="#e74c3c" font-size="8pt">R8</text>
+                <text x="25" y="55" fill="#e74c3c" font-size="8pt">R8</text>
+            </svg>
+        </div>
+        <div class="preview-caption">L-bracket dengan stress relief fillet</div>
+    </div>
+
+    <div class="tip-box">
+        <div class="tip-title">Best Practice:</div>
+        <div class="tip-text">
+            • Stress relief: R = 0.5x thickness<br>
+            • Standard fillet: R5, R8, R10<br>
+            • Standard chamfer: 45° x 2mm, 3mm, 5mm<br>
+            • FILLET R0 = join/extend lines
+        </div>
+    </div>
+</div>
+</div>
+<div class="time-badge">7 menit</div>
+<div class="slide-num">55 / 62</div>
+
+<div class="presenter-notes" style="display:none;">
+<h3>CATATAN PRESENTER - Slide 55: Workshop FILLET & CHAMFER</h3>
+
+<p><strong>Durasi:</strong> 7 menit</p>
+
+<p><strong>Script (Baca Langsung):</strong></p>
+<div class="script">
+"Praktik FILLET dan CHAMFER!
+
+[LATIHAN 1 - BRACKET DENGAN FILLET]
+Latihan 1: L-bracket dengan stress relief fillet.
+
+Gambar L-shape dengan LINE untuk bracket outline...
+F Enter, R Enter, 8 Enter (radius 8mm)...
+Klik sudut dalam... (inner corner)
+
+[Demo]
+
+Di mechanical engineering, fillet di inner corner sangat penting untuk mengurangi stress concentration!
+
+Ulangi untuk sudut lain yang perlu fillet.
+
+[LATIHAN 2 - PLATE DENGAN CHAMFER]
+Latihan 2: Plate dengan chamfer di setiap corner.
+
+Gambar rectangle 80x50...
+CHA Enter, D Enter, 5,5 Enter (chamfer 5mm x 5mm = 45°)...
+Klik dua garis di setiap corner...
+
+[Demo]
+
+Chamfer memudahkan assembly dan menghilangkan edge tajam.
+
+[LATIHAN 3 - POLYLINE FILLET]
+Latihan 3: Ini trik POWERFUL!
+
+Kalau rectangle dibuat dengan RECTANGLE command atau POLYLINE, kalian bisa fillet SEMUA corner sekaligus!
+
+F Enter, R Enter, 10 Enter, ketik P (Polyline), pilih rectangle...
+
+[Demo]
+
+Boom! Semua corner langsung fillet R10! Sangat cepat!
+
+[LATIHAN 4 - JOIN DENGAN FILLET R0]
+Latihan 4: Fillet radius 0 untuk JOIN garis.
+
+Kalau ada dua garis yang tidak bertemu tapi seharusnya ketemu di corner, pakai FILLET R0.
+
+F Enter, R Enter, 0 Enter, klik dua garis...
+
+Garis akan di-extend dan join di corner!
+
+[Berikan 4-5 menit]
+
+Sekarang kita siap untuk FINAL PROJECT!"
+</div>
+
+<p><strong>Transisi:</strong></p>
+<div class="script">
+"Sekarang saatnya Final Project! Kita akan membuat denah ruang sederhana menggunakan semua perintah yang sudah dipelajari..."
+</div>
+</div>
+</body></html>

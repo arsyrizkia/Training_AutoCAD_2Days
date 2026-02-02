@@ -1,0 +1,150 @@
+<!DOCTYPE html><html><head><style>
+html { background: #ffffff; }
+body { width: 720pt; height: 405pt; margin: 0; padding: 0; font-family: Arial, sans-serif; display: flex; flex-direction: column; }
+.title-bar { background: linear-gradient(135deg, #27ae60, #2ecc71); padding: 12pt 30pt; position: relative; }
+h1 { color: #ffffff; font-size: 24pt; margin: 0; }
+.workshop-badge { position: absolute; top: 50%; right: 30pt; transform: translateY(-50%); background: #f39c12; color: white; padding: 5pt 15pt; border-radius: 15pt; font-size: 11pt; font-weight: bold; }
+.content { padding: 15pt 25pt; flex: 1; display: flex; gap: 20pt; }
+.exercises { flex: 1.2; }
+.visual { flex: 0.8; }
+h2 { color: #27ae60; font-size: 16pt; margin: 0 0 12pt 0; }
+.exercise { margin-bottom: 10pt; padding: 10pt; background: #f8f9fa; border-radius: 6pt; border-left: 3pt solid #3498db; }
+.ex-title { color: #1a5276; font-size: 12pt; font-weight: bold; margin-bottom: 5pt; }
+.ex-steps { font-size: 11pt; color: #1c2833; line-height: 1.5; }
+.cmd { background: #2c3e50; color: #2ecc71; font-family: monospace; padding: 2pt 6pt; border-radius: 3pt; font-size: 10pt; }
+.key { background: #7f8c8d; color: white; padding: 1pt 5pt; border-radius: 2pt; font-size: 9pt; }
+h3 { color: #1a5276; font-size: 13pt; margin: 0 0 10pt 0; }
+.shape-preview { background: #f8f9fa; border-radius: 8pt; padding: 12pt; margin-bottom: 10pt; }
+.shape-box { background: white; border: 2px solid #3498db; height: 90pt; display: flex; justify-content: center; align-items: center; margin-bottom: 6pt; }
+.shape-caption { text-align: center; font-size: 10pt; color: #7f8c8d; }
+.tip-box { background: #d5f4e6; border-radius: 6pt; padding: 10pt; }
+.tip-box h3 { color: #27ae60; }
+.slide-num { position: absolute; bottom: 10pt; right: 20pt; color: #7f8c8d; font-size: 10pt; }
+.time-badge { position: absolute; bottom: 10pt; left: 20pt; background: rgba(0,0,0,0.7); color: white; padding: 3pt 10pt; border-radius: 10pt; font-size: 10pt; }
+@media print { .presenter-notes { display: block !important; page-break-before: always; padding: 20pt; border: 1px solid #ccc; margin-top: 20pt; font-size: 11pt; } }
+</style></head><body>
+<div class="title-bar">
+    <h1>Latihan: OSNAP Practice</h1>
+    <span class="workshop-badge">WORKSHOP</span>
+</div>
+<div class="content">
+<div class="exercises">
+    <h2>Latihan OSNAP:</h2>
+
+    <div class="exercise">
+        <div class="ex-title">Latihan 1: Setup OSNAP</div>
+        <div class="ex-steps">
+            Tekan <span class="key">F3</span> untuk aktifkan OSNAP<br>
+            Ketik <span class="cmd">OS</span> + Enter → Centang: Endpoint, Midpoint, Center, Intersection → OK
+        </div>
+    </div>
+
+    <div class="exercise">
+        <div class="ex-title">Latihan 2: Connect Lines dengan Endpoint</div>
+        <div class="ex-steps">
+            1. Gambar garis: <span class="cmd">L</span> → klik → @100,0 → Enter<br>
+            2. Gambar garis dari ujung: <span class="cmd">L</span> → dekatkan ke ujung (tunggu marker □) → klik → @0,50 → Enter<br>
+            Hasil: 2 garis TEPAT terhubung di ujung!
+        </div>
+    </div>
+
+    <div class="exercise">
+        <div class="ex-title">Latihan 3: Line ke Center Circle</div>
+        <div class="ex-steps">
+            1. Gambar circle: <span class="cmd">C</span> → klik → 30<br>
+            2. Gambar line dari center: <span class="cmd">L</span> → dekatkan ke pusat circle (tunggu marker ○) → klik → @80,0 → Enter<br>
+            Hasil: Garis mulai TEPAT dari center!
+        </div>
+    </div>
+
+    <div class="exercise">
+        <div class="ex-title">Latihan 4: Connect ke Midpoint</div>
+        <div class="ex-steps">
+            1. Gambar garis horizontal panjang<br>
+            2. Gambar garis vertikal dari TENGAH garis pertama:<br>
+               <span class="cmd">L</span> → dekatkan ke tengah (tunggu marker △) → klik → gerak ke atas → klik
+        </div>
+    </div>
+</div>
+<div class="visual">
+    <div class="shape-preview">
+        <h3>Hasil yang Diharapkan:</h3>
+        <div class="shape-box">
+            <svg width="160" height="80" style="stroke: #3498db; stroke-width: 2; fill: none;">
+                <line x1="10" y1="60" x2="100" y2="60"/>
+                <line x1="100" y1="60" x2="100" y2="20"/>
+                <circle cx="130" cy="40" r="20"/>
+                <line x1="130" y1="40" x2="150" y2="40" style="stroke: #27ae60;"/>
+            </svg>
+        </div>
+        <div class="shape-caption">Garis terhubung presisi dengan OSNAP</div>
+    </div>
+
+    <div class="tip-box">
+        <h3>Marker OSNAP:</h3>
+        <p style="font-size: 10pt; color: #1e8449;">
+            □ = Endpoint (ujung)<br>
+            △ = Midpoint (tengah)<br>
+            ○ = Center (pusat)<br>
+            × = Intersection (perpotongan)
+        </p>
+    </div>
+</div>
+</div>
+<div class="time-badge">7 menit</div>
+<div class="slide-num">33 / 62</div>
+
+<div class="presenter-notes" style="display:none;">
+<h3>CATATAN PRESENTER - Slide 33: Workshop OSNAP</h3>
+
+<p><strong>Durasi:</strong> 7 menit</p>
+
+<p><strong>Script:</strong></p>
+<div class="script">
+"Praktik OSNAP!
+
+[LATIHAN 1]
+Latihan 1: Setup OSNAP. Tekan F3 untuk on. Lalu ketik OS Enter untuk buka setting. Centang Endpoint, Midpoint, Center, dan Intersection. Klik OK.
+
+[LATIHAN 2]
+Latihan 2: Connect lines dengan Endpoint.
+
+Gambar garis horizontal 100mm dulu: L Enter, klik, @100,0 Enter, Enter.
+
+Sekarang gambar garis DARI UJUNG garis tadi:
+L Enter...
+Dekatkan cursor ke ujung garis...
+TUNGGU sampai muncul marker kotak (□)...
+Klik!
+Sekarang @0,50 Enter, Enter.
+
+[Demo]
+
+Lihat! Garis kedua TEPAT mulai dari ujung garis pertama. Tidak ada gap!
+
+[LATIHAN 3]
+Latihan 3: Line dari center circle.
+
+Buat circle dulu: C Enter, klik, 30 Enter.
+
+Sekarang L Enter...
+Dekatkan cursor ke PUSAT circle...
+Tunggu marker lingkaran kecil (○)...
+Klik! @80,0 Enter, Enter.
+
+[Demo]
+
+Garis mulai TEPAT dari center circle. Kalau tanpa OSNAP, mungkin agak geser.
+
+[LATIHAN 4]
+Latihan 4: Eksplorasi midpoint sendiri.
+
+[Berikan 2-3 menit]"
+</div>
+
+<p><strong>Transisi:</strong></p>
+<div class="script">
+"Sekarang kita gabungkan semua yang sudah dipelajari - Mini Project menggambar bentuk rumah sederhana!"
+</div>
+</div>
+</body></html>

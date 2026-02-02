@@ -1,0 +1,118 @@
+<!DOCTYPE html><html><head><style>
+html { background: #ffffff; }
+body { width: 720pt; height: 405pt; margin: 0; padding: 0; font-family: Arial, sans-serif; display: flex; flex-direction: column; }
+.title-bar { background: linear-gradient(135deg, #1a5276, #2980b9); padding: 12pt 30pt; }
+h1 { color: #ffffff; font-size: 26pt; margin: 0; }
+.content { padding: 15pt 25pt; flex: 1; display: flex; gap: 20pt; }
+.main { flex: 1; }
+h2 { color: #1a5276; font-size: 15pt; margin: 0 0 10pt 0; }
+.principle-box { background: #d5f4e6; border: 2px solid #27ae60; border-radius: 8pt; padding: 15pt; text-align: center; margin-bottom: 15pt; }
+.principle-text { color: #27ae60; font-size: 18pt; font-weight: bold; }
+.principle-sub { color: #1e8449; font-size: 12pt; margin-top: 8pt; }
+.scale-table { width: 100%; border-collapse: collapse; font-size: 11pt; margin-bottom: 15pt; }
+.scale-table th { background: #3498db; color: white; padding: 8pt; text-align: center; }
+.scale-table td { padding: 8pt; border-bottom: 1px solid #ecf0f1; text-align: center; }
+.scale-table tr:nth-child(even) { background: #f8f9fa; }
+.example-box { display: flex; gap: 15pt; }
+.example-card { flex: 1; background: #f8f9fa; border-radius: 6pt; padding: 10pt; }
+.example-title { color: #8e44ad; font-size: 12pt; font-weight: bold; margin-bottom: 8pt; }
+.example-content { font-size: 10pt; color: #1c2833; line-height: 1.5; }
+.important-note { background: #fff3cd; border-radius: 6pt; padding: 10pt; margin-top: 10pt; }
+.note-title { color: #d35400; font-size: 12pt; font-weight: bold; margin-bottom: 5pt; }
+.note-text { font-size: 10pt; color: #856404; }
+.slide-num { position: absolute; bottom: 10pt; right: 20pt; color: #7f8c8d; font-size: 10pt; }
+.time-badge { position: absolute; bottom: 10pt; left: 20pt; background: rgba(0,0,0,0.7); color: white; padding: 3pt 10pt; border-radius: 10pt; font-size: 10pt; }
+@media print { .presenter-notes { display: block !important; page-break-before: always; padding: 20pt; border: 1px solid #ccc; margin-top: 20pt; font-size: 11pt; } }
+</style></head><body>
+<div class="title-bar"><h1>Prinsip Skala Gambar</h1></div>
+<div class="content">
+<div class="main">
+    <div class="principle-box">
+        <div class="principle-text">GAMBAR 1:1 (UKURAN SEBENARNYA)</div>
+        <div class="principle-sub">Di AutoCAD, selalu gambar dengan ukuran REAL. Skala diatur saat PRINT.</div>
+    </div>
+
+    <h2>Contoh:</h2>
+    <table class="scale-table">
+        <tr><th>Objek Real</th><th>Di AutoCAD</th><th>Saat Print</th></tr>
+        <tr><td>Shaft Ø50mm</td><td>Gambar circle Ø50</td><td>Atur skala di print setting</td></tr>
+        <tr><td>Ruang 4x5 meter</td><td>Gambar 4000x5000 mm</td><td>Print skala 1:100 atau 1:50</td></tr>
+        <tr><td>Bolt M10</td><td>Gambar sesuai ukuran M10</td><td>Print di kertas yang sesuai</td></tr>
+    </table>
+
+    <div class="example-box">
+        <div class="example-card">
+            <div class="example-title">Mechanical (mm)</div>
+            <div class="example-content">
+                Shaft diameter 50mm<br>
+                → Gambar circle dengan diameter <strong>50</strong><br>
+                → AutoCAD: 50 unit = 50mm
+            </div>
+        </div>
+        <div class="example-card">
+            <div class="example-title">Architecture (m → mm)</div>
+            <div class="example-content">
+                Ruang 4m x 5m<br>
+                → Gambar rectangle <strong>4000 x 5000</strong><br>
+                → 4000mm = 4m
+            </div>
+        </div>
+    </div>
+
+    <div class="important-note">
+        <div class="note-title">Penting untuk Mechanical Engineering:</div>
+        <div class="note-text">
+            Kalau unit = millimeters, maka 1 unit AutoCAD = 1mm.<br>
+            Shaft Ø50mm → gambar circle dengan radius 25 (atau diameter 50).<br>
+            <strong>JANGAN gambar ukuran kecil lalu scale up!</strong> Selalu gambar 1:1.
+        </div>
+    </div>
+</div>
+</div>
+<div class="time-badge">5 menit</div>
+<div class="slide-num">43 / 62</div>
+
+<div class="presenter-notes" style="display:none;">
+<h3>CATATAN PRESENTER - Slide 43: Prinsip Skala</h3>
+
+<p><strong>Durasi:</strong> 5 menit</p>
+
+<p><strong>Script (Baca Langsung):</strong></p>
+<div class="script">
+"Satu prinsip penting yang HARUS kalian pahami - SKALA GAMBAR.
+
+Di AutoCAD, selalu gambar dengan UKURAN SEBENARNYA - 1:1. Skala baru diatur saat PRINT.
+
+[Tunjuk tabel]
+
+Contoh:
+- Kalau gambar shaft diameter 50mm, gambar circle dengan diameter 50 di AutoCAD.
+- Kalau gambar ruangan 4x5 meter, gambar rectangle 4000x5000 (dalam mm).
+
+JANGAN gambar kecil-kecil lalu scale up! Itu salah konsep.
+
+Kenapa ini penting?
+1. Dimensi otomatis akan menunjukkan ukuran yang benar
+2. Semua perhitungan (area, panjang) akan akurat
+3. Mudah untuk export ke software lain
+4. Standar industri
+
+Untuk mechanical engineering dengan unit millimeters:
+- 1 unit AutoCAD = 1mm
+- Circle diameter 50 = 50mm diameter
+- Rectangle 100x80 = 100mm x 80mm
+
+Skala hanya diatur saat print:
+- Komponen kecil: print 1:1 atau 2:1
+- Assembly besar: print 1:2 atau 1:5
+- Floor plan: print 1:50 atau 1:100
+
+Jadi ingat: GAMBAR 1:1, SKALA SAAT PRINT!"
+</div>
+
+<p><strong>Transisi:</strong></p>
+<div class="script">
+"Sekarang mini project terakhir untuk sesi koordinat - menggambar segitiga dengan koordinat presisi..."
+</div>
+</div>
+</body></html>

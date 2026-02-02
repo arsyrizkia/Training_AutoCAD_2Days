@@ -1,0 +1,180 @@
+<!DOCTYPE html><html><head><style>
+html { background: #ffffff; }
+body { width: 720pt; height: 405pt; margin: 0; padding: 0; font-family: Arial, sans-serif; display: flex; flex-direction: column; }
+.title-bar { background: linear-gradient(135deg, #e67e22, #f39c12); padding: 12pt 30pt; position: relative; }
+h1 { color: #ffffff; font-size: 24pt; margin: 0; }
+.project-badge { position: absolute; top: 50%; right: 30pt; transform: translateY(-50%); background: #c0392b; color: white; padding: 5pt 15pt; border-radius: 15pt; font-size: 11pt; font-weight: bold; }
+.content { padding: 15pt 25pt; flex: 1; display: flex; gap: 20pt; }
+.instructions { flex: 1.2; }
+.visual { flex: 0.8; }
+h2 { color: #d35400; font-size: 16pt; margin: 0 0 12pt 0; }
+.step-card { margin-bottom: 10pt; padding: 10pt; background: #fef5e7; border-radius: 6pt; border-left: 3pt solid #e67e22; }
+.step-title { color: #d35400; font-size: 12pt; font-weight: bold; margin-bottom: 5pt; }
+.step-content { font-size: 11pt; color: #1c2833; line-height: 1.5; }
+.coord { background: #2c3e50; color: #2ecc71; font-family: monospace; padding: 2pt 6pt; border-radius: 3pt; font-size: 10pt; }
+h3 { color: #1a5276; font-size: 13pt; margin: 0 0 10pt 0; }
+.preview-box { background: #f8f9fa; border-radius: 8pt; padding: 15pt; }
+.preview-image { background: white; border: 2px solid #e67e22; height: 150pt; display: flex; justify-content: center; align-items: center; margin-bottom: 8pt; }
+.preview-caption { text-align: center; font-size: 10pt; color: #7f8c8d; }
+.bonus-box { background: #d5f4e6; border-radius: 6pt; padding: 10pt; margin-top: 10pt; }
+.bonus-title { color: #27ae60; font-size: 11pt; font-weight: bold; margin-bottom: 5pt; }
+.bonus-text { font-size: 10pt; color: #1e8449; line-height: 1.5; }
+.slide-num { position: absolute; bottom: 10pt; right: 20pt; color: #7f8c8d; font-size: 10pt; }
+.time-badge { position: absolute; bottom: 10pt; left: 20pt; background: rgba(0,0,0,0.7); color: white; padding: 3pt 10pt; border-radius: 10pt; font-size: 10pt; }
+@media print { .presenter-notes { display: block !important; page-break-before: always; padding: 20pt; border: 1px solid #ccc; margin-top: 20pt; font-size: 11pt; } }
+</style></head><body>
+<div class="title-bar">
+    <h1>Final Project: Denah Ruang (Part 2)</h1>
+    <span class="project-badge">FINAL PROJECT</span>
+</div>
+<div class="content">
+<div class="instructions">
+    <h2>Step 2: Tambah Pintu & Jendela</h2>
+
+    <div class="step-card">
+        <div class="step-title">2.1 Gambar Simbol Pintu (Door Swing)</div>
+        <div class="step-content">
+            L → dari corner pintu → <span class="coord">@800,0</span> (daun pintu)<br>
+            ARC → Start,Center,End → dari ujung → ke dalam ruang<br>
+            <em>Simbol pintu dengan arc bukaan 90°</em>
+        </div>
+    </div>
+
+    <div class="step-card">
+        <div class="step-title">2.2 Buat Lubang Jendela di Dinding Kanan</div>
+        <div class="step-content">
+            Marking dengan LINE → 1000mm dari corner, lebar 1200mm<br>
+            TR → potong dinding untuk lubang jendela<br>
+            <em>Jendela 1.2m di dinding kanan</em>
+        </div>
+    </div>
+
+    <div class="step-card">
+        <div class="step-title">2.3 Gambar Simbol Jendela</div>
+        <div class="step-content">
+            L → gambar 2 garis paralel di lubang jendela<br>
+            (sill dan frame atas)<br>
+            <em>Simbol jendela standar</em>
+        </div>
+    </div>
+
+    <div class="step-card">
+        <div class="step-title">2.4 Finishing Touch</div>
+        <div class="step-content">
+            Hapus garis marking yang tidak perlu (ERASE)<br>
+            Cek semua sudut dengan FILLET R0 jika perlu<br>
+            <em>Denah bersih dan rapi!</em>
+        </div>
+    </div>
+</div>
+<div class="visual">
+    <div class="preview-box">
+        <h3>Target Akhir:</h3>
+        <div class="preview-image">
+            <svg width="160" height="140" style="fill: none; stroke-width: 2; font-family: Arial;">
+                <!-- Outer wall -->
+                <rect x="20" y="10" width="120" height="120" stroke="#1c2833"/>
+                <!-- Inner wall -->
+                <rect x="30" y="20" width="100" height="100" stroke="#1c2833"/>
+                <!-- Door opening bottom -->
+                <line x1="50" y1="120" x2="50" y2="130" stroke="white" stroke-width="3"/>
+                <line x1="90" y1="120" x2="90" y2="130" stroke="white" stroke-width="3"/>
+                <!-- Door leaf and swing -->
+                <line x1="50" y1="120" x2="50" y2="80" stroke="#e67e22"/>
+                <path d="M 50,120 Q 50,80 90,80" fill="none" stroke="#e67e22" stroke-dasharray="3,3"/>
+                <!-- Window on right wall -->
+                <line x1="130" y1="50" x2="140" y2="50" stroke="white" stroke-width="3"/>
+                <line x1="130" y1="90" x2="140" y2="90" stroke="white" stroke-width="3"/>
+                <line x1="135" y1="50" x2="135" y2="90" stroke="#3498db"/>
+                <line x1="138" y1="50" x2="138" y2="90" stroke="#3498db"/>
+            </svg>
+        </div>
+        <div class="preview-caption">Denah lengkap dengan pintu & jendela</div>
+    </div>
+
+    <div class="bonus-box">
+        <div class="bonus-title">Bonus Challenge:</div>
+        <div class="bonus-text">
+            • Tambah furniture (meja, kursi)<br>
+            • COPY meja untuk meeting table<br>
+            • MIRROR untuk layout simetris<br>
+            • Tambah jendela kedua
+        </div>
+    </div>
+</div>
+</div>
+<div class="time-badge">15 menit</div>
+<div class="slide-num">57 / 62</div>
+
+<div class="presenter-notes" style="display:none;">
+<h3>CATATAN PRESENTER - Slide 57: Final Project Part 2</h3>
+
+<p><strong>Durasi:</strong> 15 menit</p>
+
+<p><strong>DEMO LANGSUNG:</strong></p>
+<ol>
+    <li>Gambar simbol pintu dengan LINE dan ARC</li>
+    <li>Buat lubang jendela dengan TRIM</li>
+    <li>Gambar simbol jendela</li>
+    <li>Finishing dengan ERASE dan FILLET R0</li>
+</ol>
+
+<p><strong>Script (Baca Langsung):</strong></p>
+<div class="script">
+"Part 2 - Menambah detail pintu dan jendela!
+
+[STEP 2.1 - SIMBOL PINTU]
+Sekarang kita gambar simbol pintu standar arsitektur: daun pintu dan arc bukaan.
+
+L Enter, snap ke corner pintu bagian kiri...
+Ketik @800,0 - ini daun pintu...
+Sekarang gambar ARC untuk bukaan.
+
+ARC Enter, ketik S (Start), klik ujung daun pintu...
+Ketik C (Center), klik di corner pintu...
+Ketik E (End), klik ke arah dalam ruangan untuk arc 90 derajat...
+
+[Demo]
+
+Simbol pintu standar! Ini menunjukkan arah bukaan pintu.
+
+[STEP 2.2 - LUBANG JENDELA]
+Tambah jendela di dinding kanan. Jendela ukuran 1200mm, posisi 1000mm dari corner bawah.
+
+Buat marking seperti tadi...
+TR untuk potong dinding...
+
+[Demo]
+
+[STEP 2.3 - SIMBOL JENDELA]
+Gambar simbol jendela sederhana - dua garis paralel vertikal.
+
+L Enter, gambar garis di dalam lubang jendela...
+OFFSET untuk garis kedua, jarak 30mm...
+
+[Demo]
+
+[STEP 2.4 - FINISHING]
+Hapus garis marking yang tidak perlu.
+E Enter (ERASE), pilih garis marking, Enter.
+
+Cek semua corner. Kalau ada yang tidak rapi, pakai FILLET R0 untuk join.
+
+[Berikan waktu 10-12 menit]
+
+BONUS: Kalau sudah selesai, coba tambah furniture! Gambar rectangle untuk meja, copy untuk kursi, arrange di dalam ruangan!"
+</div>
+
+<p><strong>Tips untuk Trainer:</strong></p>
+<ul>
+    <li>ARC sering membingungkan - demo perlahan</li>
+    <li>Tunjukkan shortcut A untuk ARC</li>
+    <li>Bantu yang kesulitan dengan door swing direction</li>
+</ul>
+
+<p><strong>Transisi:</strong></p>
+<div class="script">
+"Sekarang review hasil pekerjaan kalian..."
+</div>
+</div>
+</body></html>

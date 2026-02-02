@@ -1,0 +1,148 @@
+<!DOCTYPE html><html><head><style>
+html { background: #ffffff; }
+body { width: 720pt; height: 405pt; margin: 0; padding: 0; font-family: Arial, sans-serif; display: flex; flex-direction: column; }
+.title-bar { background: linear-gradient(135deg, #f39c12, #e67e22); padding: 12pt 30pt; position: relative; }
+h1 { color: #ffffff; font-size: 24pt; margin: 0; }
+.project-badge { position: absolute; top: 50%; right: 30pt; transform: translateY(-50%); background: #c0392b; color: white; padding: 5pt 15pt; border-radius: 15pt; font-size: 11pt; font-weight: bold; }
+.content { padding: 15pt 25pt; flex: 1; display: flex; gap: 20pt; }
+.instructions { flex: 1.2; }
+.visual { flex: 0.8; }
+h2 { color: #d35400; font-size: 16pt; margin: 0 0 12pt 0; }
+.task-card { margin-bottom: 10pt; padding: 10pt; background: #f8f9fa; border-radius: 6pt; border-left: 3pt solid #e67e22; }
+.task-title { color: #d35400; font-size: 12pt; font-weight: bold; margin-bottom: 5pt; }
+.task-steps { font-size: 11pt; color: #1c2833; line-height: 1.6; }
+.coord { background: #2c3e50; color: #2ecc71; font-family: monospace; padding: 2pt 6pt; border-radius: 3pt; font-size: 10pt; }
+h3 { color: #1a5276; font-size: 13pt; margin: 0 0 10pt 0; }
+.preview-box { background: #f8f9fa; border-radius: 8pt; padding: 15pt; text-align: center; margin-bottom: 10pt; }
+.preview-image { background: white; border: 2px solid #e67e22; height: 120pt; display: flex; justify-content: center; align-items: center; margin-bottom: 8pt; }
+.preview-caption { font-size: 10pt; color: #7f8c8d; }
+.summary-box { background: #d5f4e6; border-radius: 6pt; padding: 10pt; }
+.summary-title { color: #27ae60; font-size: 12pt; font-weight: bold; margin-bottom: 5pt; }
+.summary-text { font-size: 10pt; color: #1e8449; }
+.slide-num { position: absolute; bottom: 10pt; right: 20pt; color: #7f8c8d; font-size: 10pt; }
+.time-badge { position: absolute; bottom: 10pt; left: 20pt; background: rgba(0,0,0,0.7); color: white; padding: 3pt 10pt; border-radius: 10pt; font-size: 10pt; }
+@media print { .presenter-notes { display: block !important; page-break-before: always; padding: 20pt; border: 1px solid #ccc; margin-top: 20pt; font-size: 11pt; } }
+</style></head><body>
+<div class="title-bar">
+    <h1>Mini Project: Segitiga dengan Koordinat</h1>
+    <span class="project-badge">PROJECT</span>
+</div>
+<div class="content">
+<div class="instructions">
+    <h2>Tantangan: Gambar 3 Jenis Segitiga</h2>
+
+    <div class="task-card">
+        <div class="task-title">Segitiga 1: Siku-siku (Relatif)</div>
+        <div class="task-steps">
+            L → klik → <span class="coord">@80,0</span> → <span class="coord">@0,60</span> → C<br>
+            <em>Segitiga siku-siku dengan alas 80, tinggi 60</em>
+        </div>
+    </div>
+
+    <div class="task-card">
+        <div class="task-title">Segitiga 2: Sama Kaki (Kombinasi)</div>
+        <div class="task-steps">
+            L → klik → <span class="coord">@100,0</span> → <span class="coord">@-50,70</span> → C<br>
+            <em>Alas 100, puncak di tengah atas</em>
+        </div>
+    </div>
+
+    <div class="task-card">
+        <div class="task-title">Segitiga 3: Sama Sisi (Polar)</div>
+        <div class="task-steps">
+            L → klik → <span class="coord">@80&lt;0</span> → <span class="coord">@80&lt;120</span> → C<br>
+            <em>Ketiga sisi sama panjang (80), sudut 60°</em>
+        </div>
+    </div>
+
+    <div class="task-card">
+        <div class="task-title">BONUS: Segitiga dengan Circle (Inscribed)</div>
+        <div class="task-steps">
+            Gambar segitiga, lalu tambahkan circle yang tepat menyentuh ketiga sisinya<br>
+            <em>(Gunakan OSNAP untuk presisi)</em>
+        </div>
+    </div>
+</div>
+<div class="visual">
+    <div class="preview-box">
+        <h3>Target Hasil:</h3>
+        <div class="preview-image">
+            <svg width="180" height="110" style="fill: none; stroke-width: 2;">
+                <!-- Siku-siku -->
+                <polygon points="10,90 70,90 10,40" stroke="#3498db"/>
+                <!-- Sama kaki -->
+                <polygon points="80,90 140,90 110,30" stroke="#27ae60"/>
+                <!-- Sama sisi -->
+                <polygon points="150,90 170,90 160,73" stroke="#e67e22" transform="scale(1.5) translate(-45,-25)"/>
+            </svg>
+        </div>
+        <div class="preview-caption">3 jenis segitiga dengan sistem koordinat berbeda</div>
+    </div>
+
+    <div class="summary-box">
+        <div class="summary-title">Session 4 Complete!</div>
+        <div class="summary-text">
+            Kalian sudah menguasai:<br>
+            ✓ Koordinat Absolut (X,Y)<br>
+            ✓ Koordinat Relatif (@X,Y)<br>
+            ✓ Koordinat Polar (@jarak&lt;sudut)<br>
+            ✓ Prinsip skala 1:1
+        </div>
+    </div>
+</div>
+</div>
+<div class="time-badge">8 menit</div>
+<div class="slide-num">44 / 62</div>
+
+<div class="presenter-notes" style="display:none;">
+<h3>CATATAN PRESENTER - Slide 44: Mini Project Segitiga</h3>
+
+<p><strong>Durasi:</strong> 8 menit</p>
+
+<p><strong>Script (Baca Langsung):</strong></p>
+<div class="script">
+"Mini project terakhir untuk sesi koordinat - gambar 3 jenis segitiga dengan sistem koordinat berbeda.
+
+[SEGITIGA 1 - Siku-siku dengan Relatif]
+Segitiga 1: Siku-siku. Pakai koordinat relatif.
+L Enter, klik...
+@80,0 (horizontal ke kanan)
+@0,60 (vertikal ke atas)
+C (close langsung ke titik awal)
+
+[Demo]
+
+[SEGITIGA 2 - Sama Kaki dengan Relatif]
+Segitiga 2: Sama kaki. Alas 100, puncak di tengah.
+L Enter, klik...
+@100,0 (alas)
+@-50,70 (naik ke tengah - kiri 50 karena setengah alas, atas 70)
+C
+
+[Demo]
+
+[SEGITIGA 3 - Sama Sisi dengan Polar]
+Segitiga 3: Sama sisi. Ini yang menarik - pakai polar!
+L Enter, klik...
+@80<0 (horizontal)
+@80<120 (sudut 120 dari horizontal = 60 dari sisi sebelumnya)
+C
+
+[Demo]
+
+Segitiga sama sisi sempurna!
+
+[Berikan 5 menit untuk peserta mencoba]
+
+Siapa yang berhasil tantangan bonus? Menambah circle inscribed ke segitiga?
+
+[Wrap up Session 4]
+
+Selamat! Kalian sudah menyelesaikan Session 4 - Sistem Koordinat.
+
+Sekarang kalian bisa menggambar dengan presisi menggunakan Absolut, Relatif, dan Polar.
+
+Sesi berikutnya - Perintah Modify! Kita akan belajar cara MENGUBAH objek yang sudah dibuat."
+</div>
+</div>
+</body></html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html><html><head><style>
+html { background: #ffffff; }
+body {  width: 720pt; height: 405pt;   font-family: Arial, sans-serif; display: flex; flex-direction: column;  padding: 36pt; margin: 0; box-sizing: border-box; }
+.title-bar { background: #1A5276; padding: 8pt 20pt; }
+h1 { color: #ffffff; font-size: 22pt; margin: 0; }
+.content { padding: 10pt 20pt; flex: 1; display: flex; gap: 10pt; }
+.main { flex: 1.2; }
+.options { flex: 0.8; }
+h2 { color: #1a5276; font-size: 10pt; margin: 0 0 5pt 0; }
+.cmd-box { background: #1c2833; border-radius: 6pt; padding: 8pt; margin- }
+.cmd-main { color: #2ecc71; font-family: monospace; font-size: 18pt; font-weight: bold; }
+.cmd-alias { color: #f39c12; font-size: 10pt; margin- }
+.basic-steps { background: #f8f9fa; border-radius: 6pt; padding: 8pt; margin- }
+.step { display: flex; align-items: flex-start; margin- }
+.step-num { background: #3498db; color: white; width: 18pt; height: 18pt; border-radius: 50%; display: flex; justify-content: center; align-items: center; font-size: 10pt; margin- flex-shrink: 0; }
+.step-text { font-size: 10pt; color: #1c2833; line-height: 1.2; }
+.coord-example { background: #ecf0f1; border-radius: 4pt; padding: 8pt; margin- font-family: monospace; font-size: 10pt; color: #2980b9; }
+.option-card { background: #f8f9fa; border-radius: 6pt; padding: 10pt; margin- border- }
+.option-title { color: #8e44ad; font-size: 10pt; font-weight: bold; margin- }
+.option-desc { font-size: 10pt; color: #1c2833; line-height: 1.3; }
+.example-box { background: #d5f4e6; border-radius: 6pt; padding: 10pt; }
+.example-box h3 { color: #27ae60; font-size: 10pt; margin: 0 0 6pt 0; }
+.example-text { font-size: 10pt; color: #1e8449; }
+.slide-num {    color: #7f8c8d; font-size: 10pt; }
+.time-badge {    background: rgba(0,0,0,0.7); color: white; padding: 3pt 10pt; border-radius: 10pt; font-size: 10pt; }
+@media print { .presenter-notes { display: block !important; page-break-before: always; padding: 20pt; border: 1px solid #ccc; margin- font-size: 10pt; } }
+</style></head><body style="; overflow: hidden;">
+<div class="title-bar"><h1>RECTANGLE - Perintah Persegi Panjang</h1></div>
+<div class="content">
+<div class="main">
+    <div class="cmd-box">
+        <div class="cmd-main"><p>RECTANGLE</p></div>
+        <div class="cmd-alias"><p>Shortcut: REC</p></div>
+    </div>
+
+    <h2>Cara Dasar:</h2>
+    <div class="basic-steps">
+        <div class="step"><p><span class="step-num"></span></p><p>1</p><span class="step-text"><p>Ketik <strong>REC</strong> lalu tekan <strong>Enter</strong></p></span>
+</div>
+        <div class="step"><p><span class="step-num"></span></p><p>2</p><span class="step-text"><p>Klik untuk <strong>corner pertama</strong></p></span>
+</div>
+        <div class="step"><p><span class="step-num"></span></p><p>3</p><span class="step-text"><p>Klik untuk <strong>corner berlawanan</strong>, ATAU...</p></span>
+</div>
+    </div>
+
+    <h2>Input Dimensi Presisi:</h2>
+    <div class="basic-steps">
+        <div class="step"><p><span class="step-num"></span></p><p>1</p><span class="step-text"><p>Ketik <strong>REC</strong> + Enter → Klik corner pertama</p></span>
+</div>
+        
+    </div>
+    <div class="coord-example"><p>
+        Contoh: @100,50 → Rectangle 100mm x 50mm
+    </p></div>
+
+    <div class="example-box" style="margin-top: 10pt;">
+        <h3>Contoh Mechanical:</h3>
+        <div class="example-text"><ul><li><strong>Bracket</strong> - bentuk dasar L-bracket, U-bracket</li><li><strong>Plate</strong> - base plate, mounting plate</li><li><strong>Key/Keyway</strong> - pasak dan alur pasak</li><li><strong>Housing outline</strong> - batas luar casing</li></ul></div>
+    </div>
+</div>
+<div class="options">
+    <h2>Opsi RECTANGLE:</h2>
+
+    <div class="option-card">
+        <div class="option-title"><p>Dimensions (D)</p></div>
+        <div class="option-desc"><p>Input panjang dan lebar langsung</p></div>
+    </div>
+
+    <div class="option-card">
+        <div class="option-title"><p>Chamfer (C)</p></div>
+        <div class="option-desc"><p>Sudut terpotong miring<br>REC → C → jarak → jarak</p></div>
+    </div>
+
+    <div class="option-card">
+        <div class="option-title"><p>Fillet (F)</p></div>
+        <div class="option-desc"><p>Sudut melengkung/radius<br>REC → F → radius</p></div>
+    </div>
+
+    <div class="option-card">
+        <div class="option-title"><p>Width (W)</p></div>
+        <div class="option-desc"><p>Ketebalan garis rectangle<br>(default = 0)</p></div>
+    </div>
+
+    <div class="option-card" style="background: #fff3cd; border-color: #f39c12;">
+        <div class="option-title" style="color: #d35400;"><p>Pro Tip:</p></div>
+        <div class="option-desc"><p>RECTANGLE membuat objek sebagai 1 POLYLINE tertutup, bukan 4 garis terpisah!</p></div>
+    </div>
+</div>
+</div>
+
+
+
+
+
+</body></html>

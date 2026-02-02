@@ -1,0 +1,129 @@
+<!DOCTYPE html><html><head><style>
+html { background: #ffffff; }
+body { width: 720pt; height: 405pt; margin: 0; padding: 0; font-family: Arial, sans-serif; display: flex; flex-direction: column; }
+.title-bar { background: linear-gradient(135deg, #27ae60, #2ecc71); padding: 12pt 30pt; position: relative; }
+h1 { color: #ffffff; font-size: 24pt; margin: 0; }
+.workshop-badge { position: absolute; top: 50%; right: 30pt; transform: translateY(-50%); background: #f39c12; color: white; padding: 5pt 15pt; border-radius: 15pt; font-size: 11pt; font-weight: bold; }
+.content { padding: 15pt 25pt; flex: 1; display: flex; gap: 20pt; }
+.exercises { flex: 1.2; }
+.visual { flex: 0.8; }
+h2 { color: #27ae60; font-size: 16pt; margin: 0 0 12pt 0; }
+.exercise { margin-bottom: 10pt; padding: 10pt; background: #f8f9fa; border-radius: 6pt; border-left: 3pt solid #3498db; }
+.ex-title { color: #1a5276; font-size: 12pt; font-weight: bold; margin-bottom: 5pt; }
+.ex-steps { font-size: 11pt; color: #1c2833; line-height: 1.5; }
+.cmd { background: #2c3e50; color: #2ecc71; font-family: monospace; padding: 2pt 6pt; border-radius: 3pt; font-size: 10pt; }
+h3 { color: #1a5276; font-size: 13pt; margin: 0 0 10pt 0; }
+.shape-preview { background: #f8f9fa; border-radius: 8pt; padding: 12pt; margin-bottom: 10pt; }
+.shape-box { background: white; border: 2px solid #3498db; height: 80pt; display: flex; justify-content: center; align-items: center; margin-bottom: 6pt; }
+.shape-caption { text-align: center; font-size: 10pt; color: #7f8c8d; }
+.challenge { background: #d5f4e6; border-radius: 6pt; padding: 10pt; }
+.challenge h3 { color: #27ae60; }
+.slide-num { position: absolute; bottom: 10pt; right: 20pt; color: #7f8c8d; font-size: 10pt; }
+.time-badge { position: absolute; bottom: 10pt; left: 20pt; background: rgba(0,0,0,0.7); color: white; padding: 3pt 10pt; border-radius: 10pt; font-size: 10pt; }
+@media print { .presenter-notes { display: block !important; page-break-before: always; padding: 20pt; border: 1px solid #ccc; margin-top: 20pt; font-size: 11pt; } }
+</style></head><body>
+<div class="title-bar">
+    <h1>Latihan: Gambar Arc</h1>
+    <span class="workshop-badge">WORKSHOP</span>
+</div>
+<div class="content">
+<div class="exercises">
+    <h2>Latihan ARC:</h2>
+
+    <div class="exercise">
+        <div class="ex-title">Latihan 1: Arc 3-Point</div>
+        <div class="ex-steps">
+            <span class="cmd">A</span> + Enter → Klik titik awal → Klik titik tengah → Klik titik akhir<br>
+            Buat beberapa arc dengan bentuk berbeda
+        </div>
+    </div>
+
+    <div class="exercise">
+        <div class="ex-title">Latihan 2: Simbol Pintu (Door Swing)</div>
+        <div class="ex-steps">
+            1. Gambar garis horizontal 900mm untuk dinding: <span class="cmd">L</span> → klik → <span class="cmd">@900,0</span><br>
+            2. Gambar garis vertikal 900mm untuk daun pintu: <span class="cmd">L</span> → klik ujung garis → <span class="cmd">@0,900</span><br>
+            3. Gambar arc untuk swing: <span class="cmd">A</span> → klik ujung pintu → titik tengah → klik ujung di dinding
+        </div>
+    </div>
+
+    <div class="exercise">
+        <div class="ex-title">Latihan 3: Setengah Lingkaran</div>
+        <div class="ex-steps">
+            <span class="cmd">A</span> + Enter → Klik kiri → Klik atas (titik tertinggi) → Klik kanan<br>
+            Hasil: Setengah lingkaran (semicircle)
+        </div>
+    </div>
+
+    <div class="exercise">
+        <div class="ex-title">Latihan 4: Arc dengan Continue</div>
+        <div class="ex-steps">
+            1. Buat garis: <span class="cmd">L</span> → klik → <span class="cmd">@100,0</span> → Enter<br>
+            2. Langsung: <span class="cmd">A</span> + Enter + Enter (Continue) → klik titik akhir<br>
+            Arc akan menyambung mulus dari garis!
+        </div>
+    </div>
+</div>
+<div class="visual">
+    <div class="shape-preview">
+        <h3>Simbol Pintu Standar:</h3>
+        <div class="shape-box">
+            <svg width="100" height="70" style="stroke: #3498db; stroke-width: 2; fill: none;">
+                <line x1="10" y1="60" x2="90" y2="60"/>
+                <line x1="10" y1="60" x2="10" y2="10"/>
+                <path d="M 10 10 A 50 50 0 0 1 60 60" style="stroke-dasharray: 5,3;"/>
+            </svg>
+        </div>
+        <div class="shape-caption">Simbol pintu dengan arc (door swing)</div>
+    </div>
+
+    <div class="challenge">
+        <h3>Tantangan:</h3>
+        <p style="font-size: 10pt; color: #1e8449;">
+            Buat simbol jendela dengan 2 arc yang saling berhadapan (window double swing)
+        </p>
+    </div>
+</div>
+</div>
+<div class="time-badge">7 menit</div>
+<div class="slide-num">27 / 62</div>
+
+<div class="presenter-notes" style="display:none;">
+<h3>CATATAN PRESENTER - Slide 27: Workshop ARC</h3>
+
+<p><strong>Durasi:</strong> 7 menit</p>
+
+<p><strong>Script:</strong></p>
+<div class="script">
+"Praktik ARC!
+
+[LATIHAN 1]
+Latihan 1: Arc 3-Point dasar. A Enter, klik 3 titik. Buat beberapa arc dengan bentuk berbeda.
+
+[Berikan 1 menit]
+
+[LATIHAN 2 - PENTING]
+Latihan 2: Ini aplikasi nyata - simbol pintu! Ikuti step by step...
+
+1. Gambar garis horizontal 900mm untuk dinding: L Enter, klik, @900,0 Enter, Enter.
+
+2. Gambar garis vertikal 900mm untuk daun pintu: L Enter, klik di ujung garis tadi, @0,900 Enter, Enter.
+
+3. Sekarang arc untuk door swing: A Enter, klik di ujung atas pintu, klik titik melengkung, klik di titik yang bertemu dinding.
+
+[Demo di layar]
+
+Ini simbol standar pintu di floor plan! Lengkungan menunjukkan arah buka pintu.
+
+[LATIHAN 3-4]
+Latihan 3 dan 4 untuk eksplorasi lebih lanjut. Continue arc sangat berguna untuk menyambung garis dan arc secara mulus.
+
+[Berikan 2-3 menit]"
+</div>
+
+<p><strong>Transisi:</strong></p>
+<div class="script">
+"Bagus! Sekarang kita pelajari POLYGON - segi banyak beraturan..."
+</div>
+</div>
+</body></html>

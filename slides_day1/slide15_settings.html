@@ -1,0 +1,155 @@
+<!DOCTYPE html><html><head><style>
+html { background: #ffffff; }
+body { width: 720pt; height: 405pt; margin: 0; padding: 0; font-family: Arial, sans-serif; display: flex; flex-direction: column; }
+.title-bar { background: linear-gradient(135deg, #1a5276, #2980b9); padding: 12pt 30pt; }
+h1 { color: #ffffff; font-size: 26pt; margin: 0; }
+.content { padding: 15pt 25pt; flex: 1; display: flex; gap: 15pt; }
+.setting-card { flex: 1; background: #f8f9fa; border-radius: 8pt; padding: 12pt; border-top: 4pt solid #3498db; }
+h2 { color: #1a5276; font-size: 14pt; margin: 0 0 10pt 0; display: flex; align-items: center; gap: 8pt; }
+.icon { font-size: 18pt; }
+.setting-desc { font-size: 11pt; color: #1c2833; line-height: 1.4; margin-bottom: 10pt; }
+.cmd-box { background: #2c3e50; border-radius: 4pt; padding: 8pt; margin-bottom: 8pt; }
+.cmd-label { color: #7f8c8d; font-size: 9pt; }
+.cmd-text { color: #2ecc71; font-family: monospace; font-size: 12pt; }
+.setting-tip { font-size: 10pt; color: #7f8c8d; font-style: italic; margin-top: 8pt; padding-top: 8pt; border-top: 1px dashed #ddd; }
+.recommended { background: #d5f4e6; border-radius: 4pt; padding: 6pt; margin-top: 8pt; font-size: 10pt; color: #1e8449; }
+.slide-num { position: absolute; bottom: 10pt; right: 20pt; color: #7f8c8d; font-size: 10pt; }
+.time-badge { position: absolute; bottom: 10pt; left: 20pt; background: rgba(0,0,0,0.7); color: white; padding: 3pt 10pt; border-radius: 10pt; font-size: 10pt; }
+@media print { .presenter-notes { display: block !important; page-break-before: always; padding: 20pt; border: 1px solid #ccc; margin-top: 20pt; font-size: 11pt; } .presenter-notes h3 { color: #1a5276; } .presenter-notes .script { background: #f8f9fa; padding: 10pt; border-left: 3px solid #27ae60; margin: 10pt 0; font-style: italic; } }
+</style></head><body>
+<div class="title-bar"><h1>Pengaturan Awal - Units, Grid, Snap</h1></div>
+<div class="content">
+<div class="setting-card">
+    <h2><span class="icon">📏</span> UNITS</h2>
+    <div class="setting-desc">Menentukan satuan ukuran drawing. Untuk teknik mesin gunakan <strong>Millimeters</strong>, untuk arsitektur bisa Meters.</div>
+    <div class="cmd-box">
+        <div class="cmd-label">Command:</div>
+        <div class="cmd-text">UNITS</div>
+    </div>
+    <div class="setting-desc">Pilih: Length Type = <strong>Decimal</strong>, Precision = <strong>0.00</strong></div>
+    <div class="recommended">
+        <strong>Mechanical:</strong> Millimeters, Precision 0.01<br>
+        <strong>Architecture:</strong> Meters, Precision 0.001
+    </div>
+</div>
+<div class="setting-card">
+    <h2><span class="icon">🔲</span> GRID</h2>
+    <div class="setting-desc">Menampilkan garis bantu berbentuk kotak di Drawing Area. Membantu orientasi dan estimasi jarak.</div>
+    <div class="cmd-box">
+        <div class="cmd-label">Shortcut:</div>
+        <div class="cmd-text">F7</div>
+    </div>
+    <div class="setting-desc">Tekan F7 untuk toggle ON/OFF. Atau klik icon Grid di Status Bar.</div>
+    <div class="setting-tip">Grid hanya visual aid, tidak tercetak saat print.</div>
+</div>
+<div class="setting-card">
+    <h2><span class="icon">🧲</span> SNAP</h2>
+    <div class="setting-desc">Membuat cursor "menempel" ke titik-titik grid. Memudahkan penggambaran presisi.</div>
+    <div class="cmd-box">
+        <div class="cmd-label">Shortcut:</div>
+        <div class="cmd-text">F9</div>
+    </div>
+    <div class="setting-desc">Tekan F9 untuk toggle ON/OFF. Snap jarak bisa diatur via command SNAP.</div>
+    <div class="setting-tip">Untuk gambar presisi, lebih baik gunakan koordinat daripada snap.</div>
+</div>
+<div class="setting-card">
+    <h2><span class="icon">📐</span> ORTHO</h2>
+    <div class="setting-desc">Membatasi garis hanya horizontal atau vertikal (90°). SANGAT berguna!</div>
+    <div class="cmd-box">
+        <div class="cmd-label">Shortcut:</div>
+        <div class="cmd-text">F8</div>
+    </div>
+    <div class="setting-desc">Tekan F8 untuk toggle. Saat ON, garis hanya bisa lurus horizontal/vertikal.</div>
+    <div class="recommended">
+        <strong>Tip:</strong> Aktifkan ORTHO saat gambar dinding, kotak, atau garis lurus!
+    </div>
+</div>
+</div>
+<div class="time-badge">10 menit</div>
+<div class="slide-num">15 / 62</div>
+
+<div class="presenter-notes" style="display:none;">
+<h3>CATATAN PRESENTER - Slide 15: Pengaturan Awal</h3>
+
+<p><strong>Durasi:</strong> 10 menit</p>
+
+<p><strong>4 Pengaturan Penting:</strong></p>
+<ul>
+    <li>UNITS - satuan ukuran (mm untuk mesin, m untuk arsitektur)</li>
+    <li>GRID (F7) - garis bantu visual</li>
+    <li>SNAP (F9) - cursor menempel ke grid</li>
+    <li>ORTHO (F8) - garis hanya 90° (SANGAT BERGUNA!)</li>
+</ul>
+
+<p><strong>DEMO LANGSUNG:</strong></p>
+<ol>
+    <li>Ketik UNITS, Enter - tunjukkan dialog setting</li>
+    <li>Tekan F7 beberapa kali - tunjukkan Grid on/off</li>
+    <li>Tekan F9 - tunjukkan Snap on/off</li>
+    <li>Tekan F8 - DEMO menggambar garis dengan ORTHO ON vs OFF</li>
+</ol>
+
+<p><strong>Script (Baca Langsung):</strong></p>
+<div class="script">
+"Sebelum mulai menggambar serius, kita perlu setting beberapa hal penting.
+
+[UNITS]
+Pertama, UNITS. Ini menentukan satuan ukuran gambar kalian.
+
+[Ketik UNITS, Enter, tunjukkan dialog]
+
+Untuk teman-teman Teknik Mesin, gunakan Millimeters dengan precision 0.01 - ini standar industri. Untuk arsitektur biasanya Meters.
+
+[Set ke Millimeters, OK]
+
+[GRID - F7]
+Kedua, GRID. Tekan F7.
+
+[Tekan F7 - Grid muncul]
+
+Lihat garis kotak-kotak ini? Ini namanya Grid - membantu kalian memperkirakan jarak dan posisi. Tekan F7 lagi untuk matikan.
+
+[Tekan F7 - Grid hilang]
+
+Grid hanya visual aid, tidak ikut tercetak.
+
+[SNAP - F9]
+Ketiga, SNAP. Tekan F9.
+
+Dengan Snap ON, cursor akan 'menempel' ke titik-titik Grid. Coba gerakkan mouse - lihat cursor loncat-loncat?
+
+[Demo gerak mouse dengan Snap ON]
+
+Untuk sekarang, matikan dulu Snap (F9) karena kita akan belajar koordinat presisi.
+
+[ORTHO - F8]
+Keempat, dan ini FAVORIT saya - ORTHO. Tekan F8.
+
+Sekarang coba gambar garis dengan L, Enter...
+
+[Demo gambar garis dengan ORTHO ON]
+
+Lihat! Garis HANYA bisa horizontal atau vertikal - tidak bisa miring. Ini SANGAT berguna untuk gambar dinding, kotak, atau apapun yang harus 90°.
+
+Tekan F8 untuk matikan, coba gambar lagi...
+
+[Demo dengan ORTHO OFF]
+
+Sekarang bisa miring. Tergantung kebutuhan.
+
+TIPS: Untuk mechanical engineering, sering aktifkan ORTHO karena banyak gambar yang harus presisi 90°."
+</div>
+
+<p><strong>Untuk Mechanical Engineering:</strong></p>
+<ul>
+    <li>UNITS = Millimeters (standar industri mesin)</li>
+    <li>ORTHO sangat penting untuk gambar komponen yang rectangular</li>
+    <li>Precision 0.01 untuk toleransi standar</li>
+</ul>
+
+<p><strong>Transisi:</strong></p>
+<div class="script">
+"Sekarang mari praktik mengkonfigurasi setting ini di komputer kalian..."
+</div>
+</div>
+</body></html>

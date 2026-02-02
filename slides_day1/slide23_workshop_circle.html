@@ -1,0 +1,142 @@
+<!DOCTYPE html><html><head><style>
+html { background: #ffffff; }
+body { width: 720pt; height: 405pt; margin: 0; padding: 0; font-family: Arial, sans-serif; display: flex; flex-direction: column; }
+.title-bar { background: linear-gradient(135deg, #27ae60, #2ecc71); padding: 12pt 30pt; position: relative; }
+h1 { color: #ffffff; font-size: 24pt; margin: 0; }
+.workshop-badge { position: absolute; top: 50%; right: 30pt; transform: translateY(-50%); background: #f39c12; color: white; padding: 5pt 15pt; border-radius: 15pt; font-size: 11pt; font-weight: bold; }
+.content { padding: 15pt 25pt; flex: 1; display: flex; gap: 20pt; }
+.exercises { flex: 1.2; }
+.visual { flex: 0.8; }
+h2 { color: #27ae60; font-size: 16pt; margin: 0 0 12pt 0; }
+.exercise { margin-bottom: 10pt; padding: 10pt; background: #f8f9fa; border-radius: 6pt; border-left: 3pt solid #3498db; }
+.ex-title { color: #1a5276; font-size: 12pt; font-weight: bold; margin-bottom: 5pt; }
+.ex-steps { font-size: 11pt; color: #1c2833; line-height: 1.5; }
+.cmd { background: #2c3e50; color: #2ecc71; font-family: monospace; padding: 2pt 6pt; border-radius: 3pt; font-size: 10pt; }
+.key { background: #7f8c8d; color: white; padding: 1pt 5pt; border-radius: 2pt; font-size: 9pt; }
+h3 { color: #1a5276; font-size: 13pt; margin: 0 0 10pt 0; }
+.shape-preview { background: #f8f9fa; border-radius: 8pt; padding: 15pt; margin-bottom: 10pt; }
+.shape-box { background: white; border: 2px solid #3498db; height: 100pt; display: flex; justify-content: center; align-items: center; margin-bottom: 8pt; }
+.shape-caption { text-align: center; font-size: 10pt; color: #7f8c8d; }
+.challenge { background: #d5f4e6; border-radius: 6pt; padding: 10pt; }
+.challenge h3 { color: #27ae60; }
+.slide-num { position: absolute; bottom: 10pt; right: 20pt; color: #7f8c8d; font-size: 10pt; }
+.time-badge { position: absolute; bottom: 10pt; left: 20pt; background: rgba(0,0,0,0.7); color: white; padding: 3pt 10pt; border-radius: 10pt; font-size: 10pt; }
+@media print { .presenter-notes { display: block !important; page-break-before: always; padding: 20pt; border: 1px solid #ccc; margin-top: 20pt; font-size: 11pt; } }
+</style></head><body>
+<div class="title-bar">
+    <h1>Latihan: Gambar Lingkaran</h1>
+    <span class="workshop-badge">WORKSHOP</span>
+</div>
+<div class="content">
+<div class="exercises">
+    <h2>Latihan CIRCLE:</h2>
+
+    <div class="exercise">
+        <div class="ex-title">Latihan 1: Circle dengan Radius</div>
+        <div class="ex-steps">
+            <span class="cmd">C</span> + <span class="key">Enter</span> → Klik untuk center → Ketik <span class="cmd">30</span> + <span class="key">Enter</span><br>
+            Hasil: Lingkaran radius 30mm
+        </div>
+    </div>
+
+    <div class="exercise">
+        <div class="ex-title">Latihan 2: Circle dengan Diameter</div>
+        <div class="ex-steps">
+            <span class="cmd">C</span> + <span class="key">Enter</span> → Klik center → Ketik <span class="cmd">D</span> + <span class="key">Enter</span> → Ketik <span class="cmd">50</span><br>
+            Hasil: Lingkaran diameter 50mm (radius 25mm)
+        </div>
+    </div>
+
+    <div class="exercise">
+        <div class="ex-title">Latihan 3: Circle dengan Klik (Visual)</div>
+        <div class="ex-steps">
+            <span class="cmd">C</span> + <span class="key">Enter</span> → Klik center → Geser mouse → Klik untuk radius<br>
+            Hasil: Lingkaran dengan radius visual
+        </div>
+    </div>
+
+    <div class="exercise">
+        <div class="ex-title">Latihan 4: Concentric Circles (Lingkaran Sepusat)</div>
+        <div class="ex-steps">
+            Buat 3 lingkaran dengan CENTER SAMA, tapi radius berbeda:<br>
+            → Radius 20, 40, dan 60<br>
+            (Tip: Klik di titik yang sama untuk semua center)
+        </div>
+    </div>
+
+    <div class="exercise">
+        <div class="ex-title">Latihan 5: Flange Bolt Pattern (Mechanical)</div>
+        <div class="ex-steps">
+            Buat 1 lingkaran besar (radius 80) sebagai flange<br>
+            Buat 1 lingkaran kecil (radius 10) di tepi sebagai bolt hole<br>
+            (Nanti kita pelajari ARRAY untuk menyalin sekeliling)
+        </div>
+    </div>
+</div>
+<div class="visual">
+    <div class="shape-preview">
+        <h3>Hasil Latihan 4:</h3>
+        <div class="shape-box">
+            <svg width="160" height="90" style="stroke: #3498db; stroke-width: 2; fill: none;">
+                <circle cx="80" cy="45" r="15"/>
+                <circle cx="80" cy="45" r="30"/>
+                <circle cx="80" cy="45" r="42"/>
+            </svg>
+        </div>
+        <div class="shape-caption">Concentric Circles (Sepusat)</div>
+    </div>
+
+    <div class="challenge">
+        <h3>Tantangan Mechanical:</h3>
+        <p style="font-size: 10pt; color: #1e8449;">
+            Gambar shaft cross-section:<br>
+            • Circle diameter 40 (shaft)<br>
+            • Circle diameter 60 (bearing seat)<br>
+            • Circle diameter 80 (shoulder)<br>
+            Semua sepusat!
+        </p>
+    </div>
+</div>
+</div>
+<div class="time-badge">7 menit</div>
+<div class="slide-num">23 / 62</div>
+
+<div class="presenter-notes" style="display:none;">
+<h3>CATATAN PRESENTER - Slide 23: Workshop CIRCLE</h3>
+
+<p><strong>Durasi:</strong> 7 menit</p>
+
+<p><strong>Script:</strong></p>
+<div class="script">
+"Praktik CIRCLE. Ada 5 latihan.
+
+[LATIHAN 1-3]
+Latihan 1 sampai 3 adalah latihan dasar. Coba buat lingkaran dengan radius angka, dengan diameter, dan dengan klik visual.
+
+[Berikan 2 menit]
+
+[LATIHAN 4]
+Latihan 4: Concentric circles - lingkaran sepusat. Kuncinya adalah KLIK DI TITIK YANG SAMA untuk center semua lingkaran.
+
+C Enter, klik di titik tertentu, ketik 20 Enter.
+C Enter, klik DI TITIK YANG SAMA, ketik 40 Enter.
+C Enter, klik DI TITIK YANG SAMA lagi, ketik 60 Enter.
+
+[Demo di layar]
+
+Ini bentuk yang sering ditemui di mechanical engineering - shaft dengan berbagai diameter.
+
+[LATIHAN 5]
+Latihan 5 adalah preview konsep flange. Buat lingkaran besar untuk flange, dan lingkaran kecil untuk bolt hole.
+
+[Berikan 2-3 menit]
+
+Ada pertanyaan?"
+</div>
+
+<p><strong>Transisi:</strong></p>
+<div class="script">
+"Bagus! Sekarang kita lanjut ke RECTANGLE - persegi panjang..."
+</div>
+</div>
+</body></html>

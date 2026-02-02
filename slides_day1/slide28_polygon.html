@@ -1,0 +1,164 @@
+<!DOCTYPE html><html><head><style>
+html { background: #ffffff; }
+body { width: 720pt; height: 405pt; margin: 0; padding: 0; font-family: Arial, sans-serif; display: flex; flex-direction: column; }
+.title-bar { background: linear-gradient(135deg, #1a5276, #2980b9); padding: 12pt 30pt; }
+h1 { color: #ffffff; font-size: 26pt; margin: 0; }
+.content { padding: 15pt 25pt; flex: 1; display: flex; gap: 20pt; }
+.main { flex: 1.2; }
+.sidebar { flex: 0.8; }
+h2 { color: #1a5276; font-size: 15pt; margin: 0 0 10pt 0; }
+.cmd-box { background: #1c2833; border-radius: 6pt; padding: 12pt; margin-bottom: 10pt; }
+.cmd-main { color: #2ecc71; font-family: monospace; font-size: 18pt; font-weight: bold; }
+.cmd-alias { color: #f39c12; font-size: 12pt; margin-top: 5pt; }
+.steps { background: #f8f9fa; border-radius: 6pt; padding: 12pt; }
+.step { display: flex; align-items: flex-start; margin-bottom: 6pt; }
+.step-num { background: #3498db; color: white; width: 18pt; height: 18pt; border-radius: 50%; display: flex; justify-content: center; align-items: center; font-size: 10pt; margin-right: 8pt; flex-shrink: 0; }
+.step-text { font-size: 11pt; color: #1c2833; line-height: 1.4; }
+.options { margin-top: 10pt; }
+.option-card { background: #ecf0f1; border-radius: 5pt; padding: 8pt; margin-bottom: 6pt; }
+.option-title { color: #8e44ad; font-size: 11pt; font-weight: bold; margin-bottom: 3pt; }
+.option-desc { font-size: 10pt; color: #1c2833; }
+.example-box { background: #d5f4e6; border-radius: 6pt; padding: 10pt; }
+.example-box h3 { color: #27ae60; font-size: 12pt; margin: 0 0 8pt 0; }
+.mech-examples { display: flex; gap: 8pt; flex-wrap: wrap; }
+.mech-item { background: white; border: 1px solid #27ae60; border-radius: 4pt; padding: 5pt 10pt; font-size: 10pt; color: #1e8449; }
+.polygon-preview { display: flex; gap: 10pt; justify-content: center; margin-bottom: 10pt; }
+.poly-item { text-align: center; }
+.poly-shape { background: #f8f9fa; border-radius: 4pt; padding: 8pt; margin-bottom: 3pt; }
+.poly-label { font-size: 9pt; color: #7f8c8d; }
+.slide-num { position: absolute; bottom: 10pt; right: 20pt; color: #7f8c8d; font-size: 10pt; }
+.time-badge { position: absolute; bottom: 10pt; left: 20pt; background: rgba(0,0,0,0.7); color: white; padding: 3pt 10pt; border-radius: 10pt; font-size: 10pt; }
+@media print { .presenter-notes { display: block !important; page-break-before: always; padding: 20pt; border: 1px solid #ccc; margin-top: 20pt; font-size: 11pt; } }
+</style></head><body>
+<div class="title-bar"><h1>POLYGON - Segi Banyak Beraturan</h1></div>
+<div class="content">
+<div class="main">
+    <div class="cmd-box">
+        <div class="cmd-main">POLYGON</div>
+        <div class="cmd-alias">Shortcut: POL</div>
+    </div>
+
+    <h2>Cara Menggunakan:</h2>
+    <div class="steps">
+        <div class="step"><span class="step-num">1</span><span class="step-text">Ketik <strong>POL</strong> + Enter</span></div>
+        <div class="step"><span class="step-num">2</span><span class="step-text">Masukkan <strong>jumlah sisi</strong> (3-1024)</span></div>
+        <div class="step"><span class="step-num">3</span><span class="step-text">Klik <strong>titik pusat</strong> polygon</span></div>
+        <div class="step"><span class="step-num">4</span><span class="step-text">Pilih <strong>Inscribed (I)</strong> atau <strong>Circumscribed (C)</strong></span></div>
+        <div class="step"><span class="step-num">5</span><span class="step-text">Ketik <strong>radius</strong> atau klik untuk ukuran</span></div>
+    </div>
+
+    <div class="options">
+        <h2>Inscribed vs Circumscribed:</h2>
+        <div class="option-card">
+            <div class="option-title">Inscribed (I) - Dalam Lingkaran</div>
+            <div class="option-desc">Sudut polygon menyentuh lingkaran. Radius = jarak pusat ke sudut.</div>
+        </div>
+        <div class="option-card">
+            <div class="option-title">Circumscribed (C) - Luar Lingkaran</div>
+            <div class="option-desc">Sisi polygon menyentuh lingkaran. Radius = jarak pusat ke sisi.</div>
+        </div>
+    </div>
+</div>
+<div class="sidebar">
+    <h2>Contoh Polygon:</h2>
+    <div class="polygon-preview">
+        <div class="poly-item">
+            <div class="poly-shape">
+                <svg width="40" height="40"><polygon points="20,5 35,35 5,35" style="fill:none;stroke:#3498db;stroke-width:2"/></svg>
+            </div>
+            <div class="poly-label">3 sisi</div>
+        </div>
+        <div class="poly-item">
+            <div class="poly-shape">
+                <svg width="40" height="40"><polygon points="20,5 35,20 20,35 5,20" style="fill:none;stroke:#3498db;stroke-width:2"/></svg>
+            </div>
+            <div class="poly-label">4 sisi</div>
+        </div>
+        <div class="poly-item">
+            <div class="poly-shape">
+                <svg width="40" height="40"><polygon points="20,3 37,15 32,35 8,35 3,15" style="fill:none;stroke:#3498db;stroke-width:2"/></svg>
+            </div>
+            <div class="poly-label">5 sisi</div>
+        </div>
+        <div class="poly-item">
+            <div class="poly-shape">
+                <svg width="40" height="40"><polygon points="20,3 35,10 35,30 20,37 5,30 5,10" style="fill:none;stroke:#27ae60;stroke-width:2"/></svg>
+            </div>
+            <div class="poly-label">6 sisi ★</div>
+        </div>
+    </div>
+
+    <div class="example-box">
+        <h3>Mechanical Engineering:</h3>
+        <div class="mech-examples">
+            <span class="mech-item">Hex Bolt Head</span>
+            <span class="mech-item">Hex Nut</span>
+            <span class="mech-item">Allen Key</span>
+            <span class="mech-item">Square Nut</span>
+        </div>
+        <p style="font-size: 10pt; color: #1e8449; margin-top: 8pt;">
+            <strong>Hex (6 sisi)</strong> paling umum untuk baut dan mur standar!
+        </p>
+    </div>
+</div>
+</div>
+<div class="time-badge">8 menit</div>
+<div class="slide-num">28 / 62</div>
+
+<div class="presenter-notes" style="display:none;">
+<h3>CATATAN PRESENTER - Slide 28: POLYGON</h3>
+
+<p><strong>Durasi:</strong> 8 menit</p>
+
+<p><strong>DEMO LANGSUNG:</strong></p>
+<ol>
+    <li>Demo hexagon (6 sisi): POL Enter, 6, klik center, I (inscribed), ketik radius</li>
+    <li>Demo pentagon (5 sisi): POL Enter, 5, klik center, C (circumscribed), ketik radius</li>
+    <li>Tunjukkan perbedaan Inscribed vs Circumscribed dengan gambar lingkaran di atasnya</li>
+</ol>
+
+<p><strong>Script (Baca Langsung):</strong></p>
+<div class="script">
+"POLYGON - untuk segi banyak beraturan. Shortcut POL.
+
+[Demo di layar]
+
+Yang PALING SERING kalian pakai di mechanical engineering adalah HEXAGON - segi enam. Ini bentuk standar untuk bolt head dan nut.
+
+POL Enter...
+Jumlah sisi: 6 Enter...
+Klik untuk center...
+Inscribed atau Circumscribed? Untuk sekarang pilih I untuk Inscribed...
+Ketik radius, misalnya 20 Enter...
+
+[Demo hexagon]
+
+Jadi! Hexagon sempurna.
+
+[Jelaskan Inscribed vs Circumscribed]
+
+Apa bedanya Inscribed dan Circumscribed?
+- INSCRIBED = sudut polygon menyentuh lingkaran. Radius adalah jarak dari pusat ke SUDUT.
+- CIRCUMSCRIBED = sisi polygon menyentuh lingkaran. Radius adalah jarak dari pusat ke SISI.
+
+[Demo dengan gambar lingkaran di atas polygon]
+
+Lihat, dengan lingkaran radius sama:
+- Inscribed: sudut polygon tepat di lingkaran
+- Circumscribed: sisi polygon tepat di lingkaran, polygon jadi lebih besar
+
+Untuk mechanical engineering, saat menggambar bolt head, biasanya pakai ukuran ACROSS FLATS (jarak antar sisi) - ini cocok dengan Circumscribed."
+</div>
+
+<p><strong>Untuk Mechanical Engineering:</strong></p>
+<ul>
+    <li>Hex bolt: ukuran biasanya "across flats" (AF) → pakai Circumscribed</li>
+    <li>Ukuran bolt standard: M6=10mm AF, M8=13mm AF, M10=17mm AF, M12=19mm AF</li>
+</ul>
+
+<p><strong>Transisi:</strong></p>
+<div class="script">
+"Sekarang praktik POLYGON..."
+</div>
+</div>
+</body></html>

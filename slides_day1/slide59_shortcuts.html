@@ -1,0 +1,150 @@
+<!DOCTYPE html><html><head><style>
+html { background: #ffffff; }
+body { width: 720pt; height: 405pt; margin: 0; padding: 0; font-family: Arial, sans-serif; display: flex; flex-direction: column; }
+.title-bar { background: linear-gradient(135deg, #2c3e50, #34495e); padding: 12pt 30pt; }
+h1 { color: #ffffff; font-size: 26pt; margin: 0; }
+.content { padding: 15pt 25pt; flex: 1; display: flex; gap: 15pt; }
+.column { flex: 1; }
+h2 { color: #2c3e50; font-size: 14pt; margin: 0 0 10pt 0; border-bottom: 2pt solid #3498db; padding-bottom: 5pt; }
+.shortcut-table { width: 100%; font-size: 10pt; border-collapse: collapse; }
+.shortcut-table th { background: #3498db; color: white; padding: 6pt; text-align: left; }
+.shortcut-table td { padding: 5pt 6pt; border-bottom: 1px solid #ecf0f1; }
+.shortcut-table tr:nth-child(even) { background: #f8f9fa; }
+.key { background: #1c2833; color: #2ecc71; font-family: monospace; padding: 2pt 6pt; border-radius: 3pt; font-weight: bold; }
+.func-key { background: #e74c3c; color: white; font-family: monospace; padding: 2pt 6pt; border-radius: 3pt; font-weight: bold; }
+.print-tip { background: #d5f4e6; border-radius: 6pt; padding: 10pt; margin-top: 10pt; text-align: center; }
+.print-tip-text { font-size: 11pt; color: #27ae60; }
+.slide-num { position: absolute; bottom: 10pt; right: 20pt; color: #7f8c8d; font-size: 10pt; }
+.time-badge { position: absolute; bottom: 10pt; left: 20pt; background: rgba(0,0,0,0.7); color: white; padding: 3pt 10pt; border-radius: 10pt; font-size: 10pt; }
+@media print { .presenter-notes { display: block !important; page-break-before: always; padding: 20pt; border: 1px solid #ccc; margin-top: 20pt; font-size: 11pt; } }
+</style></head><body>
+<div class="title-bar"><h1>Cheat Sheet: Shortcut AutoCAD</h1></div>
+<div class="content">
+<div class="column">
+    <h2>Perintah Draw</h2>
+    <table class="shortcut-table">
+        <tr><th>Shortcut</th><th>Perintah</th></tr>
+        <tr><td><span class="key">L</span></td><td>LINE</td></tr>
+        <tr><td><span class="key">C</span></td><td>CIRCLE</td></tr>
+        <tr><td><span class="key">REC</span></td><td>RECTANGLE</td></tr>
+        <tr><td><span class="key">A</span></td><td>ARC</td></tr>
+        <tr><td><span class="key">POL</span></td><td>POLYGON</td></tr>
+        <tr><td><span class="key">PL</span></td><td>POLYLINE</td></tr>
+    </table>
+
+    <h2 style="margin-top: 12pt;">Perintah Modify</h2>
+    <table class="shortcut-table">
+        <tr><th>Shortcut</th><th>Perintah</th></tr>
+        <tr><td><span class="key">M</span></td><td>MOVE</td></tr>
+        <tr><td><span class="key">CO</span></td><td>COPY</td></tr>
+        <tr><td><span class="key">RO</span></td><td>ROTATE</td></tr>
+        <tr><td><span class="key">MI</span></td><td>MIRROR</td></tr>
+        <tr><td><span class="key">O</span></td><td>OFFSET</td></tr>
+        <tr><td><span class="key">TR</span></td><td>TRIM</td></tr>
+        <tr><td><span class="key">EX</span></td><td>EXTEND</td></tr>
+        <tr><td><span class="key">F</span></td><td>FILLET</td></tr>
+        <tr><td><span class="key">CHA</span></td><td>CHAMFER</td></tr>
+        <tr><td><span class="key">E</span></td><td>ERASE</td></tr>
+    </table>
+</div>
+<div class="column">
+    <h2>Function Keys</h2>
+    <table class="shortcut-table">
+        <tr><th>Key</th><th>Fungsi</th></tr>
+        <tr><td><span class="func-key">F1</span></td><td>Help</td></tr>
+        <tr><td><span class="func-key">F2</span></td><td>Text Window</td></tr>
+        <tr><td><span class="func-key">F3</span></td><td>OSNAP On/Off</td></tr>
+        <tr><td><span class="func-key">F7</span></td><td>Grid On/Off</td></tr>
+        <tr><td><span class="func-key">F8</span></td><td>Ortho On/Off</td></tr>
+        <tr><td><span class="func-key">F9</span></td><td>Snap On/Off</td></tr>
+    </table>
+
+    <h2 style="margin-top: 12pt;">Sistem Koordinat</h2>
+    <table class="shortcut-table">
+        <tr><th>Format</th><th>Contoh</th></tr>
+        <tr><td>Absolut</td><td><span class="key">100,50</span></td></tr>
+        <tr><td>Relatif</td><td><span class="key">@100,50</span></td></tr>
+        <tr><td>Polar</td><td><span class="key">@100&lt;45</span></td></tr>
+    </table>
+
+    <h2 style="margin-top: 12pt;">Keyboard Umum</h2>
+    <table class="shortcut-table">
+        <tr><td><span class="key">Ctrl+Z</span></td><td>Undo</td></tr>
+        <tr><td><span class="key">Ctrl+Y</span></td><td>Redo</td></tr>
+        <tr><td><span class="key">Ctrl+S</span></td><td>Save</td></tr>
+        <tr><td><span class="key">Esc</span></td><td>Cancel</td></tr>
+        <tr><td><span class="key">Enter</span></td><td>Confirm / Repeat</td></tr>
+    </table>
+</div>
+</div>
+<div class="print-tip">
+    <div class="print-tip-text">💡 Print slide ini sebagai referensi cepat!</div>
+</div>
+<div class="time-badge">10 menit</div>
+<div class="slide-num">59 / 62</div>
+
+<div class="presenter-notes" style="display:none;">
+<h3>CATATAN PRESENTER - Slide 59: Cheat Sheet Shortcut</h3>
+
+<p><strong>Durasi:</strong> 10 menit</p>
+
+<p><strong>Script (Baca Langsung):</strong></p>
+<div class="script">
+"Ini adalah CHEAT SHEET - halaman yang bisa kalian print dan simpan di meja!
+
+[REVIEW SHORTCUT]
+Mari kita review semua shortcut yang sudah dipelajari hari ini.
+
+DRAW COMMANDS:
+- L untuk LINE - paling sering dipakai
+- C untuk CIRCLE
+- REC untuk RECTANGLE
+- A untuk ARC
+- POL untuk POLYGON
+- PL untuk POLYLINE
+
+MODIFY COMMANDS:
+- M untuk MOVE
+- CO untuk COPY
+- RO untuk ROTATE
+- MI untuk MIRROR
+- O untuk OFFSET - perintah favorit!
+- TR untuk TRIM
+- EX untuk EXTEND
+- F untuk FILLET
+- CHA untuk CHAMFER
+- E untuk ERASE
+
+FUNCTION KEYS yang penting:
+- F3 - toggle OSNAP on/off (SANGAT PENTING!)
+- F8 - toggle ORTHO (untuk garis horizontal/vertikal lurus)
+
+KOORDINAT:
+- 100,50 - absolut dari origin
+- @100,50 - relatif dari titik terakhir
+- @100<45 - polar: 100 unit sudut 45 derajat
+
+KEYBOARD UNIVERSAL:
+- Ctrl+Z - UNDO! Kalau salah, langsung Ctrl+Z
+- Esc - cancel perintah yang sedang jalan
+- Enter - confirm dan repeat perintah terakhir
+
+[TIPS]
+Semakin sering pakai shortcut, semakin cepat kerja kalian!
+
+Saran: print slide ini dan tempelkan di sebelah monitor. Dalam seminggu, kalian akan hafal semua!"
+</div>
+
+<p><strong>Tips untuk Trainer:</strong></p>
+<ul>
+    <li>Tunjukkan bahwa slide ini bisa di-print</li>
+    <li>Tekankan F3 (OSNAP) adalah yang paling penting</li>
+    <li>Ingatkan Ctrl+Z untuk recovery dari kesalahan</li>
+</ul>
+
+<p><strong>Transisi:</strong></p>
+<div class="script">
+"Sekarang ringkasan apa yang sudah kita pelajari hari ini..."
+</div>
+</div>
+</body></html>

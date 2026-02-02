@@ -1,0 +1,72 @@
+<!DOCTYPE html><html><head><style>
+html { background: #ffffff; }
+body {  width: 720pt; height: 405pt;   font-family: Arial, sans-serif; display: flex; flex-direction: column;  padding: 36pt; margin: 0; box-sizing: border-box; }
+.title-bar { background: #1A5276; padding: 8pt 20pt; }
+h1 { color: #ffffff; font-size: 22pt; margin: 0; }
+.content { padding: 10pt 20pt; flex: 1; display: flex; gap: 10pt; }
+.main { flex: 1.2; }
+.sidebar { flex: 0.8; }
+h2 { color: #1a5276; font-size: 15pt; margin: 0 0 5pt 0; }
+.format-box { background: #1c2833; border-radius: 6pt; padding: 10pt; text-align: center; margin- }
+.format-text { color: #2ecc71; font-family: monospace; font-size: 28pt; font-weight: bold; }
+.format-desc { color: #7f8c8d; font-size: 10pt; margin- }
+.example-table { width: 100%; border-collapse: collapse; font-size: 10pt; }
+.example-table th { background: #3498db; color: white; padding: 8pt; text-align: left; }
+.example-table td { padding: 8pt; border-bottom: 1px solid #ecf0f1; }
+.example-table td:first-child { font-family: monospace; color: #2980b9; font-weight: bold; }
+.when-box { background: #f8f9fa; border-radius: 6pt; padding: 8pt; margin- }
+.when-title { color: #27ae60; font-size: 10pt; font-weight: bold; margin- }
+.when-item { font-size: 10pt; color: #1c2833; margin- padding- position: relative; }
+.when-item:before { content: "✓";  left: 0; color: #27ae60; }
+.limit-box { background: #fadbd8; border-radius: 6pt; padding: 10pt; }
+.limit-title { color: #c0392b; font-size: 10pt; font-weight: bold; margin- }
+.limit-text { font-size: 10pt; color: #922b21; }
+.slide-num {    color: #7f8c8d; font-size: 10pt; }
+.time-badge {    background: rgba(0,0,0,0.7); color: white; padding: 3pt 10pt; border-radius: 10pt; font-size: 10pt; }
+@media print { .presenter-notes { display: block !important; page-break-before: always; padding: 20pt; border: 1px solid #ccc; margin- font-size: 10pt; } }
+</style></head><body style="; overflow: hidden;">
+<div class="title-bar"><h1>Koordinat Absolut (X,Y)</h1></div>
+<div class="content">
+<div class="main">
+    <div class="format-box">
+        <div class="format-text"><p>X,Y</p></div>
+        <div class="format-desc"><p>Koordinat dari Origin (0,0)</p></div>
+    </div>
+
+    <h2>Contoh Penggunaan:</h2>
+    <table class="example-table">
+        <tbody><tr><th>Input</th><th>Artinya</th></tr>
+        <tr><td>0,0</td><td>Titik origin (pusat koordinat)</td></tr>
+        <tr><td>100,0</td><td>100 unit ke kanan origin, tinggi 0</td></tr>
+        <tr><td>100,50</td><td>100 unit ke kanan, 50 unit ke atas dari origin</td></tr>
+        <tr><td>0,100</td><td>Tepat di atas origin, tinggi 100</td></tr>
+        <tr><td>-50,50</td><td>50 ke KIRI origin, 50 ke atas</td></tr>
+    </tbody></table>
+
+    <h2 style="margin-top: 12pt;">Contoh: Gambar Rectangle dari Origin</h2>
+    <div style="font-size: 11pt; color: #1c2833; background: #f8f9fa; padding: 10pt; border-radius: 6pt;">
+        <strong>L</strong><p>→</p><strong>0,0</strong><p>→</p><strong>100,0</strong><p>→</p><strong>100,50</strong><p>→</p><strong>0,50</strong><p>→</p><strong>C</strong><br>
+        <span style="color: #7f8c8d;">Hasil: Rectangle 100x50 dengan corner di origin</span>
+    </div>
+</div>
+<div class="sidebar">
+    <div class="when-box">
+        <div class="when-title"><p>Kapan Pakai Absolut?</p></div>
+        <div class="when-item"><p>Menentukan posisi awal gambar</p></div>
+        <div class="when-item"><p>Gambar yang harus di lokasi tertentu</p></div>
+        <div class="when-item"><p>Survey/site plan dengan koordinat real</p></div>
+        <div class="when-item"><p>Menghubungkan ke gambar lain</p></div>
+    </div>
+
+    <div class="limit-box">
+        <div class="limit-title"><p>Keterbatasan:</p></div>
+        <div class="limit-text"><p>Untuk gambar kompleks, harus menghitung posisi setiap titik dari origin. Merepotkan!</p><br><br><p>Lebih praktis: Pakai</p><strong>RELATIF (@X,Y)</strong><p>untuk gambar berdasarkan UKURAN.</p></div>
+    </div>
+</div>
+</div>
+
+
+
+
+
+</body></html>

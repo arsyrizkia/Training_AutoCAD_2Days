@@ -1,0 +1,175 @@
+<!DOCTYPE html><html><head><style>
+html { background: #ffffff; }
+body { width: 720pt; height: 405pt; margin: 0; padding: 0; font-family: Arial, sans-serif; display: flex; flex-direction: column; }
+.title-bar { background: linear-gradient(135deg, #e67e22, #f39c12); padding: 12pt 30pt; position: relative; }
+h1 { color: #ffffff; font-size: 24pt; margin: 0; }
+.project-badge { position: absolute; top: 50%; right: 30pt; transform: translateY(-50%); background: #c0392b; color: white; padding: 5pt 15pt; border-radius: 15pt; font-size: 11pt; font-weight: bold; }
+.content { padding: 15pt 25pt; flex: 1; display: flex; gap: 20pt; }
+.instructions { flex: 1.2; }
+.visual { flex: 0.8; }
+h2 { color: #d35400; font-size: 16pt; margin: 0 0 12pt 0; }
+.step-card { margin-bottom: 10pt; padding: 10pt; background: #fef5e7; border-radius: 6pt; border-left: 3pt solid #e67e22; }
+.step-title { color: #d35400; font-size: 12pt; font-weight: bold; margin-bottom: 5pt; }
+.step-content { font-size: 11pt; color: #1c2833; line-height: 1.5; }
+.coord { background: #2c3e50; color: #2ecc71; font-family: monospace; padding: 2pt 6pt; border-radius: 3pt; font-size: 10pt; }
+h3 { color: #1a5276; font-size: 13pt; margin: 0 0 10pt 0; }
+.preview-box { background: #f8f9fa; border-radius: 8pt; padding: 15pt; }
+.preview-image { background: white; border: 2px solid #e67e22; height: 150pt; display: flex; justify-content: center; align-items: center; margin-bottom: 8pt; }
+.preview-caption { text-align: center; font-size: 10pt; color: #7f8c8d; }
+.specs-box { background: #fff3cd; border-radius: 6pt; padding: 10pt; margin-top: 10pt; }
+.specs-title { color: #d68910; font-size: 11pt; font-weight: bold; margin-bottom: 5pt; }
+.specs-text { font-size: 10pt; color: #856404; line-height: 1.5; }
+.slide-num { position: absolute; bottom: 10pt; right: 20pt; color: #7f8c8d; font-size: 10pt; }
+.time-badge { position: absolute; bottom: 10pt; left: 20pt; background: rgba(0,0,0,0.7); color: white; padding: 3pt 10pt; border-radius: 10pt; font-size: 10pt; }
+@media print { .presenter-notes { display: block !important; page-break-before: always; padding: 20pt; border: 1px solid #ccc; margin-top: 20pt; font-size: 11pt; } }
+</style></head><body>
+<div class="title-bar">
+    <h1>Final Project: Denah Ruang (Part 1)</h1>
+    <span class="project-badge">FINAL PROJECT</span>
+</div>
+<div class="content">
+<div class="instructions">
+    <h2>Step 1: Gambar Outline Ruangan</h2>
+
+    <div class="step-card">
+        <div class="step-title">1.1 Gambar Rectangle Luar (4m x 5m)</div>
+        <div class="step-content">
+            REC → klik → <span class="coord">@4000,5000</span> → Enter<br>
+            <em>Ruangan 4 meter x 5 meter (dalam mm)</em>
+        </div>
+    </div>
+
+    <div class="step-card">
+        <div class="step-title">1.2 OFFSET untuk Ketebalan Dinding (150mm)</div>
+        <div class="step-content">
+            O → <span class="coord">150</span> → Enter → klik rectangle → klik di dalam<br>
+            <em>Dinding dengan ketebalan 15cm</em>
+        </div>
+    </div>
+
+    <div class="step-card">
+        <div class="step-title">1.3 Buat Garis untuk Posisi Pintu</div>
+        <div class="step-content">
+            L → klik di dinding bawah → <span class="coord">@0,150</span> → Enter<br>
+            Ulangi 800mm dari corner (lebar pintu 80cm)<br>
+            <em>Marking untuk pintu</em>
+        </div>
+    </div>
+
+    <div class="step-card">
+        <div class="step-title">1.4 TRIM untuk Lubang Pintu</div>
+        <div class="step-content">
+            TR → Enter → klik 2 segmen dinding di antara marking<br>
+            <em>Lubang pintu 80cm terbentuk!</em>
+        </div>
+    </div>
+</div>
+<div class="visual">
+    <div class="preview-box">
+        <h3>Target Step 1:</h3>
+        <div class="preview-image">
+            <svg width="160" height="140" style="fill: none; stroke-width: 2; font-family: Arial;">
+                <!-- Outer wall -->
+                <rect x="20" y="10" width="120" height="120" stroke="#e67e22"/>
+                <!-- Inner wall -->
+                <rect x="30" y="20" width="100" height="100" stroke="#3498db"/>
+                <!-- Door opening -->
+                <line x1="50" y1="120" x2="50" y2="130" stroke="#e74c3c" stroke-dasharray="2,2"/>
+                <line x1="90" y1="120" x2="90" y2="130" stroke="#e74c3c" stroke-dasharray="2,2"/>
+                <!-- Dimensions -->
+                <text x="60" y="145" fill="#7f8c8d" font-size="7pt">4000mm</text>
+                <text x="145" y="75" fill="#7f8c8d" font-size="7pt" transform="rotate(90,145,75)">5000mm</text>
+            </svg>
+        </div>
+        <div class="preview-caption">Outline ruang dengan lubang pintu</div>
+    </div>
+
+    <div class="specs-box">
+        <div class="specs-title">Spesifikasi:</div>
+        <div class="specs-text">
+            • Ruangan: 4000 x 5000 mm<br>
+            • Tebal dinding: 150mm<br>
+            • Lebar pintu: 800mm<br>
+            • Posisi pintu: tengah dinding bawah
+        </div>
+    </div>
+</div>
+</div>
+<div class="time-badge">15 menit</div>
+<div class="slide-num">56 / 62</div>
+
+<div class="presenter-notes" style="display:none;">
+<h3>CATATAN PRESENTER - Slide 56: Final Project Part 1</h3>
+
+<p><strong>Durasi:</strong> 15 menit</p>
+
+<p><strong>DEMO LANGSUNG - STEP BY STEP:</strong></p>
+<ol>
+    <li>REC command untuk outer boundary</li>
+    <li>OFFSET 150 untuk ketebalan dinding</li>
+    <li>LINE untuk marking pintu</li>
+    <li>TRIM untuk lubang pintu</li>
+</ol>
+
+<p><strong>Script (Baca Langsung):</strong></p>
+<div class="script">
+"Final Project! Kita akan membuat denah ruang sederhana menggunakan SEMUA perintah yang sudah dipelajari hari ini.
+
+Ruangan ini adalah ruang kantor kecil: 4m x 5m.
+
+[STEP 1.1 - RECTANGLE]
+Pertama, gambar outline ruangan.
+REC Enter, klik sembarang, ketik @4000,5000 Enter.
+
+[Demo]
+
+Rectangle 4000x5000mm = 4m x 5m. Ingat, kita gambar 1:1!
+
+[STEP 1.2 - OFFSET]
+Sekarang buat ketebalan dinding 150mm (15cm).
+O Enter, 150 Enter, klik rectangle, klik di DALAM...
+
+[Demo]
+
+Dinding dengan ketebalan 15cm!
+
+[STEP 1.3 - MARKING PINTU]
+Kita butuh pintu. Pintu standar lebar 80cm = 800mm.
+Gambar garis vertikal sebagai marking di dinding bawah.
+
+L Enter, pakai OSNAP untuk snap ke garis dinding bawah...
+Gambar garis pendek ke atas @0,150...
+Enter untuk selesai.
+
+Sekarang COPY garis ini 800mm ke kanan untuk marking sisi lain pintu.
+CO Enter, pilih garis, Enter, klik, @800,0 Enter, Enter.
+
+[Demo]
+
+[STEP 1.4 - TRIM]
+Sekarang potong dinding untuk lubang pintu.
+TR Enter, Enter...
+Klik dua segmen dinding horizontal yang ada di antara marking...
+
+[Demo]
+
+Lubang pintu terbentuk!
+
+[Berikan waktu 8-10 menit untuk peserta mengikuti]
+
+Siapa yang sudah sampai lubang pintu? Angkat tangan!"
+</div>
+
+<p><strong>Tips untuk Trainer:</strong></p>
+<ul>
+    <li>Jalan-jalan cek progress peserta</li>
+    <li>Bantu yang kesulitan dengan OSNAP</li>
+    <li>Pastikan semua bisa lanjut sebelum ke Part 2</li>
+</ul>
+
+<p><strong>Transisi:</strong></p>
+<div class="script">
+"Sekarang Part 2 - menambahkan simbol pintu dan jendela..."
+</div>
+</div>
+</body></html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html><html><head><style>
+
+html { background: #ffffff; }
+body {  width: 720pt; height: 405pt;   font-family: Arial, sans-serif; display: flex; flex-direction: column;  padding: 36pt; margin: 0; box-sizing: border-box; }
+.title-bar { background: #1A5276; padding: 8pt 20pt; }
+h1 { color: #ffffff; font-size: 22pt; margin: 0; }
+.content { padding: 8pt 25pt; flex: 1; display: flex; gap: 8pt; }
+.main { flex: 1.2; }
+.snaps { flex: 0.8; }
+h2 { color: #1a5276; font-size: 10pt; margin: 0 0 8pt 0; }
+.cmd-box { background: #1c2833; border-radius: 6pt; padding: 10pt; margin- }
+.cmd-main { color: #2ecc71; font-family: monospace; font-size: 10pt; font-weight: bold; }
+.cmd-alias { color: #f39c12; font-size: 10pt; margin- }
+.description { font-size: 10pt; color: #1c2833; line-height: 1.2; margin- }
+.snap-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 6pt; }
+.snap-card { background: #f8f9fa; border-radius: 5pt; padding: 8pt; border- }
+.snap-name { color: #2980b9; font-size: 10pt; font-weight: bold; }
+.snap-desc { font-size: 9pt; color: #7f8c8d; }
+.snap-icon { font-size: 10pt; float: right; }
+.important-box { background: #d5f4e6; border-radius: 6pt; padding: 10pt; margin- }
+.important-box h3 { color: #27ae60; font-size: 10pt; margin: 0 0 5pt 0; }
+.important-text { font-size: 10pt; color: #1e8449; }
+.toggle-box { background: #ecf0f1; border-radius: 6pt; padding: 10pt; margin- }
+.toggle-title { color: #e74c3c; font-size: 10pt; font-weight: bold; margin- }
+.toggle-text { font-size: 10pt; color: #1c2833; }
+.key { background: #7f8c8d; color: white; padding: 1pt 5pt; border-radius: 2pt; font-size: 9pt; }
+.slide-num {    color: #7f8c8d; font-size: 10pt; }
+.time-badge {    background: rgba(0,0,0,0.7); color: white; padding: 3pt 10pt; border-radius: 10pt; font-size: 10pt; }
+@media print { .presenter-notes { display: block !important; page-break-before: always; padding: 20pt; border: 1px solid #ccc; margin- font-size: 10pt; } }
+
+</style></head><body style="; overflow: hidden;">
+<div class="title-bar">
+    <h1>OSNAP - Object Snap (1/2)</h1>
+    
+</div>
+<div class="content">
+<div class="main">
+    <div class="cmd-box">
+        <div class="cmd-main"><p>OSNAP</p></div>
+        <div class="cmd-alias"><p>Shortcut: F3 (toggle ON/OFF) | OS (settings)</p></div>
+    </div>
+
+    <div class="description"><p>Object Snap memungkinkan cursor "menempel" ke titik-titik penting pada objek yang sudah ada.</p><strong>SANGAT PENTING</strong><p>untuk gambar presisi!</p></div>
+
+    <h2>6 OSNAP Paling Penting:</h2>
+    <div class="snap-grid">
+        <div class="snap-card">
+            <span class="snap-icon">◇</span>
+            <div class="snap-name"><p>Endpoint</p></div>
+            <div class="snap-desc"><p>Ujung garis/arc</p></div>
+        </div>
+        <div class="snap-card">
+            <span class="snap-icon">△</span>
+            <div class="snap-name"><p>Midpoint</p></div>
+            <div class="snap-desc"><p>Tengah garis/arc</p></div>
+        </div>
+        <div class="snap-card">
+            <span class="snap-icon">○</span>
+            <div class="snap-name"><p>Center</p></div>
+            <div class="snap-desc"><p>Pusat lingkaran/arc</p></div>
+        </div>
+        <div class="snap-card">
+            <span class="snap-icon">⨉</span>
+            <div class="snap-name"><p>Intersection</p></div>
+            <div class="snap-desc"><p>Perpotongan 2 objek</p></div>
+        </div>
+        <div class="snap-card">
+            <span class="snap-icon">⊥</span>
+            <div class="snap-name"><p>Perpendicular</p></div>
+            <div class="snap-desc"><p>Tegak lurus ke objek</p></div>
+        </div>
+        <div class="snap-card">
+            <span class="snap-icon">◌</span>
+            <div class="snap-name"><p>Quadrant</p></div>
+            <div class="snap-desc"><p>Titik 0°/90°/180°/270° lingkaran</p></div>
+        </div>
+    </div>
+
+    <div class="important-box">
+        <h3>Untuk Mechanical Engineering:</h3>
+        <div class="important-text"><p>OSNAP menjamin garis BENAR-BENAR bertemu di titik yang sama, bukan "hampir". Ini critical untuk gambar teknik presisi!</p></div>
+    </div>
+</div>
+</div>
+
+</body></html>
